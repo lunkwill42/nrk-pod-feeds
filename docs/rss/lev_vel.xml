@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:31:22 +0000</lastBuildDate>
-    <pubDate>Fri, 27 Nov 2026 05:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:43:20 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 05:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    <item>
+      <title>På hjertet: Smågodtsmell</title>
+      <description><![CDATA[Lytterne har sendt inn merkelige snacks-forslag, og Linnéa har fått en ny «obsession».]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/033bb3aa-3f37-4402-b70a-3a531d3180d4_5b533065-a8e3-40e0-9869-9cc020a9e2a0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/033bb3aa-3f37-4402-b70a-3a531d3180d4_5b533065-a8e3-40e0-9869-9cc020a9e2a0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>26:46</itunes:duration>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/RPyy1A2Jk0-GzpcdlrScEgd0MiLbJJHJXlmglZ5KjM1g.jpg"/>
+    </item>
     <item>
       <title>På hjertet: Matfokuset i julen</title>
       <description><![CDATA[Hvordan er det å ha et anstrengt forhold til mat når det nærmer seg jul? Linnéa deler sine erfaringer.]]></description>
@@ -273,16 +282,6 @@ Demensforsker Geir Selbæk gjør oss litt klokere på hva demens faktisk er. ]]>
       <enclosure url="https://podkast.nrk.no/fil/lev_vel/71e80079-62b8-4af2-a800-7962b81af2dd_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>41:38</itunes:duration>
       <pubDate>Wed, 20 May 2026 05:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Aqho-5PquM6_JSiO4uBC7Q5OtDzSN5qryVvGi9HsSaSQ.jpg"/>
-    </item>
-    <item>
-      <title>Hvordan leve med traumer</title>
-      <description><![CDATA[Hvorfor blir en hendelse et traume for noen, men ikke for andre? Og hva gjør du når et traume har satt seg i kroppen? 
-Ett av svarene handler om hvordan du møter deg selv, mener psykologspesialist Mari Kjølseth Bræin.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/416e2d9b-9c9a-473f-ae2d-9b9c9ac73fe7_2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lev_vel/416e2d9b-9c9a-473f-ae2d-9b9c9ac73fe7_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>51:04</itunes:duration>
-      <pubDate>Wed, 13 May 2026 05:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/Aqho-5PquM6_JSiO4uBC7Q5OtDzSN5qryVvGi9HsSaSQ.jpg"/>
     </item>
   </channel>

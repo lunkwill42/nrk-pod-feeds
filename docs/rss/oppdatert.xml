@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:31:35 +0000</lastBuildDate>
-    <pubDate>Fri, 27 Nov 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:43:31 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg"/>
+    <item>
+      <title>Elon Musks Starlink: Går Norge i en felle?</title>
+      <description><![CDATA[På papiret er de amerikanske satellittene en gavepakke for norsk forsvar. Nå roper flere varsko.  
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/5a771957-58c2-42f1-840b-9e50630d7db5_1b1f194a-4168-4a8f-b260-5787694b3274_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/5a771957-58c2-42f1-840b-9e50630d7db5_1b1f194a-4168-4a8f-b260-5787694b3274_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>19:16</itunes:duration>
+      <pubDate>Mon, 30 Nov 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/genl_NHpB0nGvDx4nhnrLAJBKvmcoc3kKHpB4KkNLwrg.jpg"/>
+    </item>
     <item>
       <title>Historiens største bankran: Står atommakt bak?</title>
       <description><![CDATA[Over 50 milliarder kroner forsvant i kryptoangrepet. Hva skjer med pengene?]]></description>
@@ -273,15 +283,6 @@
       <itunes:duration>15:20</itunes:duration>
       <pubDate>Fri, 23 Oct 2026 05:59:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/mLxs4NfkNnYgMoShR1y5NAT01AceFSrARMdpE8bd4y6g.jpg"/>
-    </item>
-    <item>
-      <title>Zelenskyjs krise: Ofres han av Trump?</title>
-      <description><![CDATA[Forholdet mellom Trump og Zelenskyj er på bristepunktet. Når står Ukrainas framtid på spill.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/320a06ea-91c8-4e50-a219-315fba1ca881_728e9c30-a42f-4d81-b639-c48df68aad7b_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/oppdatert/320a06ea-91c8-4e50-a219-315fba1ca881_728e9c30-a42f-4d81-b639-c48df68aad7b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>19:56</itunes:duration>
-      <pubDate>Thu, 22 Oct 2026 05:59:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/JlHvKcTCZsKR991-opwXFw0XuMX_sImr-wx7AIfAVc7A.jpg"/>
     </item>
   </channel>
 </rss>

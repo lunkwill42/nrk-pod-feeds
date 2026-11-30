@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:30:35 +0000</lastBuildDate>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:42:32 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Hjernen lurer deg syk</title>
+      <description><![CDATA[Du er ikke alltid smitta. Dessuten, Riemann enkelt forklart. Og deepfake betyr deep shit]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>28:11</itunes:duration>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
+    </item>
     <item>
       <title>Kan vin lukte kun drue?</title>
       <description><![CDATA[Artig at drue er et anagram for edru, da...
@@ -286,15 +295,6 @@ Stusser du på alskens bisarre saker? Send inn dine spørsmål til Abels Tårns 
       <itunes:duration>56:53</itunes:duration>
       <pubDate>Fri, 25 Sep 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/hMMzvT1ZF3ULyKG98hLLpQPRWFAVtcoira7V7FcJuCQQ.jpg"/>
-    </item>
-    <item>
-      <title>Et gjennombrudd i kreftforskning</title>
-      <description><![CDATA[Ny lovende kreftvaksine på veg. Dessuten, slankemedisiner overrasker forskerne. Og Antarktis har til tross for klimakrisa, fått mer is!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/f9f65c4d-2915-49ea-b65c-4d2915b9ead7_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/f9f65c4d-2915-49ea-b65c-4d2915b9ead7_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>28:57</itunes:duration>
-      <pubDate>Wed, 23 Sep 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
     </item>
   </channel>
 </rss>

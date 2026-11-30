@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 23 Nov 2026 12:56:06 +0000</lastBuildDate>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:43:58 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aBI58yWiX8Snc52JSGMVSwwBHtBGj4kI3UOD1YzyetjQ.jpg"/>
+    <item>
+      <title>Surfing</title>
+      <description><![CDATA[Hvordan ble en gammel hawaiisk tradisjon til global popkultur? Surfepioner og forfatter Elling Balhald om dopsmugling, tigerhaier og den evige jakten på den perfekte bølgen. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/trygdekontoret/70999158-3ef6-4813-9db8-124d5cf680b6_08c47e97-88cc-4fbe-866d-e8f790447ef2_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/trygdekontoret/70999158-3ef6-4813-9db8-124d5cf680b6_08c47e97-88cc-4fbe-866d-e8f790447ef2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>55:22</itunes:duration>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Q4N5MyljdeD75WEYSvl7SwVE0wBFQRivTUQHHguIFbgg.jpg"/>
+    </item>
     <item>
       <title>Kunsten å leve i villmarka</title>
       <description><![CDATA[Ikke som et overlevelsesprosjekt, men for å komme nærmere naturen. Med naturforvalter og lausarbeider Gea Prytz.]]></description>
@@ -281,15 +290,6 @@ https://www.nrk.no/kultur/tilsvar-til-trygdekontoret-1.17816679]]></description>
       <itunes:duration>58:34</itunes:duration>
       <pubDate>Mon, 23 Mar 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/mFHMzUtP1W5F1bELOY3ahgo2bUknwoVFMyYMQq5Y0m3A.jpg"/>
-    </item>
-    <item>
-      <title>Trumps bakgård</title>
-      <description><![CDATA[Amerikanske presidenter har en over 200 år lang tradisjon med å ture fram i Latin-Amerika og Trump er ikke noe unntak. Med statsviter og professor Benedicte Bull.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/trygdekontoret/705b349d-0e84-45a6-9b34-9d0e8425a6ff_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/trygdekontoret/705b349d-0e84-45a6-9b34-9d0e8425a6ff_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:00</itunes:duration>
-      <pubDate>Mon, 16 Mar 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/aBI58yWiX8Snc52JSGMVSwwBHtBGj4kI3UOD1YzyetjQ.jpg"/>
     </item>
   </channel>
 </rss>
