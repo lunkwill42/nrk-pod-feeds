@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:16:57 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 19:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:14:13 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 19:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw.jpg"/>
+    <item>
+      <title>Nobel-strid i Arbeiderpartiet</title>
+      <description><![CDATA[Lederen av Den Norske Nobelkomité, Jørgen Watne Frydnes, kan bli vraket.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/295bd1ee-e292-40ec-aa56-18c350c923ce_2344d6e5-3dea-47ee-9612-574c127388e0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/295bd1ee-e292-40ec-aa56-18c350c923ce_2344d6e5-3dea-47ee-9612-574c127388e0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>59:02</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 19:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/en0MQzk1D7DaTqkF12a8HAGO7IYe9BqB6WRHbP40GHDg.jpg"/>
+    </item>
     <item>
       <title>Budsjett-nei fra MDG</title>
       <description><![CDATA[Regjeringa får ikke flertall for statsbudsjettet etter at MDG i dag sa nei.]]></description>
@@ -278,15 +287,6 @@
       <itunes:duration>58:51</itunes:duration>
       <pubDate>Wed, 21 Oct 2026 19:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/c35YXeTYNskvayHhDvSe7wo4RYbFrb_z5EJ0dgR2FQ_Q.jpg"/>
-    </item>
-    <item>
-      <title>Ukraina-samtaler i Norge</title>
-      <description><![CDATA[Ukrainas president Volodymyr Zelenskyj og USAs spesialutsending Steve Witkoff møtes i regjeringens representasjonsbolig i Parkveien i Oslo, sammen med statsminister Jonas Gahr Støre (Ap) og Finlands president Alexander Stubb.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/dd4e8896-e1c1-47a7-a464-cab9647b0eac_afcd4c07-813a-4cc8-9882-408fb01a1753_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/dd4e8896-e1c1-47a7-a464-cab9647b0eac_afcd4c07-813a-4cc8-9882-408fb01a1753_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>58:56</itunes:duration>
-      <pubDate>Tue, 20 Oct 2026 19:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/mxDCClUthnKSmCpNU4ePgA5V8MAeMHtzExCAS__vcNVA.jpg"/>
     </item>
   </channel>
 </rss>

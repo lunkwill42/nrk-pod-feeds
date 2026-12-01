@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:17:33 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:15:47 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>Finn Gledes julekalender</title>
+      <description><![CDATA[Vi åpner første luke i Finn Gledes julekalender, Daniel har intervjua en i Japan om julefinger og Anna er kokforbanna på nostalgi.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/917af1f6-59c7-4804-b2ea-d90ea9a21c3f_bb1e5a54-5ca5-448a-9ac2-0c8aca26ca24_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/917af1f6-59c7-4804-b2ea-d90ea9a21c3f_bb1e5a54-5ca5-448a-9ac2-0c8aca26ca24_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>41:09</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>Anna er pick me </title>
       <description><![CDATA[Anna synger julen inn inderlig, ukas dumfette kåres med en tvist og bli med på Finn Gledes og Siestas julekalender<3]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/siesta/4fd44626-0e40-406f-a0e7-29f511dcfb76_a8fa71b9-4641-4dda-ac98-be2a357bae42_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>43:08</itunes:duration>
       <pubDate>Thu, 22 Oct 2026 14:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
-    </item>
-    <item>
-      <title>Markus fikk rotte på skoen </title>
-      <description><![CDATA[Daniel irriterer dritten ut av Anna, man skal alltid hilse på bussjåføren og Markus har hatt ellevilt møte med en rotte. ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/3aaaac2e-70af-424e-a522-5a7470ea7bb6_8f29514e-173d-404f-be28-05f970d63abf_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/3aaaac2e-70af-424e-a522-5a7470ea7bb6_8f29514e-173d-404f-be28-05f970d63abf_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>41:15</itunes:duration>
-      <pubDate>Wed, 21 Oct 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
     </item>
   </channel>

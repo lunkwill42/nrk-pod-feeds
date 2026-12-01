@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 24 Nov 2026 10:59:38 +0000</lastBuildDate>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:14:05 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
+    <item>
+      <title>Den viktige mobbingen</title>
+      <description><![CDATA[Christian har spilt GTA 6. Emil har arrangert et Maskorama-aktig middagsselskap. Olav slår et slag for den viktige mobbingen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/blaatur/b22aea58-5e65-4a89-a023-c239e4161e8d_6fdef5ae-6048-4d7e-b480-0ec1ffec4581_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/blaatur/b22aea58-5e65-4a89-a023-c239e4161e8d_6fdef5ae-6048-4d7e-b480-0ec1ffec4581_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>43:50</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
+    </item>
     <item>
       <title>Dyrekiropraktoren</title>
       <description><![CDATA[Olav har prøvd å gjøre det rette. Emil reagerer på black week-tilbud. Christian har opplevd et justismord i stua.]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/blaatur/610ec53c-f8e7-451d-8ec5-3cf8e7451d2f_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>43:25</itunes:duration>
       <pubDate>Tue, 12 May 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
-    </item>
-    <item>
-      <title>Ut og stjæle pølser</title>
-      <description><![CDATA[Hvem har mest rett til å snike i bilkø? Hvorfor finnes det ikke massasjesalonger for pjusking? Det i mye som skurrer i Jo Nesbøs "Harry Hole".]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/blaatur/31d624b9-757b-4a90-9624-b9757b6a904a_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/blaatur/31d624b9-757b-4a90-9624-b9757b6a904a_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:12</itunes:duration>
-      <pubDate>Tue, 05 May 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
     </item>
   </channel>

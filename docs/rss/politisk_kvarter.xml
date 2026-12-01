@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:43:47 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:15:38 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg.jpg"/>
+    <item>
+      <title>Regjeringen stanser ikke gruvesalg</title>
+      <description><![CDATA[Oppkjøpet av Nussir gruve utgjør ingen sikkerhetsrisiko, mener regjeringen.
+Jeg føler fortsatt et ubehag ved dette salget, sier Geir Pollestad fra Senterpartiet.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/96587708-89dd-4419-bd9e-35c5b55b8279_f1992cfc-5af1-4b1e-9a43-36ed6c79036a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/96587708-89dd-4419-bd9e-35c5b55b8279_f1992cfc-5af1-4b1e-9a43-36ed6c79036a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>14:48</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/7T6JNX0WyKqvrAMgXMlL_AjzKjNHvGmt254hDbzmiISw.jpg"/>
+    </item>
     <item>
       <title>Frps “umulige budsjettkutt”</title>
       <description><![CDATA[Frps budsjett er fullt av umulige kutt, sier Ap. Som selv har funnet det umulig å skaffe et flertall for statsbudsjettet sitt.]]></description>
@@ -285,16 +295,6 @@ Og alle mener de har vunnet...]]></description>
       <itunes:duration>15:12</itunes:duration>
       <pubDate>Wed, 21 Oct 2026 08:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/K-H8zPyhp3dSL1Jrmg4-XAiL11pmxIlNCxWEq9owXxaQ.jpg"/>
-    </item>
-    <item>
-      <title>Ny AUF-leder spår Frps fall</title>
-      <description><![CDATA[– Frp sine dager som Norges største parti er over, sa den nye AUF-lederen Fawzi Warsame i helgen. Nå møter han FpU-lederen for første gang.
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/d5c48f9b-9cb9-4a6e-865b-4c6ce2c3eaf1_673848f6-b2d5-4c46-a867-1dbd3a7a6970_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/d5c48f9b-9cb9-4a6e-865b-4c6ce2c3eaf1_673848f6-b2d5-4c46-a867-1dbd3a7a6970_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>15:07</itunes:duration>
-      <pubDate>Tue, 20 Oct 2026 08:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ayQv9z87AoBSzn4Z-BWlfAVXNKuQEmnBiD8UWDcRrqXQ.jpg"/>
     </item>
   </channel>
 </rss>
