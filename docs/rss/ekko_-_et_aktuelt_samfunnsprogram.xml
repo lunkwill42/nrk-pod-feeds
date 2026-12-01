@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 26 Nov 2026 19:39:54 +0000</lastBuildDate>
-    <pubDate>Thu, 26 Nov 2026 14:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:17:09 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 13:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg"/>
+    <item>
+      <title>KI blir mattegeni</title>
+      <description><![CDATA[Nå kan kunstig intelligens regne i så rasende fart at professorer ikke skjønner bæra. Blir mattefaget overflødig snart?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/3d5a34f5-31fc-4751-ba0b-2915afc266ec_68b0238f-b228-44be-9ab5-27d7c58506b1_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/3d5a34f5-31fc-4751-ba0b-2915afc266ec_68b0238f-b228-44be-9ab5-27d7c58506b1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>24:54</itunes:duration>
+      <pubDate>Mon, 30 Nov 2026 13:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/P92w4GW1cKQGYrJ-VnCzmw_WthdRo5TyD4IUt8dFicPQ.jpg"/>
+    </item>
     <item>
       <title>Trumps USA: Venner &amp; fiender</title>
       <description><![CDATA[Thanksgiving i Det hvite hus: Hvem sitter nærmest presidenten, hvem sitter ved bordenden, og hvem er ikke invitert i år?]]></description>
@@ -275,15 +284,6 @@
       <itunes:duration>55:25</itunes:duration>
       <pubDate>Thu, 08 Oct 2026 13:30:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/mofumOR0ET2ty1a6d7TzLgrfh2GMD_hn7YlFIfcwt8EA.jpg"/>
-    </item>
-    <item>
-      <title>Rafto-prisen - den nye Nobel?</title>
-      <description><![CDATA[Mens Fredsprisen kan drukne i storpolitikk, treffer bergenske Raftoprisen stadig tidsånden. Har Nobelkomiteen mistet retningssansen –og kan prisvinnerne i Bergen få større reell betydning enn de i Oslo?  ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/fea6d0d8-7f83-4b83-9784-50349ea58592_250faf0a-d7d8-4b4f-b3a4-b3f3fc6d5091_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/fea6d0d8-7f83-4b83-9784-50349ea58592_250faf0a-d7d8-4b4f-b3a4-b3f3fc6d5091_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>26:22</itunes:duration>
-      <pubDate>Wed, 07 Oct 2026 13:30:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/iRwDjPdAyvHrt8nNA9wyogLLaGHYFjMT3uWMPOw0_aGw.jpg"/>
     </item>
   </channel>
 </rss>
