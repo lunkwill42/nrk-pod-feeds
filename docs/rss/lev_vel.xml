@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:43:20 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 05:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:52:09 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 05:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    <item>
+      <title>Når bør du slå opp med en venn? </title>
+      <description><![CDATA[Dårlige vennskap og hvordan avslutte det? Psykolog Frode Thuen gir sine råd. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/3d394d18-8559-45b3-a3e4-7c59fdf29f65_ad6f8fdd-7fd0-43dc-9d0c-096c2bbee54c_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/3d394d18-8559-45b3-a3e4-7c59fdf29f65_ad6f8fdd-7fd0-43dc-9d0c-096c2bbee54c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>45:14</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    </item>
     <item>
       <title>På hjertet: Smågodtsmell</title>
       <description><![CDATA[Lytterne har sendt inn merkelige snacks-forslag, og Linnéa har fått en ny «obsession».]]></description>
@@ -273,15 +282,6 @@ Demensforsker Geir Selbæk gjør oss litt klokere på hva demens faktisk er. ]]>
       <enclosure url="https://podkast.nrk.no/fil/lev_vel/5ef47b4e-65d6-4788-b47b-4e65d6178803_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>41:34</itunes:duration>
       <pubDate>Wed, 27 May 2026 05:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Aqho-5PquM6_JSiO4uBC7Q5OtDzSN5qryVvGi9HsSaSQ.jpg"/>
-    </item>
-    <item>
-      <title>Er jobben din giftig?</title>
-      <description><![CDATA[Når kan du skylde på sjefens udugelighet, tafatte kollegaer og dårlig lønn – og når bør du ta en kikk i speilet? Psykolog Rebekka Egeland gir råd til deg som vil ha det bedre på jobb og deg som er på vei ut døra.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/71e80079-62b8-4af2-a800-7962b81af2dd_2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lev_vel/71e80079-62b8-4af2-a800-7962b81af2dd_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>41:38</itunes:duration>
-      <pubDate>Wed, 20 May 2026 05:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/Aqho-5PquM6_JSiO4uBC7Q5OtDzSN5qryVvGi9HsSaSQ.jpg"/>
     </item>
   </channel>

@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:43:39 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:52:31 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bves9kUqiqg2krwAadju1wvenvlLJmUI9qqQv4QrB8rA.jpg"/>
+    <item>
+      <title>Vi skal arrangere verdens beste luciatog</title>
+      <description><![CDATA[I dag kommer vi med store nyheter! Vi skal nemlig arrangere et spesielt luciatog, og vi vil ha deg med på reisen!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/133fe9a7-7a47-4e62-8e2d-d41151849d80_cc80c622-65b8-4de5-96e5-0cad80f5d214_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/133fe9a7-7a47-4e62-8e2d-d41151849d80_cc80c622-65b8-4de5-96e5-0cad80f5d214_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>41:04</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MRcbSK51DxPaTqJSS2BU4gFYsyGGYSggQ1-w-3NOY2lA.jpg"/>
+    </item>
     <item>
       <title>Velkommen til «Secret santa»</title>
       <description><![CDATA[Vår hemmelige nissekonkurranse er tilbake! Skjønner du hvem som skjuler seg bak hintene, kan du vinne en P3morgen-kopp fylt med julegodt. Bli med på gjettingen!]]></description>
@@ -272,15 +281,6 @@
       <itunes:duration>44:54</itunes:duration>
       <pubDate>Wed, 21 Oct 2026 10:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/lszShehf7xFnisj0ik8W0AWB2bdyf2-DaMKZgLZu_b1Q.jpg"/>
-    </item>
-    <item>
-      <title>GTA6 skaper moralske dilemmaer</title>
-      <description><![CDATA[Grafikken i GTA6 er så realistisk at det kanskje føles umoralsk å begå kriminalitet. Vi snakker om andre ganger vi har vært onde i spill. NRK har også undersøkt hvilke dager for liker best, og funnet de mest åpenbare svarene man kan se for seg]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/3f7793d3-01fd-469a-a0f0-a6e7ef22e8b6_30d944f8-59ef-415e-9132-0a9887795789_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/p3morgen/3f7793d3-01fd-469a-a0f0-a6e7ef22e8b6_30d944f8-59ef-415e-9132-0a9887795789_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>35:57</itunes:duration>
-      <pubDate>Tue, 20 Oct 2026 10:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/uQLdJslbyeu20ArOMIaUIw2fg47ixKuV8CgP6KrDij5w.jpg"/>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:15:08 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:52:01 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA.jpg"/>
+    <item>
+      <title>Julesyndrom- med Ann Helen Kolås Ingebrigtsen</title>
+      <description><![CDATA[Kva med oss som ikkje er så hekta på jul, undrar forfattaren Ann Helen Kolås Ingebrigtsen. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/415f5d90-1aac-4204-9b46-9387d1f76e2e_fed62df2-9897-4037-8115-bac530bb4a92_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/415f5d90-1aac-4204-9b46-9387d1f76e2e_fed62df2-9897-4037-8115-bac530bb4a92_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:34</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/X2COIk2Hv6DH_Z7r5ijDmQN69LbCSFtAo-oo48HGwXvw.jpg"/>
+    </item>
     <item>
       <title>Goro - med Gunn Marit Nisja</title>
       <description><![CDATA[Mat er mye mer enn mat, hevder forfatter og kokk Gunn Marit Nisja.]]></description>
@@ -273,15 +282,6 @@
       <itunes:duration>02:35</itunes:duration>
       <pubDate>Wed, 26 Aug 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/mTK509RkSftPrg2n5FaVngc2T97fS6iQybFe81bD-G0Q.jpg"/>
-    </item>
-    <item>
-      <title>Villmarkscamp - med Terje Torkildsen</title>
-      <description><![CDATA[Hvordan får vi unge til å spise grønnsaker? Forfatteren Terje Torkildsen har et forslag.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/fad11ddf-732c-43d7-911d-df732ce3d7f8_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/fad11ddf-732c-43d7-911d-df732ce3d7f8_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:48</itunes:duration>
-      <pubDate>Tue, 25 Aug 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/X939GbGhjkYdCBR1K3Du1Q-RxV2CoQeE3h6P-VUMk7DA.jpg"/>
     </item>
   </channel>
 </rss>

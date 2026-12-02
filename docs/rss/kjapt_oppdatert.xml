@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:14:50 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:51:46 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg"/>
+    <item>
+      <title>Dette er de rikeste i landet</title>
+      <description><![CDATA[Og Nvidia-sjefen kalles naiv etter elleve timers høring.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/7f5b6379-4257-4781-b520-d1cdc46c0fb8_baaaa860-4985-4118-be86-dd2b2f2306ab_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/7f5b6379-4257-4781-b520-d1cdc46c0fb8_baaaa860-4985-4118-be86-dd2b2f2306ab_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>06:31</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/2gAL4PYtE_9vsCZEkw3mFQCdx_xVA4kYClXfHGquY5tA.jpg"/>
+    </item>
     <item>
       <title>Bekymret for unges paracetbruk</title>
       <description><![CDATA[Og Tarantino vil lage gammelmannsfilmer.]]></description>
@@ -282,15 +291,6 @@ Oppdatert 06.11.2026 10.45 med at det var TV 2 som sendte «Married at first sig
       <itunes:duration>05:51</itunes:duration>
       <pubDate>Thu, 22 Oct 2026 05:59:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/fTNt7ocngBM1Q-KA9Ni4KwTew7a4UALiu6dSM1li6ckg.jpg"/>
-    </item>
-    <item>
-      <title>Prosessen mot fred i Ukraina er «back on track»</title>
-      <description><![CDATA[Og nå kan unge voksne måtte betale gebyr hos tannlegen.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/62f1bff6-1b27-48f4-8ffe-ec3dedfe1892_ae91b035-71f8-45f2-8485-2a1b6d88b034_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/62f1bff6-1b27-48f4-8ffe-ec3dedfe1892_ae91b035-71f8-45f2-8485-2a1b6d88b034_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>06:11</itunes:duration>
-      <pubDate>Wed, 21 Oct 2026 05:59:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ZvPrXLHevcCvtDMxGNDu2QxoikFDyq7YPtx4ZL5-v7RQ.jpg"/>
     </item>
   </channel>
 </rss>
