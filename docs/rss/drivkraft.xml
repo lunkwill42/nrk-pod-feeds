@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:51:23 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 12:15:00 +0100</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:50:51 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 13:30:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/ECKert5VSxC1-k29CwbWFAjg4EiyVyRCO5g4y9UH5BSA.jpg"/>
+    <item>
+      <title>Trond Moi</title>
+      <description><![CDATA[– Jeg datt rett ned i Halleluja-gryten, forteller kokken om  den kristne oppveksten i Kvinesdal
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/drivkraft/19693471-3705-49cf-a2e1-b77cd2db2945_69077c29-42b5-4a58-aad4-16e6b2bc4202_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/19693471-3705-49cf-a2e1-b77cd2db2945_69077c29-42b5-4a58-aad4-16e6b2bc4202_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:07</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 13:30:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/OWficJhHD8B6WQMXl0MS6wECMzCVgU3vdIPDbydw2Gug.jpg"/>
+    </item>
     <item>
       <title>Herbjørg Wassmo</title>
       <description><![CDATA[– Virkeligheten dasker meg rundt ørene av og til, forteller den bestselgende forfatteren.
@@ -278,15 +288,6 @@ _ Bergenspatrioten jukset seg til fotballagent lisens.
       <itunes:duration>57:10</itunes:duration>
       <pubDate>Wed, 07 Oct 2026 13:50:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/JbaHHmgFz1p2H7tbjuKdwAsnwwbnNp_vT7Mok-WDmyWQ.jpg"/>
-    </item>
-    <item>
-      <title>Usman Chaudhry</title>
-      <description><![CDATA[Psykologen Usman Chaudhry mener flere flerkulturelle bør gå i terapi]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/drivkraft/94251e77-f95e-43c5-9230-d29b38055aa1_9ada9ee6-37ca-40f4-a83c-fca4e11184ba_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/drivkraft/94251e77-f95e-43c5-9230-d29b38055aa1_9ada9ee6-37ca-40f4-a83c-fca4e11184ba_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:22</itunes:duration>
-      <pubDate>Tue, 06 Oct 2026 14:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/IPIscKTegYt8b_wzmIEArgLAWMXN_CdwYpxDi4azB4_w.jpg"/>
     </item>
   </channel>
 </rss>

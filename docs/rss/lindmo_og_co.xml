@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 26 Nov 2026 09:35:37 +0000</lastBuildDate>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:51:37 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
+    <item>
+      <title>Sotteseng og babystemme</title>
+      <description><![CDATA[ Anne er syk alene for første gang, Rune har blitt nyst i ansiktet og vi vurderer Black Friday-tilbud på prostataundersøkelse.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lindmo_og_co/6bb83c35-65f6-4e8b-95e9-436edbb6568b_94727f00-8346-4746-aa5c-5a35759dec8e_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/6bb83c35-65f6-4e8b-95e9-436edbb6568b_94727f00-8346-4746-aa5c-5a35759dec8e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>23:12</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
+    </item>
     <item>
       <title>Trusefest</title>
       <description><![CDATA[Anne har utforsket den edle undertøyskunsten!]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/32c5e596-1411-47bf-85e5-961411a7bf47_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>23:03</itunes:duration>
       <pubDate>Thu, 05 Feb 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
-    </item>
-    <item>
-      <title>Tørst i Talkeetna</title>
-      <description><![CDATA[Hva skjedde etter at kameraene ble slått av på "Ekspedisjonen"?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lindmo_og_co/9ac1ee6c-9ca9-448d-81ee-6c9ca9c48dab_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/9ac1ee6c-9ca9-448d-81ee-6c9ca9c48dab_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>24:30</itunes:duration>
-      <pubDate>Thu, 29 Jan 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
     </item>
   </channel>

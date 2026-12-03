@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:51:46 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:51:14 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 06:06:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg"/>
+    <item>
+      <title>Hvem blir leder av Nobelkomiteen?</title>
+      <description><![CDATA[Og 183 000 ubesvarte anrop til krisetelefonene.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/33688a11-b984-4c56-9294-8cc4adbad79b_20066d3d-e6c9-42a4-9cd2-ca5eb9f756bf_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/33688a11-b984-4c56-9294-8cc4adbad79b_20066d3d-e6c9-42a4-9cd2-ca5eb9f756bf_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>07:03</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 06:06:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/drtb86LAMN1-MCsXE1lZHwxTny_FMz86_yBZEQmfTQYA.jpg"/>
+    </item>
     <item>
       <title>Dette er de rikeste i landet</title>
       <description><![CDATA[Og Nvidia-sjefen kalles naiv etter elleve timers høring.]]></description>
@@ -282,15 +291,6 @@ Oppdatert 06.11.2026 10.45 med at det var TV 2 som sendte «Married at first sig
       <itunes:duration>06:21</itunes:duration>
       <pubDate>Fri, 23 Oct 2026 05:59:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/Z1H4k738BnJsQNHbit8GVQIjeawx0IsI-W3W9aWfP8JA.jpg"/>
-    </item>
-    <item>
-      <title>Togansatte får kurs i selvforsvar</title>
-      <description><![CDATA[Og sprøytemidler i landbruket kobles til parkinson sykdom.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/51e7165d-dbfc-41e7-91fc-29bb14e72e53_322547be-4300-40fa-9bc5-0e5621055b1d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/51e7165d-dbfc-41e7-91fc-29bb14e72e53_322547be-4300-40fa-9bc5-0e5621055b1d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>05:51</itunes:duration>
-      <pubDate>Thu, 22 Oct 2026 05:59:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/fTNt7ocngBM1Q-KA9Ni4KwTew7a4UALiu6dSM1li6ckg.jpg"/>
     </item>
   </channel>
 </rss>

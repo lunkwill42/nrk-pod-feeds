@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:52:47 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:52:12 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>Hvem er mest dra-til-tryne?</title>
+      <description><![CDATA[Vi har med Nina Gjertsen som vikar, rett fra julebord! Hun konfronteres av Freddy McFlurry og det blir rare anbefalinger i spaltespalten.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/64d8f324-3929-4d7f-94eb-45edce087c3d_38497b4f-da2c-4b79-9479-4578b3be95a3_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/64d8f324-3929-4d7f-94eb-45edce087c3d_38497b4f-da2c-4b79-9479-4578b3be95a3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>41:10</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>Vi kom oss ikke til Svalbard</title>
       <description><![CDATA[Anna er sjuk, men regjeringa er med. Vi lukter på Daniels finger, Finn Gledes julekalender ruller videre og Sofie skal finne en kjendis i Wikipedia. ]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/siesta/5d0ec4dc-53a3-47e7-b2b2-fc89bd9f15ba_2504cecc-358a-4823-928b-5b159f9d05bc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>44:54</itunes:duration>
       <pubDate>Mon, 26 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
-    </item>
-    <item>
-      <title>Daniel intervjuer Iselin Guttormsen </title>
-      <description><![CDATA[Markus deler feriepersonlighet fra fortiden, Daniel må snakke om sex med Iselin Guttormsen og hva betyr glopp? ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/765ac8eb-0281-461d-91c5-767747aa781d_d850781d-4cfe-4a85-9533-bbf16583bf20_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/765ac8eb-0281-461d-91c5-767747aa781d_d850781d-4cfe-4a85-9533-bbf16583bf20_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>46:40</itunes:duration>
-      <pubDate>Fri, 23 Oct 2026 14:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
     </item>
   </channel>

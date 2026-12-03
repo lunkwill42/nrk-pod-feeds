@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:14:58 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 16:20:00 +0100</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:51:21 +0000</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 15:38:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/_p7EpzN4kJQWcCS-a73YtA1Ig8sP9s6-Afg8zvlNSP7Q.jpg"/>
+    <item>
+      <title>Nobelkaoset: – Klønete og uprofesjonelt </title>
+      <description><![CDATA[Fullt kaos og sterke reaksjoner etter at Arbeiderpartiet vraket Nobelkomiteens leder. Hva skyldes dette bråket? Og hva betyr det for fredsprisens omdømme? ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kommentert/031fd948-a512-4ac0-bc54-3286cd88e33d_36b0b78f-344f-4037-879d-550a69af67ef_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kommentert/031fd948-a512-4ac0-bc54-3286cd88e33d_36b0b78f-344f-4037-879d-550a69af67ef_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:29</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 15:38:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/X7K2RDLxu3nrqsZvmPdajAhYJ08d-XL3vgYExw8qz_Xg.jpg"/>
+    </item>
     <item>
       <title>Budsjettkaos: Kan tvinge Støre til å gå</title>
       <description><![CDATA[Har MDG fått nok av det de mener er manglende klimasatsing hos regjeringen? Og kan dette ende med at de feller Jonas Gahr Støre, og Sylvi Listhaug blir statsminister?]]></description>
@@ -302,17 +311,6 @@ Og vi debriefer sesongens første partilederdebatt. Episoden er spilt inn under 
       <itunes:duration>23:13</itunes:duration>
       <pubDate>Fri, 14 Aug 2026 12:35:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/RTDNHOf5_FQUU1B20rFY4glTSywcxzVynslvMdPAK4hg.jpg"/>
-    </item>
-    <item>
-      <title>Hvorfor angriper Høyre Sylvi Listhaug?</title>
-      <description><![CDATA[Ine Eriksen Søreide tar et kraftig oppgjør med Frp-leder Sylvi Listhaug. 
-Debatten-programleder Steinar Suvatne tar et ikke så kraftig oppgjør med Kommentert.
-Og vi debriefer VM-roing. Opptaket er tatt under Arendalsuka.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kommentert/3bb6aa52-d1f3-4553-b6aa-52d1f3f55329_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kommentert/3bb6aa52-d1f3-4553-b6aa-52d1f3f55329_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:17</itunes:duration>
-      <pubDate>Wed, 12 Aug 2026 17:46:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/yNOhJZ01XgpNm96hOTi3XAcmIoFCiVhipxEYNmLR4D6g.jpg"/>
     </item>
   </channel>
 </rss>
