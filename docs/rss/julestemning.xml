@@ -8,13 +8,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:51:06 +0000</lastBuildDate>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:57:14 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
     <item>
+      <title>Ronnys julecocktail</title>
+      <description><![CDATA[Ronny har bada og stekt brød på grillen. Live smaker Ronnys julecocktail, og kan Fergie gi julestemning?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/4bbdfc40-45d6-4013-bf2f-3d230c6e781a_9370a374-32b3-4195-8f3e-cbe4fe7c09b0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/4bbdfc40-45d6-4013-bf2f-3d230c6e781a_9370a374-32b3-4195-8f3e-cbe4fe7c09b0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>29:12</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/6KDR_8cH6uV5P1V1wiuY0gxciq534q33qnP9JfvthJxA.jpg"/>
+    </item>
+    <item>
       <title>Bestemors fingre lukter gammelt fett</title>
-      <description><![CDATA[Live og Ronny annonserer første vinner i Slaget om slaget, og parrer Alf Prøysen og Tom Jones.]]></description>
+      <description><![CDATA[Live og Ronny annonserer første vinner i slaget om slaget, og parrer Alf Prøysen og Tom Jones.]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/50e6aeed-8c92-4e0a-a29a-335b050600c1_39c2b220-a8ce-429a-977a-84a4ef9d377d_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/julestemning/50e6aeed-8c92-4e0a-a29a-335b050600c1_39c2b220-a8ce-429a-977a-84a4ef9d377d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>30:47</itunes:duration>
@@ -274,15 +283,6 @@ Tell ned til jul med en ny episode hver dag, kun i appen NRK Radio.]]></descript
       <itunes:duration>32:08</itunes:duration>
       <pubDate>Mon, 01 Dec 2025 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/coINSAwHj-9S-9eWM7XssQlde8yHqygQBuuLufyfUySA.jpg"/>
-    </item>
-    <item>
-      <title>Offisiell åpning av julekottet</title>
-      <description><![CDATA[Endelig tilbake! Live og Ronny lager sin egen julekalender, og finner ut hvordan det går med Julestemning-paret, Ida og Tormod.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/a7f89cc1-c3fe-4a31-b89c-c1c3fefa319a_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/a7f89cc1-c3fe-4a31-b89c-c1c3fefa319a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>35:57</itunes:duration>
-      <pubDate>Sun, 30 Nov 2025 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/34b1KUmJc5aYifefuP1PLgOiQQ3Z0KLdPF95YPf6PyGA.jpg"/>
     </item>
   </channel>
 </rss>
