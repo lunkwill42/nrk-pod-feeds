@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:50:36 +0000</lastBuildDate>
-    <pubDate>Thu, 03 Dec 2026 19:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:10:03 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 19:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw.jpg"/>
+    <item>
+      <title>Kan ende i regjeringskrise</title>
+      <description><![CDATA[Fortsatt ingen enighet mellom de rødgrønne etter hastemøter. Mandag skal Stortinget stemme om budsjettet.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/2116868c-c156-41cf-b328-3d98b060be97_77e16f12-1651-4d73-9757-dfa890819bad_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/2116868c-c156-41cf-b328-3d98b060be97_77e16f12-1651-4d73-9757-dfa890819bad_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>59:02</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 19:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/JVk3RiKuPNUGiFNX41LwhwyGs1mRFSDz3vc-UbuCdWJQ.jpg"/>
+    </item>
     <item>
       <title>Trump om Nobelbråket</title>
       <description><![CDATA[USAs president mener at prisen ikke er politisk uavhengig.]]></description>
@@ -278,15 +287,6 @@
       <itunes:duration>59:03</itunes:duration>
       <pubDate>Mon, 26 Oct 2026 19:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/jCrK7wfy43Bx1yum52TPcgwSsbvV9DKE9HJHLgGxr7dA.jpg"/>
-    </item>
-    <item>
-      <title>Valgkamp i USA</title>
-      <description><![CDATA[- Den mest kyniske valgkampen noensinne, sier kommentator om det forestående mellomvalget i USA.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/9459bd74-b8a7-4622-a6b8-5065ed1b1dd9_bf3a583c-fbd4-4b3f-b2b9-b2eff9ece729_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/9459bd74-b8a7-4622-a6b8-5065ed1b1dd9_bf3a583c-fbd4-4b3f-b2b9-b2eff9ece729_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>59:03</itunes:duration>
-      <pubDate>Fri, 23 Oct 2026 19:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RlOZkbiM4gEFHJhUfMbYMw8PK3Lqj1Y2BxPI2gWitqLA.jpg"/>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:51:11 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:09:45 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Kan man drikke for mye vann?</title>
+      <description><![CDATA[Hvor mye kan for mye være? 
+Stusser du på alle mulige slags merkelige ting og tang? Få svar fra Abels Tårns allvitende ekspertise!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/aa937dfe-746f-4751-a73a-7667060f0ba9_c7396237-21e5-48dd-af98-c01d83b502c2_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/aa937dfe-746f-4751-a73a-7667060f0ba9_c7396237-21e5-48dd-af98-c01d83b502c2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:29</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/jnHgVEY4gOvugQBrrVWxBwbXJYf4FadvB_cji0bDmrgA.jpg"/>
+    </item>
     <item>
       <title>Tryna på isen?</title>
       <description><![CDATA[Fysikere vet nå på atomnivå hvorfor. Dessuten, en romsonde har nådd Merkur, men månen vår er full av søppel]]></description>
@@ -22,7 +32,7 @@
       <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
     </item>
     <item>
-      <title>Hjernen lurer deg syk</title>
+      <title>Hjernen kan lure deg syk</title>
       <description><![CDATA[Du er ikke alltid smitta. Dessuten, Riemann enkelt forklart. Og deepfake betyr deep shit]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3" length="0" type="audio/mpeg"/>
@@ -284,16 +294,6 @@ Lurer du på de merkeligste saker og ting? Få svar fra Abels Tårns allvitende 
       <itunes:duration>57:31</itunes:duration>
       <pubDate>Fri, 02 Oct 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/3YxQmnhWKkiHyRQPbJ7IrQ3tO5rtJ9h_mWF8GJM-iwDA.jpg"/>
-    </item>
-    <item>
-      <title>Da OpenAI kuppa matematikken</title>
-      <description><![CDATA[Hva nå, matematiker? Er det bruk for deg lenger? Dette er historien om da OpenAi løste Navier Stokes, et av de sju milleniumsproblemene i matematikk. En hendelse som sendte sjokkbølger gjennom hele feltet, og trolig blir stående igjen som et vannskille i historien. 
-Dette er også historien om en eksistensiell trussel, og om en politisk vekkelse som hjemsøker matematikkens verden.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/9ca5b009-5b28-4047-a5b0-095b28e04755_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/9ca5b009-5b28-4047-a5b0-095b28e04755_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:03</itunes:duration>
-      <pubDate>Mon, 28 Sep 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/0B59pjE2aHd-m73GNveqCAhzWVxAwFMkcHd0OhVITrrw.jpg"/>
     </item>
   </channel>
 </rss>

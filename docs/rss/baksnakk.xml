@@ -8,10 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:13:57 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:09:54 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    <item>
+      <title>Jule-starterpack, squishies og gave til crushet</title>
+      <description><![CDATA[Sofie ringer julen inn med en jule-starterpack. 
+
+Send oss spørsmål i NRK Radio :)]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/08062e46-089c-43bb-9bde-bf26cfbb0c6e_ccd1dfdb-b509-458f-be2f-235a4f792624_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/08062e46-089c-43bb-9bde-bf26cfbb0c6e_ccd1dfdb-b509-458f-be2f-235a4f792624_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>50:10</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    </item>
     <item>
       <title>GTA 6, blånisser og en forferdelig trener</title>
       <description><![CDATA[Kan gutter med kjæreste spille Grand Theft Auto? 
@@ -330,18 +341,6 @@ Send oss spørsmål i appen NRK Radio! :)]]></description>
       <enclosure url="https://podkast.nrk.no/fil/baksnakk/640c6373-cc0d-45d7-8c63-73cc0db5d70d_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>47:48</itunes:duration>
       <pubDate>Tue, 25 Aug 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
-    </item>
-    <item>
-      <title>Rød BH, lunsj-idéer og fjerting i badekaret</title>
-      <description><![CDATA[Har Sofie blitt prompa på av en tilfeldig fyr i badekaret? Og har Sade vært forelsket i en gorilla?
-
-
-Send oss spørsmål i appen NRK Radio! :)]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/38139d30-895d-4d2d-939d-30895d5d2d56_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/baksnakk/38139d30-895d-4d2d-939d-30895d5d2d56_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>50:44</itunes:duration>
-      <pubDate>Fri, 21 Aug 2026 12:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
     </item>
   </channel>

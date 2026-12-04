@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:52:12 +0000</lastBuildDate>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:10:32 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>Vi lager forferdelig julesang</title>
+      <description><![CDATA[Hva betyr fallabang, hvem lager best julelåt i Quizmasvang og hva synes vikar Ingrid Waaler om Vazelinas hjulkalender? ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/f47da21a-9311-43e5-a2ea-3d127fb82e00_de861493-7ab3-497f-843e-01b7b0c3e830_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/f47da21a-9311-43e5-a2ea-3d127fb82e00_de861493-7ab3-497f-843e-01b7b0c3e830_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>41:11</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>Hvem er mest dra-til-tryne?</title>
       <description><![CDATA[Vi har med Nina Gjertsen som vikar, rett fra julebord! Hun konfronteres av Freddy McFlurry og det blir rare anbefalinger i spaltespalten.]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/siesta/ee709c06-9c23-428b-8a66-eb302eae596f_9a5aeaac-eedf-408f-b3d8-103b91680d6d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>44:37</itunes:duration>
       <pubDate>Tue, 27 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
-    </item>
-    <item>
-      <title>Markus vokser rumpa</title>
-      <description><![CDATA[Daniel har vært i Serbia, noen ble innelåst på butikken og det blir ubehagelig når Markus får rumpa voksa av profesjonelle. ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/5d0ec4dc-53a3-47e7-b2b2-fc89bd9f15ba_2504cecc-358a-4823-928b-5b159f9d05bc_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/5d0ec4dc-53a3-47e7-b2b2-fc89bd9f15ba_2504cecc-358a-4823-928b-5b159f9d05bc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>44:54</itunes:duration>
-      <pubDate>Mon, 26 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
     </item>
   </channel>

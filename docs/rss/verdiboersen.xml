@@ -8,14 +8,23 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:32:09 +0000</lastBuildDate>
-    <pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:10:45 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
     <item>
-      <title> Vikingtid og dansketid</title>
+      <title>Lyset kommer (3:4)</title>
+      <description><![CDATA[Vannkraften er Norges hvite kull. Vi bryter med Sverige. Og arbeiderne tar plass ved bordet. Med historiker Terje Tvedt]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/c72de1cd-f3c2-403b-b63c-221c19734269_acf5b746-61d4-446d-b730-5880f860455c_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/c72de1cd-f3c2-403b-b63c-221c19734269_acf5b746-61d4-446d-b730-5880f860455c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>53:27</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    </item>
+    <item>
+      <title> Vikingtid og dansketid  (2:4)</title>
       <description><![CDATA[Fra imperium til koloni
-Med Terje Tvedt]]></description>
+Med  historikerTerje Tvedt]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/f3356acc-9267-44d2-b646-23e8125ec190_e2a9ee76-91ef-430c-a6bf-cf65bc95bcac_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/f3356acc-9267-44d2-b646-23e8125ec190_e2a9ee76-91ef-430c-a6bf-cf65bc95bcac_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>50:02</itunes:duration>
@@ -275,15 +284,6 @@ Et bidrag  til P2s beredskapsdag]]></description>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/5df20e5c-ebff-4608-b20e-5cebffc60830_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>56:18</itunes:duration>
       <pubDate>Wed, 24 Jun 2026 13:06:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/-6-wOyuq2UlpYr5-gLwDoAXkWJLGyBZAza4sSDq-xPuQ.jpg"/>
-    </item>
-    <item>
-      <title>Angrep  8:12</title>
-      <description><![CDATA[Nazi-Tyskland angriper og angriper]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/29e81f0b-8ecb-4292-a81f-0b8ecba29266_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/29e81f0b-8ecb-4292-a81f-0b8ecba29266_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:36</itunes:duration>
-      <pubDate>Wed, 24 Jun 2026 13:04:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/-6-wOyuq2UlpYr5-gLwDoAXkWJLGyBZAza4sSDq-xPuQ.jpg"/>
     </item>
   </channel>
