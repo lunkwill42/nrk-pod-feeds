@@ -1066,7 +1066,9 @@ const feeds = [
     "id": "noedsamtaler",
     "title": "De 30 siste fra Nødsamtaler",
     "season": "LATEST_SEASON",
-    "enabled": false
+    "enabled": false,
+    "ignore": true,
+    "hidden": true
   },
   {
     "id": "nokke_for_seg_sjoel",
