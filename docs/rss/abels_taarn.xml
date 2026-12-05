@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:09:45 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:18:42 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Er nettbanken din i fare?</title>
+      <description><![CDATA[KI har løst mattegåten om kryptering. Dessuten, overbeskytta barn kan bli syke. Og enhjørninghorn finnes ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/2660b16e-1daf-4b8c-967a-e5614cc18733_f5ccd60b-fd5b-4562-b807-02467c0ff8ba_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/2660b16e-1daf-4b8c-967a-e5614cc18733_f5ccd60b-fd5b-4562-b807-02467c0ff8ba_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:44</itunes:duration>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
+    </item>
     <item>
       <title>Kan man drikke for mye vann?</title>
       <description><![CDATA[Hvor mye kan for mye være? 
@@ -284,16 +293,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <itunes:duration>32:11</itunes:duration>
       <pubDate>Mon, 05 Oct 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
-    </item>
-    <item>
-      <title>Hva er inni et datasenter?</title>
-      <description><![CDATA[Håper det også finnes rom for folk der.
-Lurer du på de merkeligste saker og ting? Få svar fra Abels Tårns allvitende ekspertise!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/a8269b66-0e44-490d-a69b-660e44390d40_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/a8269b66-0e44-490d-a69b-660e44390d40_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:31</itunes:duration>
-      <pubDate>Fri, 02 Oct 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/3YxQmnhWKkiHyRQPbJ7IrQ3tO5rtJ9h_mWF8GJM-iwDA.jpg"/>
     </item>
   </channel>
 </rss>
