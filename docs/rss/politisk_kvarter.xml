@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:58:00 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:40:09 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg.jpg"/>
+    <item>
+      <title>Kva gjer MDG no?</title>
+      <description><![CDATA[Natta har gått. I dag skal Stortinget eigentleg vedta statsbudsjett. Vil MDG sette Støre-regjeringa i spel?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/c2c3be53-fe92-40cf-ab8e-58a27806feff_d6658bc1-6150-45d9-83b3-1d3a77b9b097_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/c2c3be53-fe92-40cf-ab8e-58a27806feff_d6658bc1-6150-45d9-83b3-1d3a77b9b097_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>15:09</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ZDf7HZC5jiiv2xGfoLxH-A7_f3c2xLZg-cHZ92brJWJA.jpg"/>
+    </item>
     <item>
       <title>Blir MDG urettferdig behandlet?</title>
       <description><![CDATA["En helt annen logikk kreves av MDG, enn av noen andre partier", mener Snorre Valen. Vi går inn i en dramatisk budsjett-helg.]]></description>
@@ -284,15 +293,6 @@ De svikter innbyggerne i små kommuner, mener Høyre.]]></description>
       <itunes:duration>15:03</itunes:duration>
       <pubDate>Tue, 27 Oct 2026 08:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/tqM_xgPF8GrMiEaH4WN4iQZpX67bLEHNsMBvewMuGNNQ.jpg"/>
-    </item>
-    <item>
-      <title>Nok for sjukehusa?</title>
-      <description><![CDATA[Sp vil ha betre sjukehusøkonomi og helsereform frå helseminister Vestre]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/3a70ad44-51b6-4b26-8b24-224c15fb169d_0cacc757-c540-478e-b440-92189b24968c_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/3a70ad44-51b6-4b26-8b24-224c15fb169d_0cacc757-c540-478e-b440-92189b24968c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>15:06</itunes:duration>
-      <pubDate>Mon, 26 Oct 2026 08:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Xe5pviBmOfRW2fD_afejDgE5m7pPfiFg9nzqU3NnMyZA.jpg"/>
     </item>
   </channel>
 </rss>

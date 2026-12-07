@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:18:42 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:39:12 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Unge har mindre sex</title>
+      <description><![CDATA[Ingen vet hvorfor. Dessuten, hjerneskade gjør at noen ser katteøyne på folk. Og ny tannbørste dreper plakk med strøm 
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/909139a8-199b-4055-bd87-eaf29960ba2a_8014a38c-992a-440c-8b34-7448495201e6_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/909139a8-199b-4055-bd87-eaf29960ba2a_8014a38c-992a-440c-8b34-7448495201e6_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>26:23</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw.jpg"/>
+    </item>
     <item>
       <title>Er nettbanken din i fare?</title>
       <description><![CDATA[KI har løst mattegåten om kryptering. Dessuten, overbeskytta barn kan bli syke. Og enhjørninghorn finnes ]]></description>
@@ -284,15 +294,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <itunes:duration>27:13</itunes:duration>
       <pubDate>Wed, 07 Oct 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
-    </item>
-    <item>
-      <title>Smarttelefon fører til færre fødsler</title>
-      <description><![CDATA[Forskere ser en sammenheng. Dessuten, KI må hallusinere mye mer, og en ny katteart er oppdaget]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/50077ba6-5d3c-48d8-877b-a65d3c98d8db_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/50077ba6-5d3c-48d8-877b-a65d3c98d8db_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>32:11</itunes:duration>
-      <pubDate>Mon, 05 Oct 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
     </item>
   </channel>
 </rss>

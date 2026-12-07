@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:57:24 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 06:02:00 +0100</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:39:44 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg"/>
+    <item>
+      <title>Budsjettkaos på Stortinget: Må Støre gå?</title>
+      <description><![CDATA[Klokka tikker mot fristen, men de rødgrønne partiene er fortsatt ikke enige.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/6a233b88-61e2-4244-8adb-1d18d9f7dc32_03d40e76-465a-4afb-8514-82586d3b9d86_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/6a233b88-61e2-4244-8adb-1d18d9f7dc32_03d40e76-465a-4afb-8514-82586d3b9d86_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>06:37</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ci0xIuJ89pw9MTyqltC5zgK2mdUtQlJ_nhbWp0ALFK8w.jpg"/>
+    </item>
     <item>
       <title>Vil ha slutt på KI-kundeservice</title>
       <description><![CDATA[Og i kveld starter håndball-EM for Norge.]]></description>
@@ -282,15 +291,6 @@ Oppdatert 06.11.2026 10.45 med at det var TV 2 som sendte «Married at first sig
       <itunes:duration>06:16</itunes:duration>
       <pubDate>Tue, 27 Oct 2026 05:59:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/hzrT4fssK3SB57Q9CCa78QUizSxJw-fLBgqKBj7xsCvA.jpg"/>
-    </item>
-    <item>
-      <title>I dag begynner egenberedskapsuka</title>
-      <description><![CDATA[Og det har vært valg i både Brasil og Serbia]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/67acb6df-879c-42e9-b9d3-7c9eceffc311_772fd585-25b7-43a2-b492-642661893fdc_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/67acb6df-879c-42e9-b9d3-7c9eceffc311_772fd585-25b7-43a2-b492-642661893fdc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>06:06</itunes:duration>
-      <pubDate>Mon, 26 Oct 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/hMtYey3b20ROBA0yrLq9qgWYCu2HMtAmreAxTPtO950g.jpg"/>
     </item>
   </channel>
 </rss>
