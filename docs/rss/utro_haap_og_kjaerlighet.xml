@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:28:42 +0000</lastBuildDate>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:20:47 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/i6WpRMdSUR8U5mKLWBcDAAGgUEsgdUJWSTNFpFaD-XUg.jpg"/>
+    <item>
+      <title>Sanna Sarromaa: Runde to</title>
+      <description><![CDATA[Hun ble skilt, fikk barn alene og fant kjærligheten igjen. Hun forteller om hvordan kjærlighet runde to er annerledes.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/24914de9-b389-46a6-b7ca-2314a0ca97c8_da660ab8-b77f-4567-bd57-b7c84ba5c446_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/24914de9-b389-46a6-b7ca-2314a0ca97c8_da660ab8-b77f-4567-bd57-b7c84ba5c446_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>54:04</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/F98rgoW1YibHVkUxxeFQnAz56BGprYyM8WmY__69IMOw.jpg"/>
+    </item>
     <item>
       <title>Panelet: Datingbrems og rottesafari</title>
       <description><![CDATA[Hva gjør man når kjæresten har et mindre sosialt behov enn en selv, og bør man varsle om en kollega som er utro?]]></description>
@@ -273,15 +282,6 @@
       <itunes:duration>43:52</itunes:duration>
       <pubDate>Thu, 01 Oct 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/ABcS20Evm0yPzrXcLPPoCQy23mhFxS2P6CAqAYaHduxg.jpg"/>
-    </item>
-    <item>
-      <title>Jonas Lihaug: Blitt voksen</title>
-      <description><![CDATA[Jonas Lihaug om hvordan han slet i ungdomstiden, møtet med den rette og den vanskelige veien til å bli far.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/f33e6685-185c-41b9-be66-85185c61b98e_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/utro_haap_og_kjaerlighet/f33e6685-185c-41b9-be66-85185c61b98e_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>47:38</itunes:duration>
-      <pubDate>Tue, 29 Sep 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/aoS11UGDQB0voQJDeM5CXgdO2T5B4L8cPsqq1_kp2uzg.jpg"/>
     </item>
   </channel>
 </rss>

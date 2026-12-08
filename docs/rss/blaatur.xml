@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:14:05 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:19:03 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
+    <item>
+      <title>Det uglamorøse swingerslivet</title>
+      <description><![CDATA[Olav åpner opp om rumpeproblematikk. Christian hisser seg opp av tanken på ris.  Emil er Emil.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/blaatur/5c42f7ca-04f1-426c-9f91-f619b8c010b7_117a8479-a9e8-4926-8d90-7654feb31bb6_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/blaatur/5c42f7ca-04f1-426c-9f91-f619b8c010b7_117a8479-a9e8-4926-8d90-7654feb31bb6_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>46:08</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
+    </item>
     <item>
       <title>Den viktige mobbingen</title>
       <description><![CDATA[Christian har spilt GTA 6. Emil har arrangert et Maskorama-aktig middagsselskap. Olav slår et slag for den viktige mobbingen.]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/blaatur/ece4efbc-70b1-4ba7-a4ef-bc70b14ba71e_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>36:59</itunes:duration>
       <pubDate>Tue, 19 May 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
-    </item>
-    <item>
-      <title>Åtte baconpølser og en gravferd</title>
-      <description><![CDATA[Olav har vært i bryllup. Christian gir bryllupstips. Emil har kjøpt solbriller.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/blaatur/610ec53c-f8e7-451d-8ec5-3cf8e7451d2f_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/blaatur/610ec53c-f8e7-451d-8ec5-3cf8e7451d2f_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:25</itunes:duration>
-      <pubDate>Tue, 12 May 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
     </item>
   </channel>

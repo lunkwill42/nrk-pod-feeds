@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:07:50 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 13:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:19:14 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 13:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg"/>
+    <item>
+      <title>Hvordan løfte kvinnefotballen?</title>
+      <description><![CDATA[Landslaget i fotball for kvinner kvalifiserer seg til VM hver gang. Hvorfor får de ikke mer oppmerksomhet?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/6ec2de7f-b165-463a-a569-349810c63194_d2b77222-bfaf-4ece-8e4a-7492167fd5a0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/6ec2de7f-b165-463a-a569-349810c63194_d2b77222-bfaf-4ece-8e4a-7492167fd5a0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>28:47</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 13:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/IZlw3wbllRC2PxPNPmGnJAatTFCGeSznJ0CwLZM3c2Mw.jpg"/>
+    </item>
     <item>
       <title>Jeg ser hvor du er, alltid</title>
       <description><![CDATA[Vi er mange som til enhver tid vet hvor de vi er glade i befinner seg. Det kan være beroligende og praktisk. Men når bikker det over fra omsorg og ro i sjela til kontroll og overvåking? 
@@ -275,16 +284,6 @@
       <itunes:duration>26:59</itunes:duration>
       <pubDate>Mon, 19 Oct 2026 12:30:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/0982GJqa15_4FWkEsd541A2STfcSyuurYXSv7ADLWHzg.jpg"/>
-    </item>
-    <item>
-      <title>Trumps USA: - Verdens mest slitsomme jobb</title>
-      <description><![CDATA[Ny pressetalskvinne klar, men løy hun første dag på jobb?  USA-eksperter svarer og oppsummerer uka med den amerikanske presidenten.
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/98a86b2b-c45d-4234-bcbf-6875ea872fb8_6fbe0f3e-8c43-4670-ab6f-846c4262db9e_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/98a86b2b-c45d-4234-bcbf-6875ea872fb8_6fbe0f3e-8c43-4670-ab6f-846c4262db9e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>55:22</itunes:duration>
-      <pubDate>Thu, 15 Oct 2026 14:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/fMmw4NN78tUHuRzFufJBlQCitqsyhdOCmKySSCGBH6AQ.jpg"/>
     </item>
   </channel>
 </rss>

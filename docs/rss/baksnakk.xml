@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:09:54 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:18:54 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    <item>
+      <title>Lekevenn, deprimert kjæreste og «I år au»-lekene</title>
+      <description><![CDATA[En lytter lurer på hvordan hun kan støtte kjæresten som går gjennom en depresjon, og Sade arrangerer «I år au»-lekene.  Send oss spørsmål i appen NRK Radio! :)]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/1abf2671-02b5-4308-9cf6-70c092f2aa8a_644d032d-401b-43de-be31-fe2d296061e0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/1abf2671-02b5-4308-9cf6-70c092f2aa8a_644d032d-401b-43de-be31-fe2d296061e0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>51:41</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    </item>
     <item>
       <title>Jule-starterpack, squishies og gave til crushet</title>
       <description><![CDATA[Sofie ringer julen inn med en jule-starterpack. 
@@ -330,17 +339,6 @@ Send oss spørsmål i appen NRK Radio! :)]]></description>
       <enclosure url="https://podkast.nrk.no/fil/baksnakk/c3693418-d130-450d-a934-18d130f50d77_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>40:38</itunes:duration>
       <pubDate>Fri, 28 Aug 2026 12:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
-    </item>
-    <item>
-      <title>Blackmail, skilte foreldre og «Skal vi danse»</title>
-      <description><![CDATA[Sade ble hacka på TikTok og mista brukeren sin i et halvt år.
-
-Send oss spørsmål i appen NRK Radio! :)]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/640c6373-cc0d-45d7-8c63-73cc0db5d70d_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/baksnakk/640c6373-cc0d-45d7-8c63-73cc0db5d70d_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>47:48</itunes:duration>
-      <pubDate>Tue, 25 Aug 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
     </item>
   </channel>

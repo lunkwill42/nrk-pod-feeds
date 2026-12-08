@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:39:44 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:19:35 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg"/>
+    <item>
+      <title>Nå blir det likere tilgang på abort i hele landet</title>
+      <description><![CDATA[Og hundrevis av barrnehageansatte tas ut i streik.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/716c43c1-bf13-4ad4-bdaa-39f409073dec_e7240979-7597-4c41-a614-b58f2dee2606_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/716c43c1-bf13-4ad4-bdaa-39f409073dec_e7240979-7597-4c41-a614-b58f2dee2606_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>07:01</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/z5kSpCco5Ol3jqTui3qNrQ-h3vrrMGr4tN6F2J_R7M5g.jpg"/>
+    </item>
     <item>
       <title>Budsjettkaos på Stortinget: Må Støre gå?</title>
       <description><![CDATA[Klokka tikker mot fristen, men de rødgrønne partiene er fortsatt ikke enige.]]></description>
@@ -282,15 +291,6 @@ Oppdatert 06.11.2026 10.45 med at det var TV 2 som sendte «Married at first sig
       <itunes:duration>06:44</itunes:duration>
       <pubDate>Wed, 28 Oct 2026 06:03:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/5276l66DvrPq8GHfMK5HIw5n4oeYuahW0CRWOpL0TLCA.jpg"/>
-    </item>
-    <item>
-      <title>Skoler merker en vekst i antall elever med spesielle behov</title>
-      <description><![CDATA[Og i går ble gullballen delt ut]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/bed9dada-7dc9-4f5f-b777-486da752c999_cbbf1060-a059-4065-929c-434a62f971dd_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/bed9dada-7dc9-4f5f-b777-486da752c999_cbbf1060-a059-4065-929c-434a62f971dd_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>06:16</itunes:duration>
-      <pubDate>Tue, 27 Oct 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/hzrT4fssK3SB57Q9CCa78QUizSxJw-fLBgqKBj7xsCvA.jpg"/>
     </item>
   </channel>
 </rss>

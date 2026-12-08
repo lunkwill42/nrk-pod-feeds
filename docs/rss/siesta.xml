@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:08:19 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:20:34 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 14:03:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>- Ikke si «casa kaos»</title>
+      <description><![CDATA[Markus har konfrontert en i pølsekø, Anna er forbanna på folk som sier «Casa kaos» og vi smalltalker sjokoladen smash. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/d749f9f5-8f86-4089-a45d-d2d3bf5a3bcb_682d5991-e7b6-4c44-96b3-8e2fa06c0a00_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/d749f9f5-8f86-4089-a45d-d2d3bf5a3bcb_682d5991-e7b6-4c44-96b3-8e2fa06c0a00_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>47:00</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 14:03:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>Markus synger uten ironi</title>
       <description><![CDATA[Markus synger genuint i ubehag, hva er det motsatte av en globus og legenden fra Finnsnes er tilbake. ]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/siesta/6316827b-96ae-475a-9aea-b35341bdf85a_453a0a41-a433-4459-8770-8c28e1e14249_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>35:31</itunes:duration>
       <pubDate>Thu, 29 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
-    </item>
-    <item>
-      <title>Tegna sin egen porno </title>
-      <description><![CDATA[Anna deler rare ting fra barndommen, sendinga blir avbrutt av selger og Markus forteller om sin nyvoksa ræv.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/4d7d61c4-959a-4755-b642-f9afebca0b92_2b39bc33-8f96-464c-8bc9-544e0ec25ab6_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/4d7d61c4-959a-4755-b642-f9afebca0b92_2b39bc33-8f96-464c-8bc9-544e0ec25ab6_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>45:44</itunes:duration>
-      <pubDate>Wed, 28 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
     </item>
   </channel>
