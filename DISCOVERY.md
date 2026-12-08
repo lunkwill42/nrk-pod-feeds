@@ -1,4 +1,6 @@
 # Podcast Discovery Changelog  
+### 2026-12-08  
+- Updated podcast 'Spor' (`spor`)  
 ### 2026-12-05  
 - Podcast 'Nødsamtaler' is considered obsolete and will be ignored in the future (`noedsamtaler`)  
 ### 2026-11-30  

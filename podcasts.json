@@ -1466,7 +1466,7 @@
         "id": "spor",
         "title": "De 30 siste fra Spor",
         "season": "LATEST_SEASON",
-        "enabled": true
+        "enabled": false
     },
     {
         "id": "sportsdesken_brenner",
