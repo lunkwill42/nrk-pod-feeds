@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:10:03 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 19:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:07:34 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 19:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw.jpg"/>
+    <item>
+      <title>Kraftig kritikk</title>
+      <description><![CDATA[Budsjettkaos og det motsatte av trygg styring er dommen fra opposisjonen etter at regjeringen ble reddet i siste liten.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/e04b03ca-5ac5-4b57-85da-f666ef887d56_3c29d621-b2d3-4d72-a145-e28c485a19e8_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/e04b03ca-5ac5-4b57-85da-f666ef887d56_3c29d621-b2d3-4d72-a145-e28c485a19e8_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>59:02</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 19:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/-ByhA_jQcNWsKc4J28Xwbg8bsAFHzgV0OZTnwjXilx-Q.jpg"/>
+    </item>
     <item>
       <title>Kan ende i regjeringskrise</title>
       <description><![CDATA[Fortsatt ingen enighet mellom de rødgrønne etter hastemøter. Mandag skal Stortinget stemme om budsjettet.]]></description>
@@ -278,15 +287,6 @@
       <itunes:duration>59:02</itunes:duration>
       <pubDate>Tue, 27 Oct 2026 19:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/oJ7Z7zaTMV5HPu-4dpqy4A3ytJA8KwNsdwT4uoagMtog.jpg"/>
-    </item>
-    <item>
-      <title>Studentene vant valget i Serbia</title>
-      <description><![CDATA[Men hvem skal styre landet nå?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/9f9e641c-1edc-4093-a613-99cf7f466526_5485940e-72ac-404d-a1b5-cef9da2809a3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/9f9e641c-1edc-4093-a613-99cf7f466526_5485940e-72ac-404d-a1b5-cef9da2809a3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>59:03</itunes:duration>
-      <pubDate>Mon, 26 Oct 2026 19:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/jCrK7wfy43Bx1yum52TPcgwSsbvV9DKE9HJHLgGxr7dA.jpg"/>
     </item>
   </channel>
 </rss>

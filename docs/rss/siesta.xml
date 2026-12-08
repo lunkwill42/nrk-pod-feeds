@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:10:32 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:08:19 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>Markus synger uten ironi</title>
+      <description><![CDATA[Markus synger genuint i ubehag, hva er det motsatte av en globus og legenden fra Finnsnes er tilbake. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/ad72668f-58b1-4095-b829-40f084aa887a_daba56b5-cee6-4722-b9fe-ec6e7936253e_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/ad72668f-58b1-4095-b829-40f084aa887a_daba56b5-cee6-4722-b9fe-ec6e7936253e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>51:02</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>Vi lager forferdelig julesang</title>
       <description><![CDATA[Hva betyr fallabang, hvem lager best julelåt i Quizmasvang og hva synes vikar Ingrid Waaler om Vazelinas hjulkalender? ]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/siesta/4d7d61c4-959a-4755-b642-f9afebca0b92_2b39bc33-8f96-464c-8bc9-544e0ec25ab6_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>45:44</itunes:duration>
       <pubDate>Wed, 28 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
-    </item>
-    <item>
-      <title>Vi blir hjemsøkt </title>
-      <description><![CDATA[Det kommer et spøkelse i studio, Anna er forbanna på influenser-mødre og hvorfor har ingen telefonsvarer lenger?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/ee709c06-9c23-428b-8a66-eb302eae596f_9a5aeaac-eedf-408f-b3d8-103b91680d6d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/ee709c06-9c23-428b-8a66-eb302eae596f_9a5aeaac-eedf-408f-b3d8-103b91680d6d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>44:37</itunes:duration>
-      <pubDate>Tue, 27 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
     </item>
   </channel>
