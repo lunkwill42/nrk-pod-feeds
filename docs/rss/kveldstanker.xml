@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:19:46 +0000</lastBuildDate>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:51:55 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA.jpg"/>
+    <item>
+      <title>Spor - med Lena Lindahl</title>
+      <description><![CDATA[- Jeg tror vi kan føle oss alene fordi vi ikke ser noen spor vi trenger å se, forteller Lena Lindahl.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/96baaed7-4bde-4e6e-8b44-4137bca25b63_7ad7dc20-07af-456e-84b9-9ee033c158ce_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/96baaed7-4bde-4e6e-8b44-4137bca25b63_7ad7dc20-07af-456e-84b9-9ee033c158ce_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>03:11</itunes:duration>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ZUzTnffMeIYeVXHPrezMyAIgRhMGO8XXqyTxIEpvuOxA.jpg"/>
+    </item>
     <item>
       <title>Jolegåva - med Marie Tveiten</title>
       <description><![CDATA[Kor tidleg i forhaldet kan ein kjøpe jolegåve til kvarandre, undrar musikaren og forfatteren Marie Tveiten.]]></description>
@@ -273,15 +282,6 @@
       <itunes:duration>03:02</itunes:duration>
       <pubDate>Wed, 02 Sep 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/ZUzTnffMeIYeVXHPrezMyAIgRhMGO8XXqyTxIEpvuOxA.jpg"/>
-    </item>
-    <item>
-      <title>Laksekongen - med Svein Sæter</title>
-      <description><![CDATA[Noen ganger er det med konger som med små barn, forteller forfatteren Svein Sæter]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/9d7c99e8-f5dd-4dd6-bc99-e8f5ddddd649_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/9d7c99e8-f5dd-4dd6-bc99-e8f5ddddd649_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>03:05</itunes:duration>
-      <pubDate>Tue, 01 Sep 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/5wWhHh0P4y7wm8X5dNHN4ANDF_rZAE1cpXHMxj7Dsy7A.jpg"/>
     </item>
   </channel>
 </rss>

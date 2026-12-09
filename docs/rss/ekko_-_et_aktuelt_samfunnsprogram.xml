@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:19:14 +0000</lastBuildDate>
-    <pubDate>Tue, 08 Dec 2026 13:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:51:22 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg"/>
+    <item>
+      <title>Prisvinner på kant med stormaktene</title>
+      <description><![CDATA[Navanethem "Navi" Pillay er i Norge for å få Nobels fredspris. Hun blir møtt med hyllest, men også boikott og fordømmelse. Hvorfor?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/c4e47888-1719-47bc-a78f-19362909a84e_73bd28e3-a574-4d3d-9988-f9c3704c43aa_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/c4e47888-1719-47bc-a78f-19362909a84e_73bd28e3-a574-4d3d-9988-f9c3704c43aa_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>21:26</itunes:duration>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/jqn7ehkLEx5U28cW0mHvtgYNILb6AW4OlFAllczUq-fg.jpg"/>
+    </item>
     <item>
       <title>Hvordan løfte kvinnefotballen?</title>
       <description><![CDATA[Landslaget i fotball for kvinner kvalifiserer seg til VM hver gang. Hvorfor får de ikke mer oppmerksomhet?]]></description>
@@ -275,15 +284,6 @@
       <itunes:duration>21:17</itunes:duration>
       <pubDate>Tue, 20 Oct 2026 13:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/NANtm5fwWyUMvh7mAocz5wUTTxcLjDGKxHPizMW-vffQ.jpg"/>
-    </item>
-    <item>
-      <title>Partiet som blør</title>
-      <description><![CDATA[Kirsti Bergstø styrer et SV som få velgere vil ha. Det krever hardt arbeid å komme ut av skyggenes dal.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/aa0eddc4-2cde-4387-a10f-8401843d3908_34199aea-9f1d-442d-9fbc-148a759fbc45_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/aa0eddc4-2cde-4387-a10f-8401843d3908_34199aea-9f1d-442d-9fbc-148a759fbc45_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>26:59</itunes:duration>
-      <pubDate>Mon, 19 Oct 2026 12:30:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/0982GJqa15_4FWkEsd541A2STfcSyuurYXSv7ADLWHzg.jpg"/>
     </item>
   </channel>
 </rss>

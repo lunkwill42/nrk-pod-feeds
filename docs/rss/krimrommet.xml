@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:51:54 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:51:47 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/9s7r4W9JRoHjl5heQsPeSw2Frscc6THutLMdeUJKXX2A.jpg"/>
+    <item>
+      <title>Sadistdrapet i Florida</title>
+      <description><![CDATA[Høsten 2025, reiser Sonia Exelby fra England til USA for å møte en fremmed mann. En mann som kaller seg "Alpha Sadist". ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/krimrommet/7766691a-6ebe-4ce0-a59a-3c7606b9f96c_7c3d38bf-dd50-48c4-be3a-15f066b04022_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/krimrommet/7766691a-6ebe-4ce0-a59a-3c7606b9f96c_7c3d38bf-dd50-48c4-be3a-15f066b04022_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>28:02</itunes:duration>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/1haH_VhYmbp8Rc2X1YIlvQsjTTFo5-B-7hEBOXw0ARiw.jpg"/>
+    </item>
     <item>
       <title>Babyfabrikken (2): Skrekkens hus</title>
       <description><![CDATA[I mai 2025 rykker politiet ut til en overdådig familiebolig i utkanten av Los Angeles. Der gjør de et sjokkerende funn. ]]></description>
@@ -272,15 +281,6 @@
       <itunes:duration>20:22</itunes:duration>
       <pubDate>Thu, 18 Jun 2026 15:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/PbJ68jKD6tr8OGjheHmRegd_p7yo5PVxIG1XHUKHDaxQ.jpg"/>
-    </item>
-    <item>
-      <title>Wangen (5): Pute eller ikke pute?</title>
-      <description><![CDATA[Retten skal avgjøre om Steinar Wangen har drept med pute eller medvirket til selvmord.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/krimrommet/354d2628-936c-4b8d-8d26-28936c8b8d44_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/krimrommet/354d2628-936c-4b8d-8d26-28936c8b8d44_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>24:27</itunes:duration>
-      <pubDate>Wed, 17 Jun 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/E41s7mA4f7-vqNBXfc2xYQb67M3CK7QJMQPenwNdZzJg.jpg"/>
     </item>
   </channel>
 </rss>

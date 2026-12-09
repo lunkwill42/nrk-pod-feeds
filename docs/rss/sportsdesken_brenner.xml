@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:52:54 +0000</lastBuildDate>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:52:44 +0000</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aAsmlAkvcoY2RTYmfdd4hw7kX_jBjXf6NZcY-lrmV2kw.jpg"/>
+    <item>
+      <title>Who let the dogs out?</title>
+      <description><![CDATA[Det ble pinlig allsang på Ullevål da fotballjentene feiret VM, og en opprørt løpelegende går hardt ut mot Therese Johaugs maraton.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/sportsdesken_brenner/c0b86679-67c3-4d36-b41c-ea12bee8eb70_e9d340b8-ef17-41ec-86b7-fa51507741c8_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/sportsdesken_brenner/c0b86679-67c3-4d36-b41c-ea12bee8eb70_e9d340b8-ef17-41ec-86b7-fa51507741c8_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>44:08</itunes:duration>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/aAsmlAkvcoY2RTYmfdd4hw7kX_jBjXf6NZcY-lrmV2kw.jpg"/>
+    </item>
     <item>
       <title>Unghingster med morrabrød</title>
       <description><![CDATA[Klæbo kaller sine rivaler «to unghingster med morrabrød». Mia og Espen ryker i tottene på hverandre. Igjen. ]]></description>
@@ -292,15 +301,6 @@ Og hvorfor har NFF byttet ut de sorte søppelsekkene med viking-pels nå rett f�
       <enclosure url="https://podkast.nrk.no/fil/sportsdesken_brenner/42a9c5f9-fb2d-423b-a9c5-f9fb2d823b4e_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>38:27</itunes:duration>
       <pubDate>Wed, 20 May 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/aAsmlAkvcoY2RTYmfdd4hw7kX_jBjXf6NZcY-lrmV2kw.jpg"/>
-    </item>
-    <item>
-      <title>Cupfinalen: Fram med daiene!</title>
-      <description><![CDATA[Sportsdesken er preget av en hes Mia etter cupfinalen mellom Brann og Bodø/Glimt: –Jeg gråt og jeg tisset på meg!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/sportsdesken_brenner/adacbcec-3975-4d6d-acbc-ec39751d6d3f_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/sportsdesken_brenner/adacbcec-3975-4d6d-acbc-ec39751d6d3f_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:55</itunes:duration>
-      <pubDate>Wed, 13 May 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/aAsmlAkvcoY2RTYmfdd4hw7kX_jBjXf6NZcY-lrmV2kw.jpg"/>
     </item>
   </channel>
