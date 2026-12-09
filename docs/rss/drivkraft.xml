@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:07:42 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 13:30:00 +0100</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:46:39 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 16:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/ECKert5VSxC1-k29CwbWFAjg4EiyVyRCO5g4y9UH5BSA.jpg"/>
+    <item>
+      <title>Trude Drevland</title>
+      <description><![CDATA[–Jeg håper jeg en dag dør brått og deilig, sier den tidligere ordføreren, som nå er nominert til Årets Bergenser 2026]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/drivkraft/b45b91bb-cfcc-4a89-bfd5-6454071763ee_5e2bc590-d0df-40c8-9c91-6f9c5eaba44a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/b45b91bb-cfcc-4a89-bfd5-6454071763ee_5e2bc590-d0df-40c8-9c91-6f9c5eaba44a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:13</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ty8XIzpFCDHAm4KcSZurBg9Pwow2UIj8G4XgZHlkUOtA.jpg"/>
+    </item>
     <item>
       <title>Levi Henriksen</title>
       <description><![CDATA[– Å få barna sine hjem til jul er noe av det fineste som finnes, sier forfatteren som omtaler seg selv som en ufrivillig julegladgutt. 
@@ -280,15 +289,6 @@ _ Bergenspatrioten jukset seg til fotballagent lisens.
       <itunes:duration>57:14</itunes:duration>
       <pubDate>Mon, 12 Oct 2026 13:28:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/S4vgMUh4dHOt6A1_aFo64gJ972CtWohb1TZOHdg7SBQQ.jpg"/>
-    </item>
-    <item>
-      <title>Dag Simastuen</title>
-      <description><![CDATA[– Det ER en guttedrøm, og ikke  oppskrytt, mener en av landets mest erfarne jagerflygere]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/drivkraft/d57ed2e8-7244-4e82-9293-a8e976a60e12_722fb26a-52d8-455f-af61-545f4b1becab_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/drivkraft/d57ed2e8-7244-4e82-9293-a8e976a60e12_722fb26a-52d8-455f-af61-545f4b1becab_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:00</itunes:duration>
-      <pubDate>Thu, 08 Oct 2026 13:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ta_WkgnhE-IJIuq8tlsaSQp9jDxmIRCf4mLTFXRHJ1og.jpg"/>
     </item>
   </channel>
 </rss>

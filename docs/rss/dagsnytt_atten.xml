@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:07:34 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 19:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:46:33 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 19:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw.jpg"/>
+    <item>
+      <title>Ytre høyre-partiet AfD får regjeringsmakt i Sachsen-Anhalt</title>
+      <description><![CDATA[Første gang siden andre verdenskrig at ytre-høyre får regjeringsmakt i en tysk delstat.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/e667b10b-e30e-4bc5-81c1-33009cdcd095_9147da55-6ffe-4171-98d9-2510e226b0d3_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/e667b10b-e30e-4bc5-81c1-33009cdcd095_9147da55-6ffe-4171-98d9-2510e226b0d3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>59:02</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 19:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/yX_zqG2TF1-_V6p5AZ-1NAJJUqOqBQIZFS6b8cZxZXFw.jpg"/>
+    </item>
     <item>
       <title>Kraftig kritikk</title>
       <description><![CDATA[Budsjettkaos og det motsatte av trygg styring er dommen fra opposisjonen etter at regjeringen ble reddet i siste liten.]]></description>
@@ -278,15 +287,6 @@
       <itunes:duration>59:02</itunes:duration>
       <pubDate>Wed, 28 Oct 2026 19:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/X685sMS2dW0V4wtQXs3OdAl7sBCXYbWqveESVIUopoNg.jpg"/>
-    </item>
-    <item>
-      <title>Støre og Stubb har snakket med Putin</title>
-      <description><![CDATA[Norges statsminister og Finlands president har i dag hatt en telefonsamtale med Putin om Ukraina-krigen. Danmarks statsminister Mette Frederiksen reagerer kraftig.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/04b37e5b-b956-4145-97ca-aeb075da7f7e_a3d844c6-d00c-4249-98e9-46f2785b8479_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/04b37e5b-b956-4145-97ca-aeb075da7f7e_a3d844c6-d00c-4249-98e9-46f2785b8479_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>59:02</itunes:duration>
-      <pubDate>Tue, 27 Oct 2026 19:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oJ7Z7zaTMV5HPu-4dpqy4A3ytJA8KwNsdwT4uoagMtog.jpg"/>
     </item>
   </channel>
 </rss>

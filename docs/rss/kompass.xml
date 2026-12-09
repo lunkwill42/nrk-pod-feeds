@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:17:20 +0000</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 06:05:00 +0100</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:46:48 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 06:06:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/oRq5i_gA9ar2PEwFR5tG1QtpwR7B2D_eCu1qGi1vMgSw.jpg"/>
+    <item>
+      <title>Mitt indre kompass: Samuel Massie</title>
+      <description><![CDATA[Et år på folkehøgskole vekket eventyreren i "problembarnet" Samuel Massie. Men hvordan hadde det seg at han og bestefar ble bestekompiser?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/07790206-7c5e-4224-84ee-a42ca157e1df_9688daad-5d06-4ca6-a14d-f69659148160_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/07790206-7c5e-4224-84ee-a42ca157e1df_9688daad-5d06-4ca6-a14d-f69659148160_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:30</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 06:06:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/w7LK-XmT-nauMws4ljc10AD2sZIHo0TeAqPaL0edBfeQ.jpg"/>
+    </item>
     <item>
       <title>Mitt spesielle 2026: Sigbjørn Skåden</title>
       <description><![CDATA[Han vant Nordisk Råds litteraturpris for "Planterhaug". Da ble boka revet ut av butikkhyllene. Hvordan har det vært å oppleve slik suksess? Og hvordan har det samiske miljøet reagert på boka som mange har kalt "samisk Twin Peaks"?
@@ -272,15 +281,6 @@
       <enclosure url="https://podkast.nrk.no/fil/kompass/4f3cacb3-d381-4f0e-bcac-b3d3815f0e63_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>16:35</itunes:duration>
       <pubDate>Fri, 19 Dec 2025 12:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/khW4fQHrsN7hz1z7ittjMwGFbOrwj3OUnhgvGbMQi1uQ.jpg"/>
-    </item>
-    <item>
-      <title>Juleevangeliet forklart: I Maria og Josefs fotspor (6:10)</title>
-      <description><![CDATA[Hvordan var det for Maria å gå høygravid fra Nasaret til Betlehem? Hvis det er sant, kan vi bare bøye oss i ørkenstøvet, alle mann. En av etappene går fra Jeriko og er på tusen høydemeter.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/f1b8cd16-a51e-4094-b8cd-16a51e509413_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kompass/f1b8cd16-a51e-4094-b8cd-16a51e509413_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>19:10</itunes:duration>
-      <pubDate>Fri, 19 Dec 2025 11:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/khW4fQHrsN7hz1z7ittjMwGFbOrwj3OUnhgvGbMQi1uQ.jpg"/>
     </item>
   </channel>
