@@ -1,5 +1,7 @@
 # Podcast Discovery Changelog  
 ### 2026-12-10  
+- Updated podcast 'Kringkastingsorkestret ' (`kringkastingsorkestret_`)  
+### 2026-12-10  
 - Updated podcast 'Eventyrerne' (`eventyrerne`)  
 ### 2026-12-08  
 - Updated podcast 'Spor' (`spor`)  
