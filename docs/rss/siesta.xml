@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:13:06 +0000</lastBuildDate>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:51:45 +0000</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>To skitne julenisser </title>
+      <description><![CDATA[Markus leverer sylskarp stand up om statsbudsjettet,  hvem er best julenisse og hvorfor har vi mandel i grøten?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/c3dca594-947e-4770-8ac7-0f84087c82bf_63e40569-d9f2-4d9d-92fc-54de952bb618_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/c3dca594-947e-4770-8ac7-0f84087c82bf_63e40569-d9f2-4d9d-92fc-54de952bb618_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>49:09</itunes:duration>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>Får åpna gaver</title>
       <description><![CDATA[Finn Glede deler ut ny kalendendergave, Markus har marinert fingeren sin i noe vi skal gjette på og Daniels dokumentar episode 4 er ute!]]></description>
@@ -272,15 +281,6 @@
       <itunes:duration>43:13</itunes:duration>
       <pubDate>Mon, 02 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
-    </item>
-    <item>
-      <title>Markus intervjuer Desta Beeder</title>
-      <description><![CDATA[Det blir halloquizvang, Markus intervjuer Desta Beeder og vi avslører den aller siste kandidaten i jakten etter Norges beste pub!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/27614619-a145-46cc-8125-dd9c80a54a82_2081153f-7e2b-4888-ac54-1f8d7cd46786_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/27614619-a145-46cc-8125-dd9c80a54a82_2081153f-7e2b-4888-ac54-1f8d7cd46786_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>45:53</itunes:duration>
-      <pubDate>Fri, 30 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/lJmvK3COPy0HA6IcmQ0I5gnctP_896FNVyVURSJ_6Xqw.jpg"/>
     </item>
   </channel>
 </rss>

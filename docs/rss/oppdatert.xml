@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:52:19 +0000</lastBuildDate>
-    <pubDate>Wed, 09 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:51:23 +0000</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg"/>
+    <item>
+      <title>Filmen «Naza»: Eit politisk jordskjelv i Israel</title>
+      <description><![CDATA[Filmskaparen har blitt truga på livet. Korfor er dokumentaren så omstridd?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/fc064aef-9855-4551-b34b-ca056e8a31c5_775a7cb6-b7eb-43a2-a29a-05b68743e501_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/fc064aef-9855-4551-b34b-ca056e8a31c5_775a7cb6-b7eb-43a2-a29a-05b68743e501_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>20:31</itunes:duration>
+      <pubDate>Thu, 10 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Rp1iAQoSnRpBuvl1bCjZNQ5opijGFakci4wnL0aG-Vgg.jpg"/>
+    </item>
     <item>
       <title>Nytt verdskart: Har vi blitt «lurt» i 500 år?</title>
       <description><![CDATA[Slik kjempa Moky Makura fram det nye kartet.]]></description>
@@ -22,8 +31,8 @@
       <itunes:image href="https://gfx.nrk.no/bGUViBp5sDVBp5JrxBaYdw5Byi3B4QHAtjbQMI9DCwmA.jpg"/>
     </item>
     <item>
-      <title>Støres hodepine: Krisen som nesten felte ham</title>
-      <description><![CDATA[Det har vært dramatiske dager på Stortinget. Men hva skjedde i kulissene?]]></description>
+      <title>Støres krise: Maktspillet i kulissene</title>
+      <description><![CDATA[Det har vært dramatiske dager på Stortinget. Er faren over nå?]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/caf96861-717e-4a9b-bb44-623650a169b2_e769bca8-3972-45f2-bc75-41ea349b92a2_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/oppdatert/caf96861-717e-4a9b-bb44-623650a169b2_e769bca8-3972-45f2-bc75-41ea349b92a2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>15:26</itunes:duration>
@@ -274,15 +283,6 @@
       <itunes:duration>15:57</itunes:duration>
       <pubDate>Tue, 03 Nov 2026 05:59:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/eK-HNl359cZCwXUHqIVzRQqpP4W1vLQEcso_5Q39FwAg.jpg"/>
-    </item>
-    <item>
-      <title>Før Trump: Slik skapte de Maga</title>
-      <description><![CDATA[Mange tror Trump skapte bevegelsen. Men ideologien ble skapt for flere tiår siden. Kan dagens Maga overleve uten Trump?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/b5a54a22-ef2a-4739-a34d-900ca0257287_cbc010ec-390f-4798-b4db-36c8c818dcac_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/oppdatert/b5a54a22-ef2a-4739-a34d-900ca0257287_cbc010ec-390f-4798-b4db-36c8c818dcac_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>22:17</itunes:duration>
-      <pubDate>Mon, 02 Nov 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ueqMkdo8e6E3yIqMy8iUCw6rpQG5c7sXsYcib4ou7s9A.jpg"/>
     </item>
   </channel>
 </rss>

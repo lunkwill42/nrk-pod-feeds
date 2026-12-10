@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:51:37 +0000</lastBuildDate>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:51:10 +0000</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
+    <item>
+      <title>Få på pumpet!</title>
+      <description><![CDATA[Anne har vært rasende på trening, Rune har fått en ekstra bursdag og vi står i en lytterstorm!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lindmo_og_co/90be4032-8a87-43e4-a8f2-cc0da12ef892_3715d4cf-9983-45b0-86c1-01f9d89efae9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/90be4032-8a87-43e4-a8f2-cc0da12ef892_3715d4cf-9983-45b0-86c1-01f9d89efae9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>22:31</itunes:duration>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
+    </item>
     <item>
       <title>Sotteseng og babystemme</title>
       <description><![CDATA[ Anne er syk alene for første gang, Rune har blitt nyst i ansiktet og vi vurderer Black Friday-tilbud på prostataundersøkelse.]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/8ceb61b9-4555-4fd7-ab61-b94555cfd7d1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>24:27</itunes:duration>
       <pubDate>Thu, 12 Feb 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
-    </item>
-    <item>
-      <title>Bodyshots og Bobbysocks</title>
-      <description><![CDATA[Om bursdagsfeiringer, nakenteater og svake motevalg.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lindmo_og_co/32c5e596-1411-47bf-85e5-961411a7bf47_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/32c5e596-1411-47bf-85e5-961411a7bf47_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>23:03</itunes:duration>
-      <pubDate>Thu, 05 Feb 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
     </item>
   </channel>

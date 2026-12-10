@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:12:43 +0000</lastBuildDate>
-    <pubDate>Wed, 09 Dec 2026 19:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:50:31 +0000</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 19:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw.jpg"/>
+    <item>
+      <title>Nobels fredspris delt ut i dag</title>
+      <description><![CDATA[Fredsprisvinner Navi Pillay sier at hun står for arbeidet som leder av etterforskningen av Gaza-krigen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/bf4190d1-4a0f-4c68-9dc6-feb7ded5b62c_a09d2908-168a-4665-a3d7-b9c4ebb40cb0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/bf4190d1-4a0f-4c68-9dc6-feb7ded5b62c_a09d2908-168a-4665-a3d7-b9c4ebb40cb0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>59:02</itunes:duration>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/uRpH01aXUK_jdeucUt1B_wIKQa0sTA2EJJ8Xq08HryjQ.jpg"/>
+    </item>
     <item>
       <title>Venstre vil ha kunnskapsministeren på banen</title>
       <description><![CDATA[Samfundet skole i Egersund får pålegg av Utdanningsdirektoratet om å legge om undervisningen.]]></description>
@@ -278,15 +287,6 @@
       <itunes:duration>59:02</itunes:duration>
       <pubDate>Fri, 30 Oct 2026 19:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/-XWIxsDOiZyIPXkBFPt4xQLt_dfpVSt3tKZ6l3sK4lMQ.jpg"/>
-    </item>
-    <item>
-      <title>Kritiserer barselomsorgen</title>
-      <description><![CDATA[Helsdirektoratet skal spørre alle kvinner i barsel om psykisk helse. Det får kritikk fra Barselopprøret.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/32af4f7c-3a99-4c1d-bf45-62500faab283_4975912a-e70b-4e15-89af-4d59c51ae05a_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/32af4f7c-3a99-4c1d-bf45-62500faab283_4975912a-e70b-4e15-89af-4d59c51ae05a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>59:03</itunes:duration>
-      <pubDate>Thu, 29 Oct 2026 19:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/JiVOy81oFdtHkeQx-VG0dQ85Ch7HQVt9i9_ruUC6EdvQ.jpg"/>
     </item>
   </channel>
 </rss>
