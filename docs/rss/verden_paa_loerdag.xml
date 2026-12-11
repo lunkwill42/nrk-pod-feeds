@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:58:23 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:20:04 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/VrUfyeq5_4iucMYKTPh1Sw37Ex-urgKCmFtXXCmBuwag.jpg"/>
+    <item>
+      <title>Nobels fredspris - og hva så?</title>
+      <description><![CDATA[Verdens mest prestisjetunge pris, blir det sagt. Men hvordan går det egentlig med fredsprisvinnerne og kampsakene deres etterpå?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/verden_paa_loerdag/9d134aad-8f5d-4eec-b973-25ebca7b2616_97140014-0042-4b53-a8b7-6d0c40763543_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/verden_paa_loerdag/9d134aad-8f5d-4eec-b973-25ebca7b2616_97140014-0042-4b53-a8b7-6d0c40763543_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>22:16</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/lN-BOnFvJO01GP2axBilPArZILxo6IiEIv5RpzPMqr9A.jpg"/>
+    </item>
     <item>
       <title>Hvem overtar verdens mest umulige jobb?</title>
       <description><![CDATA[FN skal ha en ny generalsekretær, men klarer land som er i konflikt med hverandre å bli enige om en ny leder?]]></description>
@@ -279,15 +288,6 @@
       <itunes:duration>14:16</itunes:duration>
       <pubDate>Fri, 22 May 2026 05:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/7ciyMtJLE-7dzRsS7xFiUQPMZAxey40FFyaxUR7tZB-g.jpg"/>
-    </item>
-    <item>
-      <title>Rosablogger mot Putin</title>
-      <description><![CDATA[Hva er det som skjer i Russland når influenser Victoria Bonya begynner å kritisere Putin?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/verden_paa_loerdag/ec28ccd1-16ad-4631-a8cc-d116ad9631c4_2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/verden_paa_loerdag/ec28ccd1-16ad-4631-a8cc-d116ad9631c4_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>12:11</itunes:duration>
-      <pubDate>Wed, 13 May 2026 06:04:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/bqBiAXkBD9HPrzJ3NGjhTAg_wFpdUam_fVcMa8ChQkNA.jpg"/>
     </item>
   </channel>
 </rss>

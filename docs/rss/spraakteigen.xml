@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:58:11 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:19:54 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/NQ4-0nzQwU3eDOBQjkKs7AUjzL5cIoZddjdh9czabkeg.jpg"/>
+    <item>
+      <title>Kæm feis - sier mye om norsk språk</title>
+      <description><![CDATA[Genus, gradbøying, sikkert. Det er mange nyanser i språket. Og vi skal tenke høyt om koffert og tospråklighet.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/spraakteigen/d65c8c8f-c0e4-400e-86a9-5a446fb402c4_4c3ee7cd-dfff-406c-84da-4b61f2c85ea5_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/spraakteigen/d65c8c8f-c0e4-400e-86a9-5a446fb402c4_4c3ee7cd-dfff-406c-84da-4b61f2c85ea5_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:15</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/2TvOfsrDcr5auT3M1LgFigvBNIkGwBHcYHL4J_JYW50Q.jpg"/>
+    </item>
     <item>
       <title>Nåtida i fortida er framtida</title>
       <description><![CDATA[Hva menes det med at noe er tidenes et eller annet? Hvordan brukes årsak og orsak, og disse ulike tisse-ordene. Hvor er de fra?]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/spraakteigen/cdda0f97-39de-485e-9a0f-9739de585eec_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>57:15</itunes:duration>
       <pubDate>Fri, 13 Mar 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/r7bD_6_Xj76xX8kpaOP6eg2L-w_TLHgVv1JlPjGwqVHg.jpg"/>
-    </item>
-    <item>
-      <title>Stilig på måfå?</title>
-      <description><![CDATA[Bruker du pronomenet hvis? Hva betyr tjåke? Det er forskjell på spratt og sprettet, så man kan ikke bruke det på måfå - som betyr?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/spraakteigen/957526df-9b06-403d-b526-df9b06a03de5_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/spraakteigen/957526df-9b06-403d-b526-df9b06a03de5_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:40</itunes:duration>
-      <pubDate>Fri, 06 Mar 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/r7bD_6_Xj76xX8kpaOP6eg2L-w_TLHgVv1JlPjGwqVHg.jpg"/>
     </item>
   </channel>

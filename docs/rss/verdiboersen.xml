@@ -8,13 +8,24 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:10:45 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:20:13 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 11:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
     <item>
+      <title> Norge - en uventet suksess (4:4)</title>
+      <description><![CDATA[Hvorfor  blir Norge i stadig kåret som verdens mest velstående og demokratiske land?
+Med historiker Terje Tvedt]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/453fcbf0-493b-43e7-9ee4-3c0e36b9198a_f0a64865-035c-4d51-9ad3-80989e632f46_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/453fcbf0-493b-43e7-9ee4-3c0e36b9198a_f0a64865-035c-4d51-9ad3-80989e632f46_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>50:47</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 11:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    </item>
+    <item>
       <title>Lyset kommer (3:4)</title>
-      <description><![CDATA[Vannkraften er Norges hvite kull. Vi bryter med Sverige. Og arbeiderne tar plass ved bordet. Med historiker Terje Tvedt]]></description>
+      <description><![CDATA[ Vi bryter med Sverige. Arbeiderne tar plass ved bordet.  og fossene legges i rør.
+Med historiker Terje Tvedt]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/c72de1cd-f3c2-403b-b63c-221c19734269_acf5b746-61d4-446d-b730-5880f860455c_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/c72de1cd-f3c2-403b-b63c-221c19734269_acf5b746-61d4-446d-b730-5880f860455c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>53:27</itunes:duration>
@@ -23,8 +34,8 @@
     </item>
     <item>
       <title> Vikingtid og dansketid  (2:4)</title>
-      <description><![CDATA[Fra imperium til koloni
-Med  historikerTerje Tvedt]]></description>
+      <description><![CDATA[Fra stolt imperium til koloni under den danske kongen
+Med historiker Terje Tvedt]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/f3356acc-9267-44d2-b646-23e8125ec190_e2a9ee76-91ef-430c-a6bf-cf65bc95bcac_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/f3356acc-9267-44d2-b646-23e8125ec190_e2a9ee76-91ef-430c-a6bf-cf65bc95bcac_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>50:02</itunes:duration>
@@ -32,8 +43,9 @@ Med  historikerTerje Tvedt]]></description>
       <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
     </item>
     <item>
-      <title>Norge før "Norge" (1:4)</title>
-      <description><![CDATA[Et land av vann og jern. Med historiker Terje Tvedt.]]></description>
+      <title>Da de første kom  (1:4)</title>
+      <description><![CDATA[Norge - et land av vann og jern. Kan det forklare hvorfor vi fikk så sent en stat?
+Med historiker Terje Tvedt]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/0508d620-6927-4cc3-984e-9694475866ea_ba8c711d-1ab7-48c8-b786-86f213140e1b_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/0508d620-6927-4cc3-984e-9694475866ea_ba8c711d-1ab7-48c8-b786-86f213140e1b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>48:24</itunes:duration>
@@ -275,15 +287,6 @@ Et bidrag  til P2s beredskapsdag]]></description>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/661d9404-d0f0-41a3-9d94-04d0f051a339_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>54:58</itunes:duration>
       <pubDate>Wed, 24 Jun 2026 13:10:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/-6-wOyuq2UlpYr5-gLwDoAXkWJLGyBZAza4sSDq-xPuQ.jpg"/>
-    </item>
-    <item>
-      <title>Krig  9:12</title>
-      <description><![CDATA[Hitler fikk den krigen han ikke ville ha]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/5df20e5c-ebff-4608-b20e-5cebffc60830_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/5df20e5c-ebff-4608-b20e-5cebffc60830_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:18</itunes:duration>
-      <pubDate>Wed, 24 Jun 2026 13:06:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/-6-wOyuq2UlpYr5-gLwDoAXkWJLGyBZAza4sSDq-xPuQ.jpg"/>
     </item>
   </channel>

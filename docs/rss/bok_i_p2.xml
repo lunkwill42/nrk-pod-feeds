@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:56:46 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:18:42 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/ckFgkDLqhnHPTmU5He4TYw5ALOdFd9G8MoU2ADJ-kDUg.jpg"/>
+    <item>
+      <title>Sigbjørn Skåden-Planterhaug er hjemme</title>
+      <description><![CDATA[Forfatter Sigbjørn Skåden er aktuell med romanen Láŋtdievvá / Planterhaug som han i høst fikk både Nordisk Råds litteraturpris og Blixprisen for. Sigbjørn forteller om sin egen oppvekst på "Planterhaug", om hvordan han har brukt samisk mystikk, humor og folklore i boka og hvorfor han valgte å skrive denne boka med moren i tankene.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/bok_i_p2/8b43c1d4-0c07-41a6-8de9-b9b98bf40abc_3256366c-f98a-4fa3-bb46-0175073e9422_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/bok_i_p2/8b43c1d4-0c07-41a6-8de9-b9b98bf40abc_3256366c-f98a-4fa3-bb46-0175073e9422_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:55</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/kytnsrn4N_V4jqUoYtAalAkZOmof-iQ58jVLFrUDDi2w.jpg"/>
+    </item>
     <item>
       <title>Pedro Carmona-Alvarez- Den siste valsen</title>
       <description><![CDATA[Forfatter, poet og musiker Pedro Carmona-Alvarez er aktuell med "Den siste valsen" -tredje og siste bok i serien om trekløveret Marita, Johannes og Andreas. I denne boken er moral et tema. Og skyld, frihet og forpliktelse.]]></description>
@@ -284,15 +293,6 @@ Nyeste bok: «Tørkesommer»]]></description>
       <itunes:duration>57:01</itunes:duration>
       <pubDate>Fri, 13 Mar 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/5VnywnhUoO0FKumBcxIYCwkVkNEhfz69PWTmvBFw3nDA.jpg"/>
-    </item>
-    <item>
-      <title>Finale</title>
-      <description><![CDATA[Vaskedame, diakon eller postmann? Brenner og juryen kårer vinneren i et nervepirrende oppgjør.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/bok_i_p2/e3ab3d02-b023-4d93-ab3d-02b023ed9355_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/bok_i_p2/e3ab3d02-b023-4d93-ab3d-02b023ed9355_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:46</itunes:duration>
-      <pubDate>Fri, 06 Mar 2026 12:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/nHsVoIP5SzbIhkabXX0fGwbdbkIV_JEaQ_TYq3g9KgZA.jpg"/>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:39:12 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:18:33 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Kan du tenke deg frisk?</title>
+      <description><![CDATA[Tenk at vi må til Gjøvik for å finne tankens fulle potensiale!
+Lurer du på rare saker og ting? Finn svar hos Tårnets ekspertpanel.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/0462f102-1cbd-473b-8181-0c07f7a5b22d_005a86a9-ea83-4efb-82fc-5e0527787269_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0462f102-1cbd-473b-8181-0c07f7a5b22d_005a86a9-ea83-4efb-82fc-5e0527787269_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:32</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/PLybvsdtEaXsl6J_FaeBzQgNn_G7-LNQ2xqnJutzFpqQ.jpg"/>
+    </item>
     <item>
       <title>Unge har mindre sex</title>
       <description><![CDATA[Ingen vet hvorfor. Dessuten, hjerneskade gjør at noen ser katteøyne på folk. Og ny tannbørste dreper plakk med strøm 
@@ -285,15 +295,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <itunes:duration>25:54</itunes:duration>
       <pubDate>Wed, 07 Oct 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw.jpg"/>
-    </item>
-    <item>
-      <title>Hjernens hemmelige av/på-knapp</title>
-      <description><![CDATA[Årets nobelpriser i realfag går til hjerneforskning, spøkelsespartikler og speilvendte molekyler]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/d99301c3-6259-4d04-9301-c36259fd0463_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/d99301c3-6259-4d04-9301-c36259fd0463_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>27:13</itunes:duration>
-      <pubDate>Wed, 07 Oct 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
     </item>
   </channel>
 </rss>

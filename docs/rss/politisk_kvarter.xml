@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:51:35 +0000</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:19:45 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg.jpg"/>
+    <item>
+      <title>En halv million for å returnere til Syria? </title>
+      <description><![CDATA[Danmark og Sverige har rause støtteordninger for syrere som frivillig vender hjem. Altfor rause, ifølge Frp, som vil kaste syrere ut av landet enten de vil eller ei.  ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/e246f743-b521-4d96-9eb3-ae76554adf19_818edb2a-ffb5-40f2-bf5e-74a7453f6f77_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/e246f743-b521-4d96-9eb3-ae76554adf19_818edb2a-ffb5-40f2-bf5e-74a7453f6f77_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>15:10</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/LoeJGBWbsQPK-6fN2NOlxQJE8H_8uGzcbfL_uWYBc5DQ.jpg"/>
+    </item>
     <item>
       <title>Nobelkomiteens selvskading?</title>
       <description><![CDATA[Frithjof Jacobsen og Eirik Bergesen er helt uenige om Nobelkomiteen selv har bidratt til å skade fredsprisen. Og om Arbeiderpartiet har gjort noe galt når de vraker Jørgen Watne Frydnes.]]></description>
@@ -283,16 +292,6 @@ I dag krever SV at skattene økes kraftig.]]></description>
       <itunes:duration>15:01</itunes:duration>
       <pubDate>Mon, 02 Nov 2026 08:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/op9mC14NYTaCtDyWY8xADggMwwOljoSF0RiJBrPTR7KA.jpg"/>
-    </item>
-    <item>
-      <title>Norge - et ødelagt land? </title>
-      <description><![CDATA[Misunnelse og Støre har ødelagt Norge, ifølge Sveits-farer og flere investorer.  
-De svartmaler og snakker ned landet sitt, svarer Jens Stoltenberg (Ap) ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/f7031518-0a58-4577-8fa1-0947652b598b_4e0de3b3-74ec-4bb5-83c6-15b6d4488f55_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/f7031518-0a58-4577-8fa1-0947652b598b_4e0de3b3-74ec-4bb5-83c6-15b6d4488f55_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>15:05</itunes:duration>
-      <pubDate>Fri, 30 Oct 2026 08:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/o_Jd3Iq5jemJ1VzDRhb_LAEn2rv9WaMok7WzPfwmaLHw.jpg"/>
     </item>
   </channel>
 </rss>

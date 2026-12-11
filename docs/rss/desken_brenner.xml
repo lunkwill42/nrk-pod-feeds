@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:56:56 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:18:51 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/ePgojhPhmuymvlmaevKlsQAodV-L_n5VDpyCjSU-Th2Q.jpg"/>
+    <item>
+      <title>Statsbudsjett i Blåfjell</title>
+      <description><![CDATA[MDG dro forhandlingene i land like før fjellet lukket seg. Og aktivister i tretoppene på Hurum synger «Se ilden lyse». Vi har opptaket.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/desken_brenner/853d3573-6156-4b10-a40c-eb05f78ff5d8_25e81240-4aeb-4c12-a729-b9f80afe2113_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/desken_brenner/853d3573-6156-4b10-a40c-eb05f78ff5d8_25e81240-4aeb-4c12-a729-b9f80afe2113_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>41:40</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/ePgojhPhmuymvlmaevKlsQAodV-L_n5VDpyCjSU-Th2Q.jpg"/>
+    </item>
     <item>
       <title>Kopi-konsulentene</title>
       <description><![CDATA[La den konsulenten som aldri har kopiert en kommunal rapport kaste den første sten. Marius går gjennom flatlegginger for november. En reiselivsgründer har klikka.]]></description>
@@ -273,15 +282,6 @@ Vi tar sommerferie – men er tilbake 7. august!]]></description>
       <enclosure url="https://podkast.nrk.no/fil/desken_brenner/4ba55e41-681b-4a66-a55e-41681bda66a5_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>42:55</itunes:duration>
       <pubDate>Fri, 17 Apr 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ePgojhPhmuymvlmaevKlsQAodV-L_n5VDpyCjSU-Th2Q.jpg"/>
-    </item>
-    <item>
-      <title>Flatlegging og flatfylla</title>
-      <description><![CDATA[Facebook-fylla og HA-trusler. Stormen Dave skuffet stort. En ny tysk lov vekker minner fra 2. verdenskrig.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/desken_brenner/717930e0-7178-4971-b930-e07178997123_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/desken_brenner/717930e0-7178-4971-b930-e07178997123_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>42:08</itunes:duration>
-      <pubDate>Fri, 10 Apr 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/ePgojhPhmuymvlmaevKlsQAodV-L_n5VDpyCjSU-Th2Q.jpg"/>
     </item>
   </channel>

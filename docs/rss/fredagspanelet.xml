@@ -8,10 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:57:06 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:19:01 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 08:30:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/Gun5LrjTEsNW7IcMjL6TDQW5cW8D-lVmhxPf-acKktAg.jpg"/>
+    <item>
+      <title>Nynorsk, musikk og upassende klesvalg</title>
+      <description><![CDATA[Trenger nynorsk å bli grunnlovsfesta? Er gammel musikk bedre enn ny musikk? : Ville du stilt opp i dongeri sammen med kongen?
+
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/fredagspanelet/7bcdcef2-ea41-481d-94ea-8e7bef315662_3639474a-483c-4b06-8273-28725ee41f81_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/fredagspanelet/7bcdcef2-ea41-481d-94ea-8e7bef315662_3639474a-483c-4b06-8273-28725ee41f81_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>11:31</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 08:30:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Gun5LrjTEsNW7IcMjL6TDQW5cW8D-lVmhxPf-acKktAg.jpg"/>
+    </item>
     <item>
       <title>Nobel-komitéen,  strømmetall og årets nyord</title>
       <description><![CDATA[Har Arbeiderpartiets valg ødelagt for fredsprisen? 
@@ -291,18 +302,6 @@ Flere irriterer seg over at kjendiser fortrenger skuespillere, i alt fra TV-seri
       <enclosure url="https://podkast.nrk.no/fil/fredagspanelet/a6eca2a4-231d-4866-aca2-a4231d486666_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>13:33</itunes:duration>
       <pubDate>Fri, 08 May 2026 09:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Gun5LrjTEsNW7IcMjL6TDQW5cW8D-lVmhxPf-acKktAg.jpg"/>
-    </item>
-    <item>
-      <title>Michael Jackson og kongehuset</title>
-      <description><![CDATA[Dagens panel skal finne ut av følgende:
-Er Kongehuset verdt pengene? 
-Kan du slippe unna med det meste så lenge kunsten din er god nok?
-Er det innafor å tjene penger på krig og død?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/fredagspanelet/311b5582-8a61-443e-9b55-828a61043e07_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/fredagspanelet/311b5582-8a61-443e-9b55-828a61043e07_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>12:14</itunes:duration>
-      <pubDate>Fri, 24 Apr 2026 08:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/Gun5LrjTEsNW7IcMjL6TDQW5cW8D-lVmhxPf-acKktAg.jpg"/>
     </item>
   </channel>
