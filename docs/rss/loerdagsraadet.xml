@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:19:05 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 13:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:15:47 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 15:45:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/sMxLsuFaNFBBmKJXuT2L6g6EwwmgKMvBujBOVc4N01pw.jpg"/>
+    <item>
+      <title>Kollektiv vs. kjæreste</title>
+      <description><![CDATA[Live har hatt bursdag og vil bare snakke om kjøtt og blod!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/loerdagsraadet/766b43c5-859f-40f2-83c4-d28c4cde861a_eb306d9e-9df2-4860-ac13-e7d0a0956230_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/loerdagsraadet/766b43c5-859f-40f2-83c4-d28c4cde861a_eb306d9e-9df2-4860-ac13-e7d0a0956230_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>17:24</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 15:45:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/SAbwoo7p6A48tLpNp7IIagU5P8QsQc23jK06nv_zDisg.jpg"/>
+    </item>
     <item>
       <title>Thomas Numme / Javad El Bakali / Anna Nor Sørensen</title>
       <description><![CDATA[TILBAKEMELDING: Hvordan går det med svigerfar? PROBLEMER: Hyttetur med en elefant i rommet / Nyansatte med aldersforskjell / Parterapeut for sine egne foreldre / Hockey-romance fantasien / Hvor er alle følelsene? / Frontallappen er blitt en fiende / Sosiale regler for bruk av BH?]]></description>
@@ -272,15 +281,6 @@
       <itunes:duration>22:45</itunes:duration>
       <pubDate>Wed, 26 Aug 2026 15:20:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/YgOITIo41bXKhdJE4Dh5mQXVFYBKabZzMD5gEbT4CKtA.jpg"/>
-    </item>
-    <item>
-      <title>Tara Lina Shahin / Ole Henry Snildalsli / Kristine Grændsen</title>
-      <description><![CDATA[Hva skjer med gifteringen? / PROBLEMER: Skal jeg dra for å ha kjærlighetssorg alene? / Jeg vet du sliter, men hunden må på tur / Extreme dopapir! / Hvordan ta gode pauser? / Mormors favorittbarnebarn / Hvor mye garderobeplass trenger vi… egentlig? / Klassiker: Er gresset grønnere? / Regler i åpent kontorlandskap / Passiv aggressive venner]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/loerdagsraadet/13cc947c-dca9-4846-8c94-7cdca9a8462a_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/loerdagsraadet/13cc947c-dca9-4846-8c94-7cdca9a8462a_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:21:38</itunes:duration>
-      <pubDate>Sat, 22 Aug 2026 14:30:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/drytWI-U8xbYBxwTqCGcqQC9SwFHDt-Qnc4D1MHoLTkw.jpg"/>
     </item>
   </channel>
 </rss>

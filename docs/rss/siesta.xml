@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:51:45 +0000</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:16:06 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 14:03:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>Markus intervjuer Nadia Hasnaoui</title>
+      <description><![CDATA[Quizmasvang ruller videre ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/e837b2bc-1cff-475e-9b0f-f1968566bc85_2e832853-dcd7-42ee-b30d-00d35429b1b8_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/e837b2bc-1cff-475e-9b0f-f1968566bc85_2e832853-dcd7-42ee-b30d-00d35429b1b8_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>52:01</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 14:03:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>To skitne julenisser </title>
       <description><![CDATA[Markus leverer sylskarp stand up om statsbudsjettet,  hvem er best julenisse og hvorfor har vi mandel i grøten?]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/siesta/54816168-2312-4086-a725-67c5410c2647_4733f702-cdc5-4975-b11f-88c4f6102f1a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>05:40</itunes:duration>
       <pubDate>Tue, 03 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
-    </item>
-    <item>
-      <title>Vi får kjeft på andre språk </title>
-      <description><![CDATA[Tante Rita ringer Daniel,  hva er det motsatte av kålrabistappe og i ubehag får vi kjeft på tyrkisk og finsk.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/8ec50a5e-ae77-44a9-ba77-00d1a8c72e92_47808a08-9529-4db4-9d24-e0c19138a6ac_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/8ec50a5e-ae77-44a9-ba77-00d1a8c72e92_47808a08-9529-4db4-9d24-e0c19138a6ac_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:13</itunes:duration>
-      <pubDate>Mon, 02 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
     </item>
   </channel>

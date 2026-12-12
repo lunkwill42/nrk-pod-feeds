@@ -8,10 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:18:54 +0000</lastBuildDate>
-    <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:15:23 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    <item>
+      <title>Filmkveld: Vi ser Love Actually sammen </title>
+      <description><![CDATA[Bli med og se Love Actually sammen med Baksnakk!
+
+Send oss spørsmål i appen NRK Radio! :)]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/39acd6f2-63d9-4734-bdcb-bc790bc55fc4_118dfc93-3a95-4728-8422-5757d3957a53_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/39acd6f2-63d9-4734-bdcb-bc790bc55fc4_118dfc93-3a95-4728-8422-5757d3957a53_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:06:33</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    </item>
     <item>
       <title>Lekevenn, deprimert kjæreste og «I år au»-lekene</title>
       <description><![CDATA[En lytter lurer på hvordan hun kan støtte kjæresten som går gjennom en depresjon, og Sade arrangerer «I år au»-lekene.  Send oss spørsmål i appen NRK Radio! :)]]></description>
@@ -328,17 +339,6 @@ Send oss spørsmål i appen NRK Radio! :)]]></description>
       <enclosure url="https://podkast.nrk.no/fil/baksnakk/67b6a0e4-bbd1-420a-b6a0-e4bbd1620a5e_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>45:26</itunes:duration>
       <pubDate>Tue, 01 Sep 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
-    </item>
-    <item>
-      <title>Nødt eller sannhet, mobilfri uke og amputasjon</title>
-      <description><![CDATA[Hvilke kroppsdeler har Sade amputert?
-
-Send oss spørsmål i appen NRK Radio! :)]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/c3693418-d130-450d-a934-18d130f50d77_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/baksnakk/c3693418-d130-450d-a934-18d130f50d77_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>40:38</itunes:duration>
-      <pubDate>Fri, 28 Aug 2026 12:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
     </item>
   </channel>
