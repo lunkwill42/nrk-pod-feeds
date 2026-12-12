@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:15:47 +0000</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 15:45:00 +0100</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:51:23 +0000</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 12:55:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/sMxLsuFaNFBBmKJXuT2L6g6EwwmgKMvBujBOVc4N01pw.jpg"/>
+    <item>
+      <title>Mia Hundvin / Henrik Fladseth / Kristin Jess Rodin</title>
+      <description><![CDATA[TILBAKEMELDING: Blir USA hjemme? / PROBLEMER: Kan ikke folk bare svare på meldinger? / Mmmmmm / Ble skånet, men nå vet jeg / Drømmemannen eller drømmen om noe mer? / Bli boende alene eller flytte i kollektiv? / Et hårsårt problem / 2000-tallet <3 / Råd mot prokrastinering / Hva er sovereglene på toget?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/loerdagsraadet/914cf70f-1dfe-46c0-9889-dd19a70e786f_2d819886-12b1-4360-ad88-44f92f55bb63_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/loerdagsraadet/914cf70f-1dfe-46c0-9889-dd19a70e786f_2d819886-12b1-4360-ad88-44f92f55bb63_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:17:54</itunes:duration>
+      <pubDate>Sat, 12 Dec 2026 12:55:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/0DRXNF40Phb_eQc0o2iHLw3-VpAd_3BidOSyEt84HZEQ.jpg"/>
+    </item>
     <item>
       <title>Kollektiv vs. kjæreste</title>
       <description><![CDATA[Live har hatt bursdag og vil bare snakke om kjøtt og blod!]]></description>
@@ -272,15 +281,6 @@
       <itunes:duration>01:51:55</itunes:duration>
       <pubDate>Sat, 29 Aug 2026 13:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/AeqXq8A8tw3OxU-2PIwo0gwCpPWka9m4f6iiD79avQug.jpg"/>
-    </item>
-    <item>
-      <title>Ikke ta livet så seriøst a!</title>
-      <description><![CDATA[Ikke ta livet så seriøst a! < en oppfordring fra Snurre, Live og Dr. Jones]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/loerdagsraadet/150f8d63-f699-474d-8f8d-63f699974dd5_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/loerdagsraadet/150f8d63-f699-474d-8f8d-63f699974dd5_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>22:45</itunes:duration>
-      <pubDate>Wed, 26 Aug 2026 15:20:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/YgOITIo41bXKhdJE4Dh5mQXVFYBKabZzMD5gEbT4CKtA.jpg"/>
     </item>
   </channel>
 </rss>

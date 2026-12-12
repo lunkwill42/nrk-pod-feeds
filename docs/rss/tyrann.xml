@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:48:19 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:51:43 +0000</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/mEsD2gjWKWyF0ObWYunN7Aoe3owpZh5t5Nnxik0lcmkg.jpg"/>
+    <item>
+      <title>Leopold II (5:6)</title>
+      <description><![CDATA[Kongen insisterer på at alt går godt i Kongo, mens gummiarbeiderne hans tvinges til slavearbeid, eller bli lemlestet - eller drept.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/e47533dd-e38d-4ad4-abda-a69f923fd60e_e776af44-12fa-405e-9ea4-ee2d6efeda26_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/tyrann/e47533dd-e38d-4ad4-abda-a69f923fd60e_e776af44-12fa-405e-9ea4-ee2d6efeda26_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:07</itunes:duration>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/_v7zTDvr4OYCnKi8DU-cBAmLLzG73JtV0_-uRniQvm8g.jpg"/>
+    </item>
     <item>
       <title>Leopold II (4:6)</title>
       <description><![CDATA[En misjonær vil se på Leopolds såkalte humanitære prosjekt, idet den skruppelløse kongen har begynt å lukte virkelig store penger.]]></description>
@@ -320,22 +329,6 @@ Wiser world podcast series on Iran: “Iran 101”]]></description>
       <enclosure url="https://podkast.nrk.no/fil/tyrann/a0227e2e-5d5e-4385-a27e-2e5d5ee38541_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>31:10</itunes:duration>
       <pubDate>Sat, 04 Apr 2026 06:01:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/SZrX6HFMpzk_bMFFDOUGYAoXmVSyBuS5K3p1dfrL_CWQ.jpg"/>
-    </item>
-    <item>
-      <title>Nijazov (1:3)</title>
-      <description><![CDATA[Etter å ha mistet mor og søsken i et digert jordskjelv jobber lille Nijazov seg opp til storhet. Eller rendyrket stormannsgalskap?
-
-Kilder:
-Ruhnama Bind 1 & 2 -  Saparmurat Nijazov
-The Temptations of Tyranny in Central Asia - David Lewis
-It's a Gas - Funny Business in the Turkmen-Ukraine Gastrade - Global Witness (website)
-When a Kleptocratic, Megalomanûacal Dictator Goes Bad - Ilan Greenberg (New York Times)
-The Golden Man - Paul Theroux (The New Yorker)]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/040befb1-8980-468d-8bef-b18980468d2b_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/tyrann/040befb1-8980-468d-8bef-b18980468d2b_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>29:41</itunes:duration>
-      <pubDate>Sat, 04 Apr 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/SZrX6HFMpzk_bMFFDOUGYAoXmVSyBuS5K3p1dfrL_CWQ.jpg"/>
     </item>
   </channel>
