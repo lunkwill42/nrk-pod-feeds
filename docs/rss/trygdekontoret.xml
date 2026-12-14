@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:40:19 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:44:37 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aBI58yWiX8Snc52JSGMVSwwBHtBGj4kI3UOD1YzyetjQ.jpg"/>
+    <item>
+      <title>Blekingegadebanden</title>
+      <description><![CDATA[Den kommunistiske ransligaen stjal 100 millioner kroner, skjulte raketter i seilbrett og vurderte å kidnappe Olav Thon. Journalist Johnny Gimmestad forteller den utrolige historien om Blekingegadebanden.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/trygdekontoret/24b5c018-8cca-4b42-b8fa-4fa5180c6487_3ae80444-2982-45ac-b38d-35c98c61c663_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/trygdekontoret/24b5c018-8cca-4b42-b8fa-4fa5180c6487_3ae80444-2982-45ac-b38d-35c98c61c663_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:00</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/wP8MwzAezoZn4EETB0uFbwyYYXjwNU_aZvtlDFmncm9Q.jpg"/>
+    </item>
     <item>
       <title> Stalking</title>
       <description><![CDATA[Hva skjer når forelskelsen går over til forfølgelse? Stalking-offer Asgeir forteller om et ti år langt mareritt og psykolog Svein Øverland forklarer hva som skjer i hodet på en stalker. 
@@ -277,17 +286,6 @@ I boka "Såret i strid" forteller Bragstad om hverdagen som soldat i Afghanistan
       <itunes:duration>57:39</itunes:duration>
       <pubDate>Mon, 13 Apr 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/0a3pUKlxe5oH3MbJfjk3iAZd_ixVg_4eOafV-agDDiNg.jpg"/>
-    </item>
-    <item>
-      <title>Kampen om Arktis</title>
-      <description><![CDATA[Hvorfor er Trump så interessert i Grønland? Og hva skjer med maktbalansen i verden når isen smelter? Med Andreas Østhagen, seniorforsker ved Fridtjof Nansens institutt. 
-
-NB. Denne episoden ble spilt inn før krigen i Iran.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/trygdekontoret/e18d5cc7-75e5-419d-8d5c-c775e5619d23_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/trygdekontoret/e18d5cc7-75e5-419d-8d5c-c775e5619d23_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:32</itunes:duration>
-      <pubDate>Mon, 30 Mar 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/aBI58yWiX8Snc52JSGMVSwwBHtBGj4kI3UOD1YzyetjQ.jpg"/>
     </item>
   </channel>
 </rss>

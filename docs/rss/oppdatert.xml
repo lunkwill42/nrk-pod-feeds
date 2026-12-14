@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:19:37 +0000</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:44:05 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg"/>
+    <item>
+      <title>Kreftvaksinen: Har forskerne klart det umulige?</title>
+      <description><![CDATA[Slik skapte Moderna vaksinen få hadde tro på. Nå venter de på godkjenning.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/a7ff6e9d-5bef-4ee1-ba7b-6b9eb47d682e_852b3392-87e4-4d4d-8147-1fd25f62a6cc_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/a7ff6e9d-5bef-4ee1-ba7b-6b9eb47d682e_852b3392-87e4-4d4d-8147-1fd25f62a6cc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>18:16</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Q9bjjporGieQxtN4WrN0MwiWPQmIvh1zz9fBBsyTtJhw.jpg"/>
+    </item>
     <item>
       <title>Varslet mot Elizabeth Holmes: Blir vi lurt igjen?</title>
       <description><![CDATA[Filmen «You can see everything» har tatt helt av. Men en spesiell fyr sitter med en vond følelse i magen.]]></description>
@@ -22,7 +31,7 @@
       <itunes:image href="https://gfx.nrk.no/7DXMXGLYJkIG0vYyIltkXAehLzZphqo1Q6CcV4wgjNQA.jpg"/>
     </item>
     <item>
-      <title>Filmen «Naza»: Eit politisk jordskjelv i Israel</title>
+      <title>Filmen Naza: Derfor skaper den trøbbel for Israel</title>
       <description><![CDATA[Filmskaparen har blitt truga på livet. Korfor er dokumentaren så omstridd?]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/fc064aef-9855-4551-b34b-ca056e8a31c5_775a7cb6-b7eb-43a2-a29a-05b68743e501_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/oppdatert/fc064aef-9855-4551-b34b-ca056e8a31c5_775a7cb6-b7eb-43a2-a29a-05b68743e501_ID192MP3.mp3" length="0" type="audio/mpeg"/>
@@ -274,15 +283,6 @@
       <itunes:duration>17:25</itunes:duration>
       <pubDate>Thu, 05 Nov 2026 05:59:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/PMPJrdnzPLPENe_SmDKNcA7MiUtzb43ARgPwUQedWwyQ.jpg"/>
-    </item>
-    <item>
-      <title>Isabel Raad: Slår influenser-imperiet sprekker?</title>
-      <description><![CDATA[Hun er en av Norges mektigste influensere. Nå må hun hanskes med konkurs og skandale.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/2ac75ca2-21cf-4483-898c-82946dcab04b_dddbe61e-79a3-4158-a71b-a03b8f8df8b2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/oppdatert/2ac75ca2-21cf-4483-898c-82946dcab04b_dddbe61e-79a3-4158-a71b-a03b8f8df8b2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>17:07</itunes:duration>
-      <pubDate>Wed, 04 Nov 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/c6DkD6hQ0IEc8bl8kS1xBA9M1XnZ-LHtVKjcUMbzO7fg.jpg"/>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:19:45 +0000</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:44:19 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg.jpg"/>
+    <item>
+      <title>Strømstøtte til bedrifter?</title>
+      <description><![CDATA[Regjeringen varsler høye strømpriser. Nettleia skal gå i taket.
+Bør bedriftene også få strømstøtte av staten?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/51862aaa-0646-4a02-9ae8-1f296bf6ee55_84fa3a16-aa23-43e6-8fc1-5fbf417ac8d4_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/51862aaa-0646-4a02-9ae8-1f296bf6ee55_84fa3a16-aa23-43e6-8fc1-5fbf417ac8d4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>15:09</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/uBfCe4ThOhVsGYvZeejN0gFtElQSEWV2Q7A8AYoV0sEg.jpg"/>
+    </item>
     <item>
       <title>En halv million for å returnere til Syria? </title>
       <description><![CDATA[Danmark og Sverige har rause støtteordninger for syrere som frivillig vender hjem. Altfor rause, ifølge Frp, som vil kaste syrere ut av landet enten de vil eller ei.  ]]></description>
@@ -282,16 +292,6 @@ Eller viser dette valget hvor robust det amerikanske demokratiet er?]]></descrip
       <itunes:duration>15:07</itunes:duration>
       <pubDate>Tue, 03 Nov 2026 08:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/sGUYxxQzZz7TL-litgjicA9ybQL3mU7Ub9CLukp5SkyA.jpg"/>
-    </item>
-    <item>
-      <title>SV krever kraftige skatteøkninger</title>
-      <description><![CDATA[På fredag starter budsjettforhandlingene.
-I dag krever SV at skattene økes kraftig.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/8e981e0b-123f-41ec-9290-51a636e3bc61_fa2980e4-3a15-4144-8ef7-e148169d8fbb_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/8e981e0b-123f-41ec-9290-51a636e3bc61_fa2980e4-3a15-4144-8ef7-e148169d8fbb_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>15:01</itunes:duration>
-      <pubDate>Mon, 02 Nov 2026 08:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/op9mC14NYTaCtDyWY8xADggMwwOljoSF0RiJBrPTR7KA.jpg"/>
     </item>
   </channel>
 </rss>
