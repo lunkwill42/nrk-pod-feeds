@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:15:30 +0000</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 19:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:43:21 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 19:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/DuyAZ-jyQoMEGx5DBKTudwoC9KCbJiip0XEP_t6DBasw.jpg"/>
+    <item>
+      <title>Fryktkultur på norske restaurantkjøkken</title>
+      <description><![CDATA[“Late jævla idioter”, “ubrukelige esel” - utsagn fra sjefen til kokker og servitører.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/68bb9701-852f-4697-bb48-5c4362df4b22_b564300b-4812-437a-b798-a88078f4cab4_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/68bb9701-852f-4697-bb48-5c4362df4b22_b564300b-4812-437a-b798-a88078f4cab4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>59:02</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 19:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/dBnFsEzM8pgYQH6ZBtrTGQtGTR3qsGj6wkvrQ8v2x87g.jpg"/>
+    </item>
     <item>
       <title>Fortsatt overnatting ved koranskoler</title>
       <description><![CDATA[Stortinget stemte nei til å forby overnatting ved koranskoler. Ap vil utrede saken videre.]]></description>
@@ -278,15 +287,6 @@
       <itunes:duration>59:02</itunes:duration>
       <pubDate>Tue, 03 Nov 2026 19:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/bjW6kdW7idjsGb1ZQlrWdw4-M9pCLIV9WPLtnnvpb2OA.jpg"/>
-    </item>
-    <item>
-      <title>Færre helseforetak og større kommuner</title>
-      <description><![CDATA[Små kommuner må bli større, foreslår Helsereformuvalget i dag.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/dagsnytt_atten/fddfabb4-8fbd-4ec4-88f2-25e29b1eaee0_6bf16229-72df-4957-9620-ad7cdd281f1d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/dagsnytt_atten/fddfabb4-8fbd-4ec4-88f2-25e29b1eaee0_6bf16229-72df-4957-9620-ad7cdd281f1d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>58:56</itunes:duration>
-      <pubDate>Mon, 02 Nov 2026 19:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/O4Rdx6GKscnJA-601yVuwAA81kX0XnD-1uubRmYa6CvQ.jpg"/>
     </item>
   </channel>
 </rss>

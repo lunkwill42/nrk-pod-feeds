@@ -8,10 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:15:23 +0000</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:43:04 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    <item>
+      <title>Jule-rizz, guttevenner og misforstått humor</title>
+      <description><![CDATA[Glem «hot girl summer», nå er det jule-rizz som gjelder!
+
+Send oss spørsmål i appen NRK Radio:)]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/c17c700a-35af-4636-b94a-484d14c3b8b4_3d1e8899-04e6-4cdb-909c-632bc20e6c9d_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/c17c700a-35af-4636-b94a-484d14c3b8b4_3d1e8899-04e6-4cdb-909c-632bc20e6c9d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>47:25</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    </item>
     <item>
       <title>Filmkveld: Vi ser Love Actually sammen </title>
       <description><![CDATA[Bli med og se Love Actually sammen med Baksnakk!
@@ -330,15 +341,6 @@ Send oss spørsmål i appen NRK Radio! :)]]></description>
       <enclosure url="https://podkast.nrk.no/fil/baksnakk/c43c7b35-61e2-4f9c-bc7b-3561e20f9ccd_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>01:00:51</itunes:duration>
       <pubDate>Fri, 04 Sep 2026 12:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
-    </item>
-    <item>
-      <title>Syk prank, gay best friend og dusjing i mørket</title>
-      <description><![CDATA[Sade deler sin villeste prank, og Sofie har blitt hacket.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/67b6a0e4-bbd1-420a-b6a0-e4bbd1620a5e_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/baksnakk/67b6a0e4-bbd1-420a-b6a0-e4bbd1620a5e_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>45:26</itunes:duration>
-      <pubDate>Tue, 01 Sep 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
     </item>
   </channel>

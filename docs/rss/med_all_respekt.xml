@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:19:29 +0000</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:44:13 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
+    <item>
+      <title>Fotsopp eller vanlig tåfis?</title>
+      <description><![CDATA[Burde Tara dra til legen med føttene sine? Burde vi fucke opp livene våre mer? Vi hjelper noen morrapulere. Og Abu åpner luke 15.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/med_all_respekt/b6df288d-cf0b-4354-a58f-b78087d401f1_8d5d1cea-ca4e-49c1-a8a4-2b8a656b2143_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/b6df288d-cf0b-4354-a58f-b78087d401f1_8d5d1cea-ca4e-49c1-a8a4-2b8a656b2143_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:20</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
+    </item>
     <item>
       <title>Gruppepress funker!</title>
       <description><![CDATA[Gruppepress funker: Abu kaster joggebuksa for ekte jeans! I tillegg gjenoppstår frykten for nabolagets skumleste «siste boss».
@@ -280,15 +289,6 @@ Abu forklarer også hvorfor du bør ha sykkellås på tøflene i moskeen.
       <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/020eba38-fce2-49d9-bd4c-e1b82cb8ef9d_090bd479-812a-4955-ba17-124cb99ba7b9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>30:08</itunes:duration>
       <pubDate>Fri, 23 Oct 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
-    </item>
-    <item>
-      <title>Familiehat i arv</title>
-      <description><![CDATA[Hvorfor går familiekonflikter i arv? Hvor syk må en hund være for å bli avlivet? Og vi har fått utegående reportere!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/med_all_respekt/90059808-38f9-4a9d-beea-9835caf8f427_3a782aaf-f8ca-49b7-80e0-b2535953b817_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/90059808-38f9-4a9d-beea-9835caf8f427_3a782aaf-f8ca-49b7-80e0-b2535953b817_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>38:56</itunes:duration>
-      <pubDate>Thu, 22 Oct 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
     </item>
   </channel>

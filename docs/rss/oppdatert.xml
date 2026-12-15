@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:44:05 +0000</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:44:21 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg"/>
+    <item>
+      <title>Den nye supermakten: Har vi undervurdert Kina?</title>
+      <description><![CDATA[Slik gikk Kina fra Vestens billige fabrikk til en høyteknologisk stormakt.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/6a3babd6-27e6-416f-ac97-bf33e7d9fb07_8d4f80b7-25f7-4548-8389-3c053bf622d0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/6a3babd6-27e6-416f-ac97-bf33e7d9fb07_8d4f80b7-25f7-4548-8389-3c053bf622d0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>18:32</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/xEmkapKJ8RXsVVvoe_aZzgfcau043mbOoZ-7QYng0xLw.jpg"/>
+    </item>
     <item>
       <title>Kreftvaksinen: Har forskerne klart det umulige?</title>
       <description><![CDATA[Slik skapte Moderna vaksinen få hadde tro på. Nå venter de på godkjenning.]]></description>
@@ -274,15 +283,6 @@
       <itunes:duration>19:34</itunes:duration>
       <pubDate>Fri, 06 Nov 2026 05:59:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/7d_mZTReGkS2ybxKla3InQUto1Orr7BWGlAZmIYBXrsw.jpg"/>
-    </item>
-    <item>
-      <title>Maxxing-skandalen: Inspirert av to helsearbeidere?</title>
-      <description><![CDATA[Trenden handler om å optimalisere alt fra utseende til søvn. Det få vet, er hvordan den egentlig oppsto.  ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/e938040a-9670-4cd4-b08f-9397fa06723d_ed51b78b-f87b-431a-a520-bda16db4baa0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/oppdatert/e938040a-9670-4cd4-b08f-9397fa06723d_ed51b78b-f87b-431a-a520-bda16db4baa0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>17:25</itunes:duration>
-      <pubDate>Thu, 05 Nov 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PMPJrdnzPLPENe_SmDKNcA7MiUtzb43ARgPwUQedWwyQ.jpg"/>
     </item>
   </channel>
 </rss>
