@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:44:28 +0000</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:37:27 +0000</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>Jakten på julefingeren - finale</title>
+      <description><![CDATA[Anna er forbanna over folk som tar bilde av TVen, Markus "hjalp" en fyr på gata og vi får endelig svar på hvor julefinger kommer fra.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/ee0e0171-3247-4cbc-8332-a55dc52a6b77_823675b2-0efe-4b1b-b1da-1cc6a143dbb8_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/ee0e0171-3247-4cbc-8332-a55dc52a6b77_823675b2-0efe-4b1b-b1da-1cc6a143dbb8_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>45:19</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>Sesongens dumfette er...</title>
       <description><![CDATA[Endelig skal sesongens dumfette kåres, søstera til Anna ringer midt i sending og Daniel synger inderlig julemusikk<3]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/siesta/992dade9-c40a-4354-894c-e50b49f8cd55_fba4ac66-04db-4ec2-8029-97861908b32e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>42:58</itunes:duration>
       <pubDate>Wed, 04 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
-    </item>
-    <item>
-      <title>Gjester fortjener brus </title>
-      <description><![CDATA[Det kommer ny film om Henry Rinnan med en spesiell vri, vi smalltalker korps og Anna e fette kokforbanna over gjerrige verter. ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/51e278ec-b9f5-4888-b019-1992718064ae_76dbe465-1047-4036-b2b3-a6d935e8e724_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/51e278ec-b9f5-4888-b019-1992718064ae_76dbe465-1047-4036-b2b3-a6d935e8e724_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>37:01</itunes:duration>
-      <pubDate>Tue, 03 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
     </item>
   </channel>

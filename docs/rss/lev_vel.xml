@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:52:02 +0000</lastBuildDate>
-    <pubDate>Wed, 09 Dec 2026 05:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:36:58 +0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 05:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    <item>
+      <title>Svigers: Lytterspørsmål (2:2)</title>
+      <description><![CDATA[Lytterne har sendt inn sine svigers-dilemmaer, og vi får eksperthjelp fra EQ- og familieterapeut, Dora Thorhallsdottir!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/b3c3d183-374a-41d6-8588-54667aafc886_43bbb1c6-d4eb-4388-84e7-38b2a85d50ee_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/b3c3d183-374a-41d6-8588-54667aafc886_43bbb1c6-d4eb-4388-84e7-38b2a85d50ee_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>36:55</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    </item>
     <item>
       <title>Har du kjipe svigerforeldre?</title>
       <description><![CDATA[Hvordan håndterer man egentlig svigers? EQ- og familieterapeut Dora Thorhallsdottir gir oss tips til hvordan sette grenser!]]></description>
@@ -274,15 +283,6 @@ Demensforsker Geir Selbæk gjør oss litt klokere på hva demens faktisk er. ]]>
       <itunes:duration>50:37</itunes:duration>
       <pubDate>Wed, 03 Jun 2026 05:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/Aqho-5PquM6_JSiO4uBC7Q5OtDzSN5qryVvGi9HsSaSQ.jpg"/>
-    </item>
-    <item>
-      <title>Bonus: Linnéa svarer</title>
-      <description><![CDATA[Er «maxxing» av livet bra? Og hvordan skal man egentlig trene etter fødsel? Linnéa oppsummerer måneden og svarer på spørsmål fra lytterne.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/ad7ade97-e64d-41f1-bade-97e64d41f1ad_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lev_vel/ad7ade97-e64d-41f1-bade-97e64d41f1ad_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>22:19</itunes:duration>
-      <pubDate>Mon, 01 Jun 2026 05:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/o_Mgx9e2XrfNuZs0h4sVKQID2Jbg2jM9j0OLXdU9qxTg.jpg"/>
     </item>
   </channel>
 </rss>
