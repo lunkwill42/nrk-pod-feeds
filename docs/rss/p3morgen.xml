@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:44:28 +0000</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 10:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:00:13 +0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 10:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bves9kUqiqg2krwAadju1wvenvlLJmUI9qqQv4QrB8rA.jpg"/>
+    <item>
+      <title>Skitne penger til veldedighet</title>
+      <description><![CDATA[Er det greit å ta i mot kriminelle penger, om de går til veldedig formål? Det er et problem de må ta stilling til i Vestfossen i Buskerud. Hva ville du gjort?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/b0bc2f73-ef16-4872-8712-c38e8267a0d5_1ef43387-ef1f-46c0-87d9-b9e585484821_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/b0bc2f73-ef16-4872-8712-c38e8267a0d5_1ef43387-ef1f-46c0-87d9-b9e585484821_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>43:28</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/7uoRgNoSCNMbPStiZ1t4qQfif0SP32BP3bm2Agz75hqA.jpg"/>
+    </item>
     <item>
       <title>Er Henning et rasshøl?</title>
       <description><![CDATA[Er det usympatisk å klage på sykkelmatbud? Henning mener det de leverer er altfor dårlig - men er det litt ugreit å klage på? Bli med på diskusjonen i innboksen!]]></description>
@@ -272,15 +281,6 @@
       <itunes:duration>41:28</itunes:duration>
       <pubDate>Wed, 04 Nov 2026 10:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/f7_T7c9iZrXWOpgvh3H07AG7rFaP_zh4bk4uWO4covLg.jpg"/>
-    </item>
-    <item>
-      <title>Annika Momrak har møtt en fremmedkriger</title>
-      <description><![CDATA[Hva er egentlig et mellomvalg? Og har Arin klart å skrolle mindre på mobilen? Hva skal til for å reise til Ukraina og kjempe for den ukrainske hæren? Alt dette og mer får du svaret på denne tirsdagen.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/913b3f65-b47d-47be-ade3-3f9a5aa0287f_2fcbfe23-2284-4c1b-b6bc-3649e4b14fb1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/p3morgen/913b3f65-b47d-47be-ade3-3f9a5aa0287f_2fcbfe23-2284-4c1b-b6bc-3649e4b14fb1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>47:12</itunes:duration>
-      <pubDate>Tue, 03 Nov 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/KJYaiW85gyhoQzt-00RgBgzgbUlfInT7Y1QMFXMEY5Cw.jpg"/>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:43:32 +0000</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 13:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:59:53 +0000</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 14:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg"/>
+    <item>
+      <title>Hummer og manerar</title>
+      <description><![CDATA[Kva avslører "lobstergate" og Nicky Hilton Rothschild  om makt, uskrivne reglar og klasseforakt? Professor i sosilogi forklarer.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/232a3d35-16ff-4166-982c-b5607e857963_d2f1c5a1-8290-420b-8026-0d7e1c7f31cc_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/232a3d35-16ff-4166-982c-b5607e857963_d2f1c5a1-8290-420b-8026-0d7e1c7f31cc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>21:29</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/1XhvEkQOuotwVnYwpM7qSQHMWBnR6T2jw4aLH31BR1BA.jpg"/>
+    </item>
     <item>
       <title>Kostbare meninger</title>
       <description><![CDATA[Du tror du kan mene hva du vil. Men prisen for å mene noe upopulært kan koste deg venner, familie og fellesskapet i lunsjen.]]></description>
@@ -274,15 +283,6 @@
       <itunes:duration>23:17</itunes:duration>
       <pubDate>Tue, 27 Oct 2026 13:30:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/hQzG93ZuYdGXZOQbroCa4QMUlW59d753IA19e7-XPQew.jpg"/>
-    </item>
-    <item>
-      <title>USA: – It's complicated </title>
-      <description><![CDATA[Tove Bjørgaas og Michelle Tisdel elskar USA, men kjenner på ei djup sorg over eit stadig meir splitta land. Korleis hamna vi her?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/55c071c2-b747-40f7-8b96-de36a6d86429_765289f8-74c4-4133-a6ff-d7a57ebfeb9c_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/55c071c2-b747-40f7-8b96-de36a6d86429_765289f8-74c4-4133-a6ff-d7a57ebfeb9c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>32:59</itunes:duration>
-      <pubDate>Mon, 26 Oct 2026 13:30:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/KqzmlAMMhZrsSqmu-tttngJlSm7IdOIVmXZ_V3noHCQA.jpg"/>
     </item>
   </channel>
 </rss>
