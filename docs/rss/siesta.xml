@@ -8,10 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:37:27 +0000</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:14:54 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    <item>
+      <title>Årets beste vitser </title>
+      <description><![CDATA[Finn Glede deler ut verdens beste kalendergave, Liv har brukt 100.000kr på juleby og Markus gønner på med årskavalkade stand-up!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/ece70918-dc41-4464-82cf-17c76277a521_d72ab840-a0ed-4297-b73b-406bf86a7593_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/ece70918-dc41-4464-82cf-17c76277a521_d72ab840-a0ed-4297-b73b-406bf86a7593_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>47:55</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
+    <item>
+      <title>Smæsj eller bæsj: gavekort?</title>
+      <description><![CDATA[Daniel skal finne julenissen, Chavad forteller om jula si og hva tenker vi om gavekort i julegave?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/de6defe7-986f-4212-9650-fce48c720766_2ec4d33e-db47-4067-a4c0-2d5a69a28d05_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/siesta/de6defe7-986f-4212-9650-fce48c720766_2ec4d33e-db47-4067-a4c0-2d5a69a28d05_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>47:21</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
+    </item>
     <item>
       <title>Jakten på julefingeren - finale</title>
       <description><![CDATA[Anna er forbanna over folk som tar bilde av TVen, Markus "hjalp" en fyr på gata og vi får endelig svar på hvor julefinger kommer fra.]]></description>
@@ -263,24 +281,6 @@
       <itunes:duration>42:54</itunes:duration>
       <pubDate>Fri, 06 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/kIykTWcaj4vZcDNxtcVs7gM-r8-MREwNNbreOq9pxZYQ.jpg"/>
-    </item>
-    <item>
-      <title>Hvem er best i å snakke simsk</title>
-      <description><![CDATA[Hvem er best til å snakke simsk, Kristiansund mangler julelys og hvem tømmer oppvaskmaskin-filteret? ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/3be737cf-ee8a-4a20-b876-6c5c93201cd5_d479146a-c23c-4a6f-b414-c4d02f62b6f3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/3be737cf-ee8a-4a20-b876-6c5c93201cd5_d479146a-c23c-4a6f-b414-c4d02f62b6f3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>42:20</itunes:duration>
-      <pubDate>Thu, 05 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
-    </item>
-    <item>
-      <title>Finn Glede debriefer valget</title>
-      <description><![CDATA[Daniel har sølt brus på Markus, Anna marinerer fingeren i noe hjemmelaget og Finn Glede har tanker om nattens valg. ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/siesta/992dade9-c40a-4354-894c-e50b49f8cd55_fba4ac66-04db-4ec2-8029-97861908b32e_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/siesta/992dade9-c40a-4354-894c-e50b49f8cd55_fba4ac66-04db-4ec2-8029-97861908b32e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>42:58</itunes:duration>
-      <pubDate>Wed, 04 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/WHcgmFTSPa1Vqdp6EwvJuQ2YSzAvdC2zF5-0MGV3ZKJA.jpg"/>
     </item>
   </channel>
 </rss>

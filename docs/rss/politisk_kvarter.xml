@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:00:21 +0000</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:14:46 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg.jpg"/>
+    <item>
+      <title>Støre oppsummerer høsten</title>
+      <description><![CDATA[Jonas Gahr Støre unngikk så vidt regjeringskrise. Er det lettere å få til samarbeid med verdenseliten enn med de rødgrønne på Stortinget? 
+Støre svarer i Politisk kvarter. NRKs Tone Sofie Aglen analyserer høsten etterpå.  ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/aae2089e-56f8-44aa-a876-eb5bff71e409_b43a5990-b425-445e-ab84-9b0443929365_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/aae2089e-56f8-44aa-a876-eb5bff71e409_b43a5990-b425-445e-ab84-9b0443929365_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>19:27</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/PHm_rV3VkVX5ugIPjCPZBArKO_Uj4BpVlkeiu0kbL4xw.jpg"/>
+    </item>
     <item>
       <title>Må Vedum gå?</title>
       <description><![CDATA[Tida er inne for at Senterparti-leiaren gir seg, meiner fleire i viktige fylkeslag, ifølgje kommentator.]]></description>
@@ -281,16 +291,6 @@ Og hvor mye bør Norge gi til Ukraina?]]></description>
       <itunes:duration>14:49</itunes:duration>
       <pubDate>Fri, 06 Nov 2026 08:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/0Dn8B2-GFY3OsuLdlubXbw1avhDzgDTIo63Vg3goY-ww.jpg"/>
-    </item>
-    <item>
-      <title>Mer i lomma til folk flest</title>
-      <description><![CDATA[Rødt krever billigere mat, diesel og tannhelse.  
-Har de glemt engasjementet for klimakrisen og de som trenger det mest, spør MDG]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/cf2496ed-1519-4ff4-8bd2-c545199c04b6_f3845ca4-c544-4991-a2fa-48665c061d13_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/cf2496ed-1519-4ff4-8bd2-c545199c04b6_f3845ca4-c544-4991-a2fa-48665c061d13_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>15:05</itunes:duration>
-      <pubDate>Thu, 05 Nov 2026 08:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oVOkM-pFzmMal23S6LbGVgIocujJqZ5gs0Vqb-PKFHzg.jpg"/>
     </item>
   </channel>
 </rss>

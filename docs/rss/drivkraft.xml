@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:51:14 +0000</lastBuildDate>
-    <pubDate>Wed, 09 Dec 2026 13:30:00 +0100</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:14:17 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 13:23:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/ECKert5VSxC1-k29CwbWFAjg4EiyVyRCO5g4y9UH5BSA.jpg"/>
+    <item>
+      <title>Ingar Helge Gimle</title>
+      <description><![CDATA[Skuespilleren elsker å shoppe og leter etter tennis-skatter på Finn om natten. 
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/drivkraft/a718e3a5-1346-4e98-81ef-7dc78dfb71c2_a0d81697-93b2-4eef-b618-19745b016a27_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/drivkraft/a718e3a5-1346-4e98-81ef-7dc78dfb71c2_a0d81697-93b2-4eef-b618-19745b016a27_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:13</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 13:23:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/2mf6JAVjPdjdY3YrWKLSbQsqFRLRDfhCIyZa-1Ikkc4g.jpg"/>
+    </item>
     <item>
       <title>Tone Damli</title>
       <description><![CDATA[– Jeg gruer meg til jul, forteller artisten, som går gjennom en tung tid i livet]]></description>
@@ -279,15 +289,6 @@ _ Bergenspatrioten jukset seg til fotballagent lisens.
       <itunes:duration>57:16</itunes:duration>
       <pubDate>Wed, 14 Oct 2026 13:54:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/NdtuRYuOIYh9ol6LkfKghALtcrCZyuBeEXBW7pJBM8tQ.jpg"/>
-    </item>
-    <item>
-      <title>Marie Blokhus </title>
-      <description><![CDATA[ På bursdagen sin satt skuespilleren med en mimosa i hånden og ventet på 40-årskrisa]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/drivkraft/0610943b-1500-4c39-823c-f9fa5771c448_982c399e-319a-4342-b057-b20a16ae07e3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/drivkraft/0610943b-1500-4c39-823c-f9fa5771c448_982c399e-319a-4342-b057-b20a16ae07e3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:20</itunes:duration>
-      <pubDate>Tue, 13 Oct 2026 14:25:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/5BCbyrKS1JYBVa3s5hEFhgKkgjzcbbD3r0duKTGBaOVg.jpg"/>
     </item>
   </channel>
 </rss>
