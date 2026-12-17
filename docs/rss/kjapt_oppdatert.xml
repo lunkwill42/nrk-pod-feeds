@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:36:36 +0000</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:58:42 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg"/>
+    <item>
+      <title>Mann alvorlig skadd etter at kokende vann sto opp fra bakken</title>
+      <description><![CDATA[Og nå må Google betale milliardbot for KI-funksjon i søkemotoren.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/bc697319-0a56-4dca-8a45-1811f7fff002_47684db5-3537-48aa-8ae6-aa11fff20dcf_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/bc697319-0a56-4dca-8a45-1811f7fff002_47684db5-3537-48aa-8ae6-aa11fff20dcf_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>04:58</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/SFE9epzIafprybB5niVJVwLMM-bK4jHlSq4OmV9kQhHQ.jpg"/>
+    </item>
     <item>
       <title>Ansatt i grensepolitiet tiltalt for drap på Alex Pretti</title>
       <description><![CDATA[Og Norge er fortsatt med i Oscar-løpet.]]></description>
@@ -282,15 +291,6 @@ Oppdatert 06.11.2026 10.45 med at det var TV 2 som sendte «Married at first sig
       <itunes:duration>06:06</itunes:duration>
       <pubDate>Fri, 06 Nov 2026 05:59:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/yyTLBWShMRLDusMDg9BffQ5o616K6tVH0m8XqWlaX0Og.jpg"/>
-    </item>
-    <item>
-      <title>Foxtrot har blitt mer aktive i Norge</title>
-      <description><![CDATA[Og lege advarer mot fenomenet «looksmaxxing».]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/89bc50a7-12bb-4a4e-a33c-3d842577fc6b_ec8a7741-9f36-437c-b8a8-da92dcaa7455_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/89bc50a7-12bb-4a4e-a33c-3d842577fc6b_ec8a7741-9f36-437c-b8a8-da92dcaa7455_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>05:24</itunes:duration>
-      <pubDate>Thu, 05 Nov 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/E5095YjvR6Qgl0480YIcjwsZpCGeoXPyGVVeuTX-ETnQ.jpg"/>
     </item>
   </channel>
 </rss>

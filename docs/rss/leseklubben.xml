@@ -8,10 +8,30 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:51:04 +0000</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 06:13:00 +0100</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:58:48 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 06:01:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/I6w79w9PsXM6sOlj7ZQELAx2Ju-xLFrtIHyGh3nJVwrg.jpg"/>
+    <item>
+      <title>– Jeg gråt så hardt (6:6)</title>
+      <description><![CDATA[Tårene triller når gjengen oppsummerer «Søsterklokkene». Anne avgir dommen, og det avsløres neste bok og gjest.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/bf00b062-b2c5-4cba-b01e-eaf961c3a908_f022f614-6703-4dd6-b47e-535e3ee533d9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/leseklubben/bf00b062-b2c5-4cba-b01e-eaf961c3a908_f022f614-6703-4dd6-b47e-535e3ee533d9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>51:31</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 06:01:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
+    </item>
+    <item>
+      <title>MYTTING-SPESIAL: – Jeg satt der og fødte og ropte!</title>
+      <description><![CDATA[Ventetiden er over! Lars Mytting er på plass for å svare om føding, fluefiske, dukbretting og Astrids skjebne.
+
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/6ef327f2-ada9-4bfb-bbec-0ddbbc93ed4a_cf8959d7-3856-4352-a964-dd72df6aa584_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/leseklubben/6ef327f2-ada9-4bfb-bbec-0ddbbc93ed4a_cf8959d7-3856-4352-a964-dd72df6aa584_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:08:47</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
+    </item>
     <item>
       <title>Søsterklokkene: Soloppgangen (63/63)</title>
       <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapittel 51-63, kan du høre Leseklubben episode 6.]]></description>
@@ -279,27 +299,6 @@ I denne episoden diskuteres til og med kapittelet «Der gråsørpen flyter». Ti
       <itunes:duration>05:20</itunes:duration>
       <pubDate>Thu, 03 Dec 2026 06:02:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
-    </item>
-    <item>
-      <title>Søsterklokkene: Avvigslingen (36/63)</title>
-      <description><![CDATA[Lydboka er lest av Lars Mytting. Når du har hørt kapittel 36-50 kan du høre Leseklubben episode 5.
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/135adfb8-eb7c-4b40-8599-cffd221f3a99_bc42e603-e03b-45b8-bb9c-9b5ac5557986_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/135adfb8-eb7c-4b40-8599-cffd221f3a99_bc42e603-e03b-45b8-bb9c-9b5ac5557986_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>12:44</itunes:duration>
-      <pubDate>Thu, 03 Dec 2026 06:01:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PM4rrgZKVGlcYuIUY8k1XwhekkscGuzVFFzmD3AUu_EA.jpg"/>
-    </item>
-    <item>
-      <title>Sexy gloseprøve, stank i kirka og farmor Astrid! (4:6)</title>
-      <description><![CDATA[Trekantdramaet tilspisser seg i Butangen. Anne tenker på farmor Astrid. Er Lars Mytting den Messias vi venter på i adventstiden?
-
-I denne episoden diskuteres til og med kapittelet «Kjærligheten skulle samme vei». Til neste episode leser vi til og med kapittelet «Der gråsørpen flyter».]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/leseklubben/b05428f8-f65c-4004-8ce6-e1682a98cd7f_0c3bca1f-7b48-418d-9a39-bc25a8ed7103_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/leseklubben/b05428f8-f65c-4004-8ce6-e1682a98cd7f_0c3bca1f-7b48-418d-9a39-bc25a8ed7103_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>58:06</itunes:duration>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/eC9_fVbLBavayIx8PRgNTgUxe8GnGW88SvlpmLnsy55w.jpg"/>
     </item>
   </channel>
 </rss>
