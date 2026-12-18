@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 03 Oct 2026 08:11:08 +0000</lastBuildDate>
-    <pubDate>Sat, 03 Oct 2026 06:02:00 +0200</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:17:31 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 08:30:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/9M66t7FWMl-2wjdM2dxeLwGpdNwEzz6GNbeWeecSLORw.jpg"/>
+    <item>
+      <title>Kommer i NRK Radio: Den drapsdømte sjubarnsmoren</title>
+      <description><![CDATA[Når drapsalarmen går i Kristiansand, får Julia sjokk. Hun kan ikke fatte at moren hennes er den siktede. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/b0702e22-70ce-4a44-b09b-9dc1652a9411_677af849-eb64-4483-8c7b-8a9c5b0b1d2d_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/hele_historien/b0702e22-70ce-4a44-b09b-9dc1652a9411_677af849-eb64-4483-8c7b-8a9c5b0b1d2d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>00:29</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/pE46M9gQjKIp6eu4vC2NDgS2B33DpnAlVQgeymFjnstA.jpg"/>
+    </item>
     <item>
       <title>Kniver i Hyttegata (2:2)</title>
       <description><![CDATA[Mens politiet jakter i gatene, skjuler angriperen seg i et boligstrøk. Han er bevæpnet med kniver og bryter seg inn i flere hus.]]></description>
@@ -272,15 +281,6 @@
       <itunes:duration>42:19</itunes:duration>
       <pubDate>Sat, 31 Jan 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/t14qeql0YICzuIT6EpjMIga0vt9425c1kQwZd59ev05A.jpg"/>
-    </item>
-    <item>
-      <title>Millionkuppet (3:3)</title>
-      <description><![CDATA[Det store kuppet er kronen på Martins mesterverk. Men på rømmen – med bager fulle av tusenlapper, starter problemene.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/d4520f39-ca8d-4f8b-920f-39ca8d3f8b26_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/hele_historien/d4520f39-ca8d-4f8b-920f-39ca8d3f8b26_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>36:35</itunes:duration>
-      <pubDate>Sat, 17 Jan 2026 06:02:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Xww-0nJrmnkIRpSB4hs2PwBiOJje0VNGcmrKF8ENbsNg.jpg"/>
     </item>
   </channel>
 </rss>

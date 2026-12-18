@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:14:39 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 10:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:17:42 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 10:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/bves9kUqiqg2krwAadju1wvenvlLJmUI9qqQv4QrB8rA.jpg"/>
+    <item>
+      <title>Ho-Ho-Haaland</title>
+      <description><![CDATA[Haaland har kledd seg ut som nisse og gledet små barn, men hva skal til for å være en god julenisse? Vi tar imot nissetips fra deg!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/29ccdfe1-f4f4-4160-ad93-a7f5c3302a17_ac5fd59e-8680-4bc5-b2ec-38ffd164fd03_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/p3morgen/29ccdfe1-f4f4-4160-ad93-a7f5c3302a17_ac5fd59e-8680-4bc5-b2ec-38ffd164fd03_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>44:02</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/0mfKIEkmo68ZWtlT5Y1ojg4bHVBRb0zfiD00FUo_bWWw.jpg"/>
+    </item>
     <item>
       <title>Skuffende gleder</title>
       <description><![CDATA[Marvelfans venter spent på Avengers Doomsday, filmen har fått sånn passe anmeldelser. Har du hatt noe du har gledet deg veldig til, men som har skuffet massivt?]]></description>
@@ -272,15 +281,6 @@
       <itunes:duration>43:06</itunes:duration>
       <pubDate>Fri, 06 Nov 2026 10:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/rDAQRnHgbhyQSKZ6yOBv7g1MerUgjYU3unKi5vsRLvrw.jpg"/>
-    </item>
-    <item>
-      <title>Aslak Maurstads nye catchphrase</title>
-      <description><![CDATA[Jaja, nå skal det bæsjes! I hvert fall i følge Aslak Maurstad, som dessverre har fått ny catchphrase. Vi må snakke mer om det når han kommer på besøk.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/p3morgen/f3c77f2b-e8a6-48d8-838d-6cb2b36331c6_23c8ee38-f76f-47db-b5c2-cd18ca94b197_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/p3morgen/f3c77f2b-e8a6-48d8-838d-6cb2b36331c6_23c8ee38-f76f-47db-b5c2-cd18ca94b197_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>44:12</itunes:duration>
-      <pubDate>Thu, 05 Nov 2026 10:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/4W5ZyuxcrdKX5Q1FW6wLSw5BXn4rirMmqoIMnUF00g6Q.jpg"/>
     </item>
   </channel>
 </rss>
