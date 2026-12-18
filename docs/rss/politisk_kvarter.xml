@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:14:46 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:43:40 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg.jpg"/>
+    <item>
+      <title>Nytt gruvehåp i Kirkenes?</title>
+      <description><![CDATA[Kan det bli jernmalmutvinning ved Russland-grensa i Sør-Varanger igjen? Då må staten spytte inn pengar.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/6c81a8f5-e488-4ca8-857d-ef3b0ea45e5b_0b2fa6ee-0fd7-4c48-835f-900bbd7f1154_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/6c81a8f5-e488-4ca8-857d-ef3b0ea45e5b_0b2fa6ee-0fd7-4c48-835f-900bbd7f1154_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>15:01</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/UBc4D1GLgOF5RJYfseKc0Avqtqdca_IfsUAorAGk_XTA.jpg"/>
+    </item>
     <item>
       <title>Støre oppsummerer høsten</title>
       <description><![CDATA[Jonas Gahr Støre unngikk så vidt regjeringskrise. Er det lettere å få til samarbeid med verdenseliten enn med de rødgrønne på Stortinget? 
@@ -281,16 +290,6 @@ Og hvor mye bør Norge gi til Ukraina?]]></description>
       <itunes:duration>15:11</itunes:duration>
       <pubDate>Mon, 09 Nov 2026 08:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/41AntrtpwnaTGYlwj0p-9A2Wg28W_3XZPaB-eXn3mG8g.jpg"/>
-    </item>
-    <item>
-      <title>Simen Velle hevder demonstrasjoner ikke har noen politisk effekt</title>
-      <description><![CDATA[Simen Velle sa i podkasten Vass & Knepp Show at demonstrasjoner bare er tull og en billig snarvei til politisk påvirkning.
-– En fornærmelse mot demokratiet, hevder MDGs Frøya Skjold Sjursæter.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/484f5113-1275-4e25-830a-df20f1acc5b3_84a51ff6-8b10-4541-8189-1f2b73193e7d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/484f5113-1275-4e25-830a-df20f1acc5b3_84a51ff6-8b10-4541-8189-1f2b73193e7d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>14:49</itunes:duration>
-      <pubDate>Fri, 06 Nov 2026 08:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/0Dn8B2-GFY3OsuLdlubXbw1avhDzgDTIo63Vg3goY-ww.jpg"/>
     </item>
   </channel>
 </rss>

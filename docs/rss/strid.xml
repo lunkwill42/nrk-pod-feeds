@@ -8,10 +8,117 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 07 Sep 2026 04:48:09 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Sep 2026 06:00:00 +0200</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:43:57 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 06:11:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/pRLWD7pbrDraKe2wwujhmAaSWskH85Lvup9Ba4KqQtAw.jpg"/>
+    <item>
+      <title>Ynglingene (2:2): Pyromanen</title>
+      <description><![CDATA[En konge er litt for glad i å brenne bygninger, gjerne med folk inni. Det blir starten på den norske kongerekka. 
+Podkasten Strid er laget av Nasjonalbiblioteket. Keyart er laget av Kristian Krohg-Sørensen/byHands, musikken er laget av Ævestaden.
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/da116f4f-7a05-445c-a27c-84159818fd2b_46fdaf7a-702a-4062-b356-8dc5e34eed01_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/da116f4f-7a05-445c-a27c-84159818fd2b_46fdaf7a-702a-4062-b356-8dc5e34eed01_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:40</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:11:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Ynglingene (1:2): Odins reise</title>
+      <description><![CDATA[En trojansk mann legger ut på en lang reise – uten hest, men med to ravner og et snakkende avhogd hode. 
+Podkasten Strid er laget av Nasjonalbiblioteket. Keyart er laget av Kristian Krohg-Sørensen/byHands, musikken er laget av Ævestaden. 
+
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/1f7230b1-aeb8-4555-9cb0-c3cdab3a3d7b_1aae9f23-f017-4be5-b92c-32103dc6c882_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/1f7230b1-aeb8-4555-9cb0-c3cdab3a3d7b_1aae9f23-f017-4be5-b92c-32103dc6c882_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:53</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:10:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Grønland og Amerika (4:4): Kollaps</title>
+      <description><![CDATA[Etter 500 år var den norrøne befolkningen på Grønland utdødd. Hva skjedde med dem? ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/7a8523ee-3938-4323-84c8-cd681323636f_9abd9d01-1782-49ed-a16d-f0f6b5ffe5fd_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/7a8523ee-3938-4323-84c8-cd681323636f_9abd9d01-1782-49ed-a16d-f0f6b5ffe5fd_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:34</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:08:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Grønland og Amerika (3:4): Vinland</title>
+      <description><![CDATA[Grønlands kronprinsesse legger ut på en ferd som vil bli husket tusen år senere. Men hvor mye av sagaen skal vi tro på?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/48da0cfa-2dd5-4274-92d1-5b828e09ec21_c68d7b1d-be3f-4788-82e5-b19086ace447_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/48da0cfa-2dd5-4274-92d1-5b828e09ec21_c68d7b1d-be3f-4788-82e5-b19086ace447_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:00</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:07:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Grønland og Amerika (2:4): Det grønne landet</title>
+      <description><![CDATA[Eirik setter i gang en reklamekampanje for å få med seg folk til Grønland.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/39406138-b00b-4525-9dbf-31c6ce4b00b2_fe3befcd-1b73-46b2-b2d2-e2db4e0feb71_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/39406138-b00b-4525-9dbf-31c6ce4b00b2_fe3befcd-1b73-46b2-b2d2-e2db4e0feb71_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:48</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:06:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Grønland og Amerika (1:4): Drapsmannen</title>
+      <description><![CDATA[En far og hans sønn må flykte fra Jæren etter noen drap, og må prøve å ikke tråkke på feil tær i sitt nye liv på Island. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/04bc322d-5a3b-4fa9-abe8-723dccfbe9c6_55124a4b-e0d2-425a-9a7c-59ecfc39cbfd_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/04bc322d-5a3b-4fa9-abe8-723dccfbe9c6_55124a4b-e0d2-425a-9a7c-59ecfc39cbfd_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:31</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:05:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Dronning Margrete (5:5): De tre kronene</title>
+      <description><![CDATA[Et møte i Kalmar skaper hodebry for historikerne. En prins fra Pommern får nytt navn. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/d8081417-99bc-49e3-8c61-43ae034c2b28_a8150893-9455-49e4-93d5-ffb0c2969bb7_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/d8081417-99bc-49e3-8c61-43ae034c2b28_a8150893-9455-49e4-93d5-ffb0c2969bb7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:41</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:04:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Dronning Margrete (4:5): Kuppet</title>
+      <description><![CDATA[Margrete gjennomfører et politisk mesterstykke på Akershus festning. Tar hun også makten i Sverige?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/a0e5e696-1dc5-4fdd-b43a-7f7ace104346_2fb87e1f-1cb4-47c3-a054-df8b4c3c8220_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/a0e5e696-1dc5-4fdd-b43a-7f7ace104346_2fb87e1f-1cb4-47c3-a054-df8b4c3c8220_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:00</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:03:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Dronning Margrete (3:5): Dronningen</title>
+      <description><![CDATA[En rekke dødsfall truer med å ødelegge for Margrete i den skandinaviske maktkampen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/b3aeec61-955d-4af4-99ff-3aff733fb419_46e1e611-a1a2-4e6e-8c9c-25d6289f9641_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/b3aeec61-955d-4af4-99ff-3aff733fb419_46e1e611-a1a2-4e6e-8c9c-25d6289f9641_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:43</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:02:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Dronning Margrete (2:5): Tyskerne kommer!</title>
+      <description><![CDATA[En tysk greve vil bli hele Skandinavias bestefar, men dronning Margrete stikker kjepper i hjulene for ham.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/8fe4f25d-4600-420b-8e72-5ecc58cb3235_abafee83-331c-47f8-95b3-5b838b9de396_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/8fe4f25d-4600-420b-8e72-5ecc58cb3235_abafee83-331c-47f8-95b3-5b838b9de396_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:00</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:01:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
+    <item>
+      <title>Dronning Margrete (1:5): Barnebruden</title>
+      <description><![CDATA[En kløktig konge bruker døtrene sine som spillebrikker i den skandinaviske maktkampen.
+
+
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/07faef14-adca-43c8-9764-01a79fa6c237_add130dc-27ba-4f35-8087-e74ee5f6dae5_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/strid/07faef14-adca-43c8-9764-01a79fa6c237_add130dc-27ba-4f35-8087-e74ee5f6dae5_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:09</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/p7P-ui0T_wMx-PAOPzRa2g_k7d-eLt6eL3r7pcaeg6dw.jpg"/>
+    </item>
     <item>
       <title>Kirkegården</title>
       <description><![CDATA[Det er 21. april 1240, og Håkon møter Skule i Oslo, til et slag som kommer til å avgjøre de norske borgerkrigene.]]></description>
@@ -181,105 +288,6 @@
       <enclosure url="https://podkast.nrk.no/fil/strid/ece580ce-0623-4fb2-a580-ce06239fb256_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>56:56</itunes:duration>
       <pubDate>Tue, 06 Jan 2026 06:02:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Likfisket  </title>
-      <description><![CDATA[Sverre går i krigen med verdens største vikingskip og møter Magnus i et slag som bare én av dem kommer levende fra.  ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/b2d5acde-3498-4434-95ac-de3498f43415_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/b2d5acde-3498-4434-95ac-de3498f43415_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:55</itunes:duration>
-      <pubDate>Tue, 06 Jan 2026 06:01:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Forhandlingen</title>
-      <description><![CDATA[Etter flere harde kamper kommer Sverre til Magnus med et forslag. En mann ved navn Eirik dukker opp og påstår å være Sverres bror.  ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/d59122ab-df9b-40e6-9122-abdf9be0e662_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/d59122ab-df9b-40e6-9122-abdf9be0e662_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:50</itunes:duration>
-      <pubDate>Tue, 06 Jan 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Fallet</title>
-      <description><![CDATA[Sverre snubler i et avgjørende øyeblikk, men får uventet hjelp av både en mystisk tåke og av Erling Skakkes overdrevne selvtillit. ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/74977d21-9d27-42dc-977d-219d2762dc30_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/74977d21-9d27-42dc-977d-219d2762dc30_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:53</itunes:duration>
-      <pubDate>Sat, 03 Jan 2026 06:03:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Geriljakrigen</title>
-      <description><![CDATA[Birkebeinerne leker katt og mus med Erling og Magnus. Sverre begynner for alvor å konstruere fortellingen om seg selv.   ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/023c6b1b-d8a3-4728-bc6b-1bd8a3772800_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/023c6b1b-d8a3-4728-bc6b-1bd8a3772800_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:56</itunes:duration>
-      <pubDate>Sat, 03 Jan 2026 06:02:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Drømmene </title>
-      <description><![CDATA[En ganske dårlig færøysk prest finner ut at han har en annen far enn han trodde. Det blir begynnelsen på et politisk jordskjelv.   ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/a67e3af1-67e2-401e-be3a-f167e2d01eea_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/a67e3af1-67e2-401e-be3a-f167e2d01eea_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:51</itunes:duration>
-      <pubDate>Sat, 03 Jan 2026 06:01:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Familiekonflikten</title>
-      <description><![CDATA[Kristin får nok av Erling og viser ham fingeren. En gjeng som kaller seg birkebeinere ødelegger for Erling og Magnus.   ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/c9455f5d-d538-4604-855f-5dd53836043f_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/c9455f5d-d538-4604-855f-5dd53836043f_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:51</itunes:duration>
-      <pubDate>Sat, 03 Jan 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Kroningen</title>
-      <description><![CDATA[Erling bruker alle triks i boka for å få has på kongen. Erling og Magnus gjør en avtale med kirken som skal få store konsekvenser.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/37af3406-eae4-4021-a63f-b627fa371647_0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/37af3406-eae4-4021-a63f-b627fa371647_0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>59:46</itunes:duration>
-      <pubDate>Sun, 07 Sep 2025 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Liket</title>
-      <description><![CDATA[Kristin får en kjip oppgave, men snur den til sin fordel. Erling Skakke lager teater i Bergen, og får sønnen kronet til konge.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/fcf1c766-7c33-4594-81ff-71364ce4bfd6_0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/fcf1c766-7c33-4594-81ff-71364ce4bfd6_0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:57</itunes:duration>
-      <pubDate>Sun, 31 Aug 2025 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Isen</title>
-      <description><![CDATA[En gutt med veldig brede skuldre lager bråk langs Mørekysten. Erling og Gregorius krangler om hvem som er best på krigføring.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/c82a40ab-7477-4d8f-a66e-c50a5df09ed8_0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/c82a40ab-7477-4d8f-a66e-c50a5df09ed8_0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>55:32</itunes:duration>
-      <pubDate>Sun, 24 Aug 2025 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Gjerrigknarken</title>
-      <description><![CDATA[Gregorius med gullhjelmen blir reddet av Kristin Kongsdatter. Øystein betaler prisen for å være for gjerrig.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/64c3b26c-491b-46f0-852b-1089a0952b3f_0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/64c3b26c-491b-46f0-852b-1089a0952b3f_0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:34</itunes:duration>
-      <pubDate>Sun, 17 Aug 2025 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
-    </item>
-    <item>
-      <title>Gullhjelmen</title>
-      <description><![CDATA[En metoo-sak splitter freden mellom de tre brødrene. To av dem rotter seg sammen, men blir satt på plass av en fyr med gullhjelm.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/strid/37a788a1-899e-4baa-a693-582f65af0d3a_0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/strid/37a788a1-899e-4baa-a693-582f65af0d3a_0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:01</itunes:duration>
-      <pubDate>Sun, 10 Aug 2025 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/RAOVUqQdPMfJKZ69fnlOLgPXlS1N37QMyaTqfI4TqBDQ.jpg"/>
     </item>
   </channel>
