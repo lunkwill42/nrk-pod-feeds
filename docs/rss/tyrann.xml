@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:51:43 +0000</lastBuildDate>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:18:51 +0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/mEsD2gjWKWyF0ObWYunN7Aoe3owpZh5t5Nnxik0lcmkg.jpg"/>
+    <item>
+      <title>Leopold II (6:6)</title>
+      <description><![CDATA[Når Leopold strammer grepet, øker presset også på ham. Før Kongo går tapt prøver «Udyrenes konge» en siste gang å sikre ettermælet.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/685cda7b-9d99-4515-bea6-a67dbed2b8b2_f6409b47-7e3d-435a-bdcd-37f6a0a1b462_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/tyrann/685cda7b-9d99-4515-bea6-a67dbed2b8b2_f6409b47-7e3d-435a-bdcd-37f6a0a1b462_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>45:00</itunes:duration>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/_v7zTDvr4OYCnKi8DU-cBAmLLzG73JtV0_-uRniQvm8g.jpg"/>
+    </item>
     <item>
       <title>Leopold II (5:6)</title>
       <description><![CDATA[Kongen insisterer på at alt går godt i Kongo, mens gummiarbeiderne hans tvinges til slavearbeid, eller bli lemlestet - eller drept.]]></description>
@@ -320,15 +329,6 @@ Wiser world podcast series on Iran: “Iran 101”]]></description>
       <enclosure url="https://podkast.nrk.no/fil/tyrann/f1c0907d-bee5-4a77-8090-7dbee52a779c_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>39:51</itunes:duration>
       <pubDate>Sat, 04 Apr 2026 06:02:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/SZrX6HFMpzk_bMFFDOUGYAoXmVSyBuS5K3p1dfrL_CWQ.jpg"/>
-    </item>
-    <item>
-      <title>Nijazov (2:3)</title>
-      <description><![CDATA[Nijazov styrer landet som et SIMS-spill, og reiser statuer av seg selv i gull og marmor, med statskassa som sin private lommebok.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/tyrann/a0227e2e-5d5e-4385-a27e-2e5d5ee38541_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/tyrann/a0227e2e-5d5e-4385-a27e-2e5d5ee38541_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:10</itunes:duration>
-      <pubDate>Sat, 04 Apr 2026 06:01:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/SZrX6HFMpzk_bMFFDOUGYAoXmVSyBuS5K3p1dfrL_CWQ.jpg"/>
     </item>
   </channel>

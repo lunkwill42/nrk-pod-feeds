@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:51:29 +0000</lastBuildDate>
-    <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:18:38 +0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/YbP2wjaDUG9OQu-yBtMHAAwdgae701fiRzJ-y-xo1ZQQ.jpg"/>
+    <item>
+      <title>Røde linjer</title>
+      <description><![CDATA[Et vilt år nærmer seg slutten, og røde linjer har blitt krysset i hele Norden, men julen går sin skeive gang i våre land.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/norsken_svensken_og_dansken/d179eb87-a25f-4ec3-938b-8c0c4c8c587a_dfefd7f7-388a-4366-8f47-a84510784cfe_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/norsken_svensken_og_dansken/d179eb87-a25f-4ec3-938b-8c0c4c8c587a_dfefd7f7-388a-4366-8f47-a84510784cfe_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:03</itunes:duration>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/YbP2wjaDUG9OQu-yBtMHAAwdgae701fiRzJ-y-xo1ZQQ.jpg"/>
+    </item>
     <item>
       <title>Aktivistenes uke</title>
       <description><![CDATA[Iskanten vant politisk seier i Norge, generasjon Z aksjonerer mot våpenfabrikk, og svensk forsker og aktivist ble kastet ut av Frankrike.]]></description>
@@ -276,15 +285,6 @@ Er det norsken, svensken eller dansken?]]></description>
       <enclosure url="https://podkast.nrk.no/fil/norsken_svensken_og_dansken/1121e4ef-1d0c-4d7c-a1e4-ef1d0ccd7c96_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>56:03</itunes:duration>
       <pubDate>Sat, 18 Apr 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/YbP2wjaDUG9OQu-yBtMHAAwdgae701fiRzJ-y-xo1ZQQ.jpg"/>
-    </item>
-    <item>
-      <title>Full, forhatt og folkekjær</title>
-      <description><![CDATA[Fulle-Mimir peker på demokratisk problem, den svenske venstresiden er i skvis, og sensurerer de dansk film i Sverige?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/norsken_svensken_og_dansken/39cd8f95-bae5-4b34-8d8f-95bae57b34d0_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/norsken_svensken_og_dansken/39cd8f95-bae5-4b34-8d8f-95bae57b34d0_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>56:03</itunes:duration>
-      <pubDate>Sat, 11 Apr 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/YbP2wjaDUG9OQu-yBtMHAAwdgae701fiRzJ-y-xo1ZQQ.jpg"/>
     </item>
   </channel>
