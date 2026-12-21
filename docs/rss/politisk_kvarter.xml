@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:43:40 +0000</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:05:12 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg.jpg"/>
+    <item>
+      <title>Kan Senterpartiet skifte side?</title>
+      <description><![CDATA[Avtroppende Sp-leder Trygve Slagsvold Vedum sto trygt på Arbeiderpartiets side. Men har Jonas Gahr Støre grunn til å frykte at Senterpartiet hopper over til høyresiden når partiet velger ny leder til våren?  
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/0969dae4-5856-4ea0-ad56-7e1b7c169000_87dd4a81-23a0-4477-9a8d-6fa1f87f6a9e_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/0969dae4-5856-4ea0-ad56-7e1b7c169000_87dd4a81-23a0-4477-9a8d-6fa1f87f6a9e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>15:05</itunes:duration>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Pt_HVwHp3O6jNdHZAEeCOQB9gVk1PSZgdIXVg03K2IBQ.jpg"/>
+    </item>
     <item>
       <title>Nytt gruvehåp i Kirkenes?</title>
       <description><![CDATA[Kan det bli jernmalmutvinning ved Russland-grensa i Sør-Varanger igjen? Då må staten spytte inn pengar.]]></description>
@@ -281,15 +291,6 @@ Og hvor mye bør Norge gi til Ukraina?]]></description>
       <itunes:duration>15:09</itunes:duration>
       <pubDate>Tue, 10 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/bfwMjuzVwx1z5ap-fUJdxgTyXd5zdk4D0BEuNrFvOTpg.jpg"/>
-    </item>
-    <item>
-      <title>Et karakterdrap fra Erna Solberg?</title>
-      <description><![CDATA[Sylvi Listhaug får passet påskrevet i Erna Solbergs nye bok. Hvordan skal det gå med den borgerlige samlingen Solberg alltid har ønsket seg?  ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/80644503-1975-4749-9f9d-7b99e8fcb77d_c08c0180-c1f6-47d6-90bc-16cf093445c9_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/80644503-1975-4749-9f9d-7b99e8fcb77d_c08c0180-c1f6-47d6-90bc-16cf093445c9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>15:11</itunes:duration>
-      <pubDate>Mon, 09 Nov 2026 08:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/41AntrtpwnaTGYlwj0p-9A2Wg28W_3XZPaB-eXn3mG8g.jpg"/>
     </item>
   </channel>
 </rss>

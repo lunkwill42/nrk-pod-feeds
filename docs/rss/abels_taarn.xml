@@ -8,10 +8,73 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:42:21 +0000</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 09:08:00 +0100</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:04:27 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Troen på opiater</title>
+      <description><![CDATA[Ny norsk forskning viser at vi opiater ikke hjelper mot indre smerte. Men vi tror det gjør det, og tar mer.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>27:28</itunes:duration>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
+    </item>
+    <item>
+      <title>Appendix 8 - Riemanns geometri</title>
+      <description><![CDATA[Matematikken Einstein trengte for å komme i mål. En fullstendig fryktløs idé fra en fryktelig redd mann. En idé som endra alt.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/2960faa6-3790-4e90-80f8-aea9cebbb682_79624370-f79b-4f58-aa57-9bb4d6df5116_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/2960faa6-3790-4e90-80f8-aea9cebbb682_79624370-f79b-4f58-aa57-9bb4d6df5116_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>32:16</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:14:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Berlin. Krig, brudd og geometri (8:12)</title>
+      <description><![CDATA[Einstein flytter til Berlin med Mileva, men ekteskapet tar slutt. Mens krigen bryter ut, jobber han intenst mot en generell teori.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/40d4ccda-8136-4787-b63a-6af836f35cc5_79ae4cd8-1442-4781-a61d-4bf7b9eedb0c_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/40d4ccda-8136-4787-b63a-6af836f35cc5_79ae4cd8-1442-4781-a61d-4bf7b9eedb0c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>38:06</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:13:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Einsteins lykkeligste tanke (7:12)</title>
+      <description><![CDATA[Hvordan føles det å falle gjennom jorda? Om kimen til generell relativitet, gryende berømmelse og forbudt romanse.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/3b05caa3-8cf7-4313-89aa-7491c9547b83_68f1511f-e0a7-48cf-a0fc-8e94b899dec6_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/3b05caa3-8cf7-4313-89aa-7491c9547b83_68f1511f-e0a7-48cf-a0fc-8e94b899dec6_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>36:07</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:12:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Appendix 6 -  Inn i materien</title>
+      <description><![CDATA[Hva betyr det egentlig at masse = energi? Og hvordan kom Einstein fram til det? ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/fe086f49-2a06-4acb-9b05-7df604d4c825_c5c62878-d489-4c9a-909e-f935b5499935_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/fe086f49-2a06-4acb-9b05-7df604d4c825_c5c62878-d489-4c9a-909e-f935b5499935_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>16:51</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:11:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Atombomben og E=mc2 (6:12)</title>
+      <description><![CDATA[Om verdens mest berømte ligning. Er Einstein ansvarlig for atombomben?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/9c16f89b-43fc-4945-a373-038a73d70bac_9f7cb95a-c73f-4edf-87fa-1d18be4cbb5e_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/9c16f89b-43fc-4945-a373-038a73d70bac_9f7cb95a-c73f-4edf-87fa-1d18be4cbb5e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>34:05</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:10:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Appendix 5 - En reise til universets ende</title>
+      <description><![CDATA[Hva 1905-artikkelen egentlig sa. Om romtiden, og om reiser i 99.99% av lyshastigheten. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/66d5c6d4-ec70-422c-b597-7b7facf1f9ac_12ec6d60-39e0-4e5f-837a-2399df57c29b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/66d5c6d4-ec70-422c-b597-7b7facf1f9ac_12ec6d60-39e0-4e5f-837a-2399df57c29b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>33:20</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:09:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
     <item>
       <title>Spesiell relativitetsteori (5:12)</title>
       <description><![CDATA[Om hvordan Einstein kom fram til relativitetsteorien, om samtidighet og om klokker som sakkes og lengder som trekkes sammen.]]></description>
@@ -22,7 +85,7 @@
       <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
     </item>
     <item>
-      <title>Appendix, episode 4 - Filosofene (4.2 : 12)</title>
+      <title>Appendix 4 - Filosofene</title>
       <description><![CDATA[Ekstramateriale: Hva diskuterte Einstein og vennene i Det Olympiske Akademi?]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/37e0ce83-0098-425c-b196-c1687d1b60e3_5e12eeab-2eda-4ad3-bee7-3fdf4a5bb955_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/37e0ce83-0098-425c-b196-c1687d1b60e3_5e12eeab-2eda-4ad3-bee7-3fdf4a5bb955_ID192MP3.mp3" length="0" type="audio/mpeg"/>
@@ -49,7 +112,7 @@
       <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
     </item>
     <item>
-      <title>Appendix, episode 2 - Fotonet (2.2: 12)</title>
+      <title>Appendix 2 - Fotonet</title>
       <description><![CDATA[Ekstraepisode om Einsteins idé om fotonet - starten på kvantefysikken.]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/97d801c5-a264-4402-95f4-be007ecbf051_63fe0884-e261-42c6-9a9c-9a653fd1f397_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/97d801c5-a264-4402-95f4-be007ecbf051_63fe0884-e261-42c6-9a9c-9a653fd1f397_ID192MP3.mp3" length="0" type="audio/mpeg"/>
@@ -67,7 +130,7 @@
       <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
     </item>
     <item>
-      <title>Appendix, episode 1 - Gud og Kant (1.2 : 12)</title>
+      <title>Appendix 1 - Gud og Kant</title>
       <description><![CDATA[Om Einsteins religiøse vekkelse, ateisme og vitenskapelige oppvåkning. Og hva han lærte av Immanuel Kant - 13 år gammel.]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/9c1a3925-c711-48e0-b3a2-0915b30e128b_fef7e85d-4dcd-4831-99b1-b06d3fe2d44f_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/9c1a3925-c711-48e0-b3a2-0915b30e128b_fef7e85d-4dcd-4831-99b1-b06d3fe2d44f_ID192MP3.mp3" length="0" type="audio/mpeg"/>
@@ -225,72 +288,6 @@ Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns al
       <itunes:duration>57:34</itunes:duration>
       <pubDate>Fri, 20 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/ojYKXrABrHczLlL8p8_lNQ0EpBr76LSMGg-tLAQFDVow.jpg"/>
-    </item>
-    <item>
-      <title>Vil du til månen?</title>
-      <description><![CDATA[Nasa trenger flere astronauter. Dessuten, endelig er dinosaurblod funnet. Og urskogen er ikke sånn vi trodde
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/1d0a3d6a-52ac-4d08-a03c-be0af08ce3f6_07d66d80-d870-4700-9c03-61df1fe52ed2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/1d0a3d6a-52ac-4d08-a03c-be0af08ce3f6_07d66d80-d870-4700-9c03-61df1fe52ed2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>28:10</itunes:duration>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
-    </item>
-    <item>
-      <title>Slik nailer du smalltalk</title>
-      <description><![CDATA[Forskere fant trikset. Dessuten, flaks løste kjemigåte. Og periodisk faste hjelper Huntington-pasienter]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/6aa63b4c-36bf-476b-846c-e30f6b172e90_ccc817dd-2101-4e6c-9c2c-3e5cce3cf1ef_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/6aa63b4c-36bf-476b-846c-e30f6b172e90_ccc817dd-2101-4e6c-9c2c-3e5cce3cf1ef_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>29:51</itunes:duration>
-      <pubDate>Mon, 16 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw.jpg"/>
-    </item>
-    <item>
-      <title>KI-spørretime 2:2 - Dommedag</title>
-      <description><![CDATA[Kremen av norsk KI-kompetanse er samlet i TO timer for å besvare lytternes spørsmål om den samfunnsomveltende, nye teknologien.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/f151d565-52d0-4eb5-8054-e98bf0ba8b3e_e98c94fc-2bef-44a8-bec1-0936906df422_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/f151d565-52d0-4eb5-8054-e98bf0ba8b3e_e98c94fc-2bef-44a8-bec1-0936906df422_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:27</itunes:duration>
-      <pubDate>Fri, 13 Nov 2026 06:01:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ss-3OrQElyfFRJ5HZCCPEQNaX4mhJ9qt47rwNCUwycDg.jpg"/>
-    </item>
-    <item>
-      <title>KI-spørretime 1:2 - Skapelsen</title>
-      <description><![CDATA[Kremen av norsk KI-kompetanse er samlet i TO timer for å besvare lytternes spørsmål om den samfunnsomveltende, nye teknologien.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/22e3d97f-1486-4fb1-b399-b5fefad1a571_72805d47-725b-4e0b-afcb-80dbeac5fe78_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/22e3d97f-1486-4fb1-b399-b5fefad1a571_72805d47-725b-4e0b-afcb-80dbeac5fe78_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:20</itunes:duration>
-      <pubDate>Fri, 13 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/AtHLis9dbE8oXykpzf9drAH71d9MRcXFxVQ0r601YIAA.jpg"/>
-    </item>
-    <item>
-      <title>Kjipt med jetlag?</title>
-      <description><![CDATA[Da vet du hvordan trekkfuglene har det. Dessuten, Edderkopper har rem-søvn, og noe rart skjer med transplanterte eggstokker
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/fd39fb7f-aa41-47d8-9df6-22f178e840ad_dc80720b-d874-4f52-8892-bb029d505152_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/fd39fb7f-aa41-47d8-9df6-22f178e840ad_dc80720b-d874-4f52-8892-bb029d505152_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>27:07</itunes:duration>
-      <pubDate>Wed, 11 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
-    </item>
-    <item>
-      <title>Demokrati er umulig</title>
-      <description><![CDATA[Formelen går ikke opp. Dessuten, Hitlers DNA er analysert, og Van Goghs "Stjernenatt"
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/0258e404-5a58-424c-861d-fc0cbf6f0905_f9cc13c5-cce9-4f42-8577-ae7106c15fc3_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0258e404-5a58-424c-861d-fc0cbf6f0905_f9cc13c5-cce9-4f42-8577-ae7106c15fc3_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:17</itunes:duration>
-      <pubDate>Mon, 09 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
-    </item>
-    <item>
-      <title>Kan straffespark drepe?</title>
-      <description><![CDATA[Det vil i så fall gi uttrykket "dødball" en helt ny betydning.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/15830a5b-73d1-416c-a9c8-153f4fd5e3fa_59e8d176-8019-4da2-abb6-af6354733e8c_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/15830a5b-73d1-416c-a9c8-153f4fd5e3fa_59e8d176-8019-4da2-abb6-af6354733e8c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:32</itunes:duration>
-      <pubDate>Fri, 06 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/QgG9FS44dyZcl4stJqM64QRr8MT6UW61Zh0t-M97JJSg.jpg"/>
     </item>
   </channel>
 </rss>
