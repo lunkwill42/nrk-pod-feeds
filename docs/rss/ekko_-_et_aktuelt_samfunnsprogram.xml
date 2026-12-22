@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:03:29 +0000</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 14:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:51:47 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 10:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg"/>
+    <item>
+      <title>EU vil forby sleipe salgstriks</title>
+      <description><![CDATA[«Skynd deg! Akkurat nå ser 14 andre på denne genseren.»  Nå vil EU stramme inn reglene for hvilke knep markedsførerne bruker mot oss.
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/0a6a2d2b-ac8b-4a07-9066-06aba718f52c_552d8639-4744-4608-ae26-88bfa8505ada_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/0a6a2d2b-ac8b-4a07-9066-06aba718f52c_552d8639-4744-4608-ae26-88bfa8505ada_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>23:26</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/U39__kWyWtgXhBjskFoe-AQiT33vogPR1rDrHfv6Zr2w.jpg"/>
+    </item>
     <item>
       <title>Korrespondentens år i Ukraina</title>
       <description><![CDATA[Året 2026 har blitt omtalt som den verste siden krigen startet. Hvordan er det å være korrespondent og leve med krigen tett på?]]></description>
@@ -274,15 +284,6 @@
       <itunes:duration>32:40</itunes:duration>
       <pubDate>Mon, 02 Nov 2026 13:15:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/8lCjN9QYDiPV2yFdfpJpRQ-bxDYOhYV8fQvWMhnxeaeQ.jpg"/>
-    </item>
-    <item>
-      <title>Trumps USA: Obamas comeback</title>
-      <description><![CDATA[Obama mobiliserer veljarar før mellomvalet, men hjelp det? Og korleis vil eigentleg Trump og republikanarane takle eit tap?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/97bde2e6-2c38-4b90-8444-de4a6e54ea89_d4797c19-0847-4050-80c5-5cbda118aed7_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/97bde2e6-2c38-4b90-8444-de4a6e54ea89_d4797c19-0847-4050-80c5-5cbda118aed7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>54:24</itunes:duration>
-      <pubDate>Thu, 29 Oct 2026 13:10:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/PS6mMyNiv4-G1njqI9Fn5w_GRUVg_mR6smMd2wBLYrRA.jpg"/>
     </item>
   </channel>
 </rss>

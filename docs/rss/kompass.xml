@@ -8,10 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:43:15 +0000</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:51:59 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 12:45:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/oRq5i_gA9ar2PEwFR5tG1QtpwR7B2D_eCu1qGi1vMgSw.jpg"/>
+    <item>
+      <title>Mitt spesielle 2026: Elpida Stojcevska</title>
+      <description><![CDATA[2026 ble et stort år for LIS-skuespiller Elpida Stojcevska. Hun spiller den dyktige, men egenrådige Petra i den populære serien. Hvordan var det å gjøre sin første TV-rolle med så kjente skuespillere?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/1de7f374-16e4-438c-a89a-40b880bafcdb_1cb814f1-74ef-46db-82e9-003217640bdb_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/1de7f374-16e4-438c-a89a-40b880bafcdb_1cb814f1-74ef-46db-82e9-003217640bdb_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>25:42</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 12:45:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/_xXZDiYPwlxIEK0R8udW0QCxiUI38BolTDqWdPodOYtg.jpg"/>
+    </item>
+    <item>
+      <title>Mitt spesielle 2026: Sunniva Gylver</title>
+      <description><![CDATA[Hvordan er det å gravlegge en konge? Biskop Sunniva Gylver ledet seremonien da Kong Harald V og fikk internasjonal oppmerksomhet på grunn av hårfrisyren sin. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/abe826a0-ee2e-4001-aea0-a88ec7bc9bf1_6b3f3760-eb54-49f6-8608-e334a8f6f67b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/abe826a0-ee2e-4001-aea0-a88ec7bc9bf1_6b3f3760-eb54-49f6-8608-e334a8f6f67b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>21:22</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/LqccFXDFhbL9bjtN9BB0gA5gt-1ILmT4lHSCVfJu5WUg.jpg"/>
+    </item>
     <item>
       <title>Mitt spesielle 2026: Ida Gløtheim Rambraut</title>
       <description><![CDATA[Hva har seieren i Bakemesterskapet før til? Dette året har servert Norges beste hobbybaker både sorg og kjærlighet! ]]></description>
@@ -20,6 +38,15 @@
       <itunes:duration>24:56</itunes:duration>
       <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/6BcBSnhdvh5NoKvnIyAJPArkEaHRb6tHSWe1yGCBnEow.jpg"/>
+    </item>
+    <item>
+      <title>Mitt spesielle 2026: Tommy Olsen</title>
+      <description><![CDATA[Fra hjemmekontoret i Tromsø hjelper han båtflyktninger i Middelhavet. Det har han blitt arrestert for, og engasjementet har gått ut over nattesøvn og privatliv. Er det verdt det? ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/97554876-1f76-4bfd-9ee8-4cd0ecbaa247_f7555ec0-3388-4e09-9a43-b6f12734aacf_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/97554876-1f76-4bfd-9ee8-4cd0ecbaa247_f7555ec0-3388-4e09-9a43-b6f12734aacf_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>34:31</itunes:duration>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/aRvtE0Vjs_osN6QbcO1p8APemB_yH-gdPpDz0KZrF4cQ.jpg"/>
     </item>
     <item>
       <title>Mitt spesielle 2026: Brede Hangeland</title>
@@ -255,33 +282,6 @@
       <itunes:duration>18:02</itunes:duration>
       <pubDate>Thu, 08 Jan 2026 13:06:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/c6gppBcpF7mIhiKoFin13gQWuEtJXvtkIcsxkrec2TbA.jpg"/>
-    </item>
-    <item>
-      <title>Tobi vil bli omtalt som de/dem</title>
-      <description><![CDATA[Tobi Pfeil kjenner seg mellom kjønnene og vil ikke bli kalt han eller hun, men de eller dem. Hvorfor skaper personlig pronomen så mye debatt?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/fcb8ef11-d142-4926-b8ef-11d1424926fc_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kompass/fcb8ef11-d142-4926-b8ef-11d1424926fc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>19:58</itunes:duration>
-      <pubDate>Thu, 08 Jan 2026 12:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/UNlxTKMXHLT0H7ZBhBSc0wiNqM8b0fOHoGktUd61QyRA.jpg"/>
-    </item>
-    <item>
-      <title>Mitt indre kompass: Arman Vestad</title>
-      <description><![CDATA[Hva skjer med verdiene når man går fra å være kjent som pistolmannen fra Molde, en narkoman og en brutal bølle til å bli en helt vanlig familiefar?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/333548e4-6b49-40d9-b548-e46b4960d9d0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kompass/333548e4-6b49-40d9-b548-e46b4960d9d0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:15</itunes:duration>
-      <pubDate>Tue, 06 Jan 2026 12:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Ru2HXXivQ3HXDW_-urQfmQ1MGwxoNKA_M01VEHWDK6lw.jpg"/>
-    </item>
-    <item>
-      <title>Juleevangeliet forklart: Hva nå, Jesus? (10:10)</title>
-      <description><![CDATA[Vi hopper til voksen-Jesus som er desperat etter å frelse folk. Han er overbevist om at apokalypsen er nær og tror det å følge ham vil være redningen.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/a194ae43-10bf-4e99-94ae-4310bfee99de_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kompass/a194ae43-10bf-4e99-94ae-4310bfee99de_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:01</itunes:duration>
-      <pubDate>Fri, 19 Dec 2025 16:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/khW4fQHrsN7hz1z7ittjMwGFbOrwj3OUnhgvGbMQi1uQ.jpg"/>
     </item>
   </channel>
 </rss>
