@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:43:25 +0000</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:00:21 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
+    <item>
+      <title>På besøk inni bestefar</title>
+      <description><![CDATA[Er jakten på nyresteinen en julefilm? Han er jo tross alt på besøk INNI bestefaren sin, i jula! ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/med_all_respekt/05d862b7-e17d-4da2-aed5-00d639bd67a9_fe0919ab-0a41-44ca-a4df-cf60569d2114_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/05d862b7-e17d-4da2-aed5-00d639bd67a9_fe0919ab-0a41-44ca-a4df-cf60569d2114_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>17:58</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
+    </item>
     <item>
       <title>Abu går full doomerism</title>
       <description><![CDATA[Gjengen tester årets ord og Abu går så full doomerism at han avlyser Jesus og mener KI er vårt ekte Armageddon.
@@ -281,15 +290,6 @@ Abu forklarer også hvorfor du bør ha sykkellås på tøflene i moskeen.
       <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/671bae0b-08f0-4866-b338-f3b7de6d71f3_ebbf4086-a295-4996-b67e-d2d08d6b50f7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>26:26</itunes:duration>
       <pubDate>Fri, 30 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
-    </item>
-    <item>
-      <title>Vy burde ansette foreldrene våre </title>
-      <description><![CDATA[Når Vy sender konduktører på kurs for å skape ro og orden på toget, mener gjengen at de heller bør ansette foreldrene deres fra nittitallet.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/med_all_respekt/50466b6c-ce5f-4897-acb0-dd93f50e41b9_d5e77cba-a19e-49c5-967a-6deea3d8d611_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/50466b6c-ce5f-4897-acb0-dd93f50e41b9_d5e77cba-a19e-49c5-967a-6deea3d8d611_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>27:33</itunes:duration>
-      <pubDate>Thu, 29 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
     </item>
   </channel>

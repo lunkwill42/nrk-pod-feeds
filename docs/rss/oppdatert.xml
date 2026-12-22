@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:05:02 +0000</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:00:30 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg"/>
+    <item>
+      <title>Historien om Anne-dukken: Slik ble vi livreddere</title>
+      <description><![CDATA[Hjerte- og lungeredning (HLR) på en dukke er én ting. Silje opplevde det i virkeligheten.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/578eea07-06a3-49ec-9f8d-e6d32a92de1f_97609d6b-27b3-4dee-b468-f74f0e302fed_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/578eea07-06a3-49ec-9f8d-e6d32a92de1f_97609d6b-27b3-4dee-b468-f74f0e302fed_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>18:24</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/_cj8e7u48WMDL2Jrf03AcAsBwDn7tIEDTuyZDwykDYdg.jpg"/>
+    </item>
     <item>
       <title>Artist piska i Iran: Slik trossa ho styret</title>
       <description><![CDATA[Parastoo Ahmadi la ut songvideoar på youtube. Det enda i ei brutal straff.]]></description>
@@ -274,15 +283,6 @@
       <itunes:duration>17:00</itunes:duration>
       <pubDate>Thu, 12 Nov 2026 05:59:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/Oc_5rRwn8N5F-xbm0JdR4wz9VnOI1eeeBa4SjxUOYwwQ.jpg"/>
-    </item>
-    <item>
-      <title>«Alle» lurte Rasmus: TV-stuntet som ryster Danmark</title>
-      <description><![CDATA[Slik ble skjult kamera til skandale. ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/8ba55a63-c079-48dd-9758-2471afad57a3_34b19abb-88f4-41f2-aa0b-bc6ccb6e8279_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/oppdatert/8ba55a63-c079-48dd-9758-2471afad57a3_34b19abb-88f4-41f2-aa0b-bc6ccb6e8279_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>12:15</itunes:duration>
-      <pubDate>Wed, 11 Nov 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/yHAb5OENBlo0UUDfEOgSTAwStqWecnj0CGqd-zPLiXJQ.jpg"/>
     </item>
   </channel>
 </rss>
