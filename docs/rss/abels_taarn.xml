@@ -8,18 +8,54 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:04:27 +0000</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:12:44 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
     <item>
-      <title>Troen på opiater</title>
-      <description><![CDATA[Ny norsk forskning viser at vi opiater ikke hjelper mot indre smerte. Men vi tror det gjør det, og tar mer.]]></description>
+      <title>Vår julegave til deg</title>
+      <description><![CDATA[Årets julegave fra Abels tårn til våre lyttere pakkes opp. Hint: klokker som tikker ulikt, og tog som kjører nær lyshastigheten.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/0cacee8d-c9fc-40bd-8a2b-e11742381255_c1da8856-c255-437a-a8e5-4e17824999b4_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/0cacee8d-c9fc-40bd-8a2b-e11742381255_c1da8856-c255-437a-a8e5-4e17824999b4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>30:32</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/NFzuXwrdhQbBZ8Mv66K5-QhiK4N_bzhUoOnCLTpVP-uw.jpg"/>
+    </item>
+    <item>
+      <title>Troen på opioider</title>
+      <description><![CDATA[Ny norsk forskning viser at vi opioider ikke hjelper mot indre smerte. Men vi tror det gjør det, og tar mer.]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/abels_taarn/4d0ac99f-3158-4c98-be51-dc05d39a0528_ca62359b-d9ef-401f-ab92-4424ee7017c7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>27:28</itunes:duration>
       <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
+    </item>
+    <item>
+      <title>Solformørkelse, kosmologi og norgesbesøk (10:12)</title>
+      <description><![CDATA[Teorien bekreftes ved en solformørkelse, og Einstein blir superstjerne. Det første landet han takker ja til å besøke, er Norge.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/84f13e74-d150-4fc9-b3ae-675285737a80_588ada82-395a-4fca-8521-7622d45bd2c4_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/84f13e74-d150-4fc9-b3ae-675285737a80_588ada82-395a-4fca-8521-7622d45bd2c4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>56:54</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:17:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Appendix 9 - Artikkelen</title>
+      <description><![CDATA[Er rotasjon relativt? Hva skjer med en snurrende vannbøtte i et tomt univers? Grøn og Jemterud får em idé om universets masse.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/1f1210f7-a46a-47ab-9b89-b2414bf8ad66_92a7beea-523d-47ef-80c4-aec763e42570_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/1f1210f7-a46a-47ab-9b89-b2414bf8ad66_92a7beea-523d-47ef-80c4-aec763e42570_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>27:29</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:16:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Generell relativitet - Spurtoppgjøret (9:12)</title>
+      <description><![CDATA[Høsten 1915 er Einstein nesten i mål, men så melder en matematiker seg på. Det blir en vanvittig spurt mot målstreken.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/a78192dd-9c75-4f99-92c8-92290e6fb368_ded076ab-aefd-4746-bb2e-f7ac87725270_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/a78192dd-9c75-4f99-92c8-92290e6fb368_ded076ab-aefd-4746-bb2e-f7ac87725270_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>38:33</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:15:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
     </item>
     <item>
       <title>Appendix 8 - Riemanns geometri</title>
@@ -250,44 +286,6 @@ Lurer du på de merkeligste ting og tang? Få svar fra Abels Tårns allvitende e
       <itunes:duration>57:36</itunes:duration>
       <pubDate>Fri, 27 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/luDQ4VMJ1FAD4h2V3Pt_0QmKh9ocqbP9vWyzqPMCOopw.jpg"/>
-    </item>
-    <item>
-      <title>Billig strøm til deg</title>
-      <description><![CDATA[Tidevann er energikilden. Dessuten, Alzheimer delvis kurert hos mus. Og derfor fenger GTA-vold 
-]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/c6bce591-ab54-4f19-b720-eb544a281b7f_57010c1c-17a7-4453-a7a7-ea125927f8e8_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/c6bce591-ab54-4f19-b720-eb544a281b7f_57010c1c-17a7-4453-a7a7-ea125927f8e8_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>26:42</itunes:duration>
-      <pubDate>Wed, 25 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/BWmcbAaKjcbCEKU1tt6pEwHEDyOviIeuJOnAmol7wfsw.jpg"/>
-    </item>
-    <item>
-      <title>Det største i matematikkhistorien</title>
-      <description><![CDATA[BONUS: Riemannhypotesen har falt! Matematikkens hellige gral. Kanskje det viktigste øyeblikket i mattehistorien.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/bbfc50c3-86bf-486a-8168-2e7c6b7bc53c_ce86a246-cd55-449c-9a86-b7d914e607c9_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/bbfc50c3-86bf-486a-8168-2e7c6b7bc53c_ce86a246-cd55-449c-9a86-b7d914e607c9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:15</itunes:duration>
-      <pubDate>Mon, 23 Nov 2026 20:48:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/uXcEIhhEo-Qyhgz2HULQXQbidazCjbsQa4Ybnnfp4HLg.jpg"/>
-    </item>
-    <item>
-      <title>Sliten av å bruke KI?</title>
-      <description><![CDATA[Du er ikke alene. Dessuten, mystisk mattebok er dekodet. Og elefanter lærer oss noe nytt]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/dd14940d-0f1d-4ec7-8d58-b4023ec10fd5_2ce40289-f8f2-4e89-b055-4f5fc4fa1a67_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dd14940d-0f1d-4ec7-8d58-b4023ec10fd5_2ce40289-f8f2-4e89-b055-4f5fc4fa1a67_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>31:21</itunes:duration>
-      <pubDate>Mon, 23 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
-    </item>
-    <item>
-      <title>Hvilket dyr fløy først?</title>
-      <description><![CDATA[Bør få tittelen Tidenes Tøffeste!
-Går du rundt og lurer på merkelige saker og ting? Få svar fra Abels Tårns allvitende ekspertise!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/275b7e90-51fb-4c04-afdc-264cb956f986_35ce5fb9-8dbd-497e-b96b-f50e85043785_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/275b7e90-51fb-4c04-afdc-264cb956f986_35ce5fb9-8dbd-497e-b96b-f50e85043785_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:34</itunes:duration>
-      <pubDate>Fri, 20 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ojYKXrABrHczLlL8p8_lNQ0EpBr76LSMGg-tLAQFDVow.jpg"/>
     </item>
   </channel>
 </rss>

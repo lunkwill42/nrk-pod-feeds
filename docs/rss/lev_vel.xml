@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:36:58 +0000</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 05:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:13:22 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 05:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    <item>
+      <title>Kunsten å skilles</title>
+      <description><![CDATA[Når er det riktig å gå, og hvordan få til et «godt» brudd? Psykolog Pia Aursand har lang erfaring med par i krise og gir oss gode råd.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/0b137a93-9d93-4a78-9705-ce7a1b9f61b9_d173f613-4977-4e80-98a4-5febb72c6561_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/0b137a93-9d93-4a78-9705-ce7a1b9f61b9_d173f613-4977-4e80-98a4-5febb72c6561_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>48:44</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    </item>
     <item>
       <title>Svigers: Lytterspørsmål (2:2)</title>
       <description><![CDATA[Lytterne har sendt inn sine svigers-dilemmaer, og vi får eksperthjelp fra EQ- og familieterapeut, Dora Thorhallsdottir!]]></description>
@@ -273,15 +282,6 @@ Demensforsker Geir Selbæk gjør oss litt klokere på hva demens faktisk er. ]]>
       <enclosure url="https://podkast.nrk.no/fil/lev_vel/d05db103-04fa-4646-9db1-0304fa0646d2_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>49:56</itunes:duration>
       <pubDate>Wed, 10 Jun 2026 05:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Aqho-5PquM6_JSiO4uBC7Q5OtDzSN5qryVvGi9HsSaSQ.jpg"/>
-    </item>
-    <item>
-      <title>Bli glad i kroppen din</title>
-      <description><![CDATA[Gruer du deg til å dra på stranda? Forsker Trine Tetlie Eik Nes gir deg innsikt i hvorfor samfunnet har blitt så kroppsfokusert, og hva du kan gjøre for å føle deg litt bedre med kroppen din denne sommeren.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/e81d0d98-84af-4724-9d0d-9884afe724de_4_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lev_vel/e81d0d98-84af-4724-9d0d-9884afe724de_4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>50:37</itunes:duration>
-      <pubDate>Wed, 03 Jun 2026 05:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/Aqho-5PquM6_JSiO4uBC7Q5OtDzSN5qryVvGi9HsSaSQ.jpg"/>
     </item>
   </channel>

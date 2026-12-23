@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:00:05 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:13:07 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg"/>
+    <item>
+      <title>Slik blir juleværet</title>
+      <description><![CDATA[Og Donald Trump har møtt Israels nye statsminister. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/2bfef8c5-c0e9-452c-af26-c26dccda9053_573de775-c3ad-4c07-9539-b992502f8bf9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/2bfef8c5-c0e9-452c-af26-c26dccda9053_573de775-c3ad-4c07-9539-b992502f8bf9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>06:20</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/XfZw8Bkp87t1ZCheGon3sQ_VzIlUFiHZtJHKyufHrVAA.jpg"/>
+    </item>
     <item>
       <title>Kvinner mer redde for invasjon enn menn</title>
       <description><![CDATA[Og flere unge gir penger til veldedige formål.]]></description>
@@ -276,15 +285,6 @@ Oppdatert 13.11.26 klokka 07.05 med at det er full stans i togtrafikken ved Oslo
       <itunes:duration>06:29</itunes:duration>
       <pubDate>Thu, 12 Nov 2026 06:01:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/GJVv52ypTAEck1X9bw9ERgp0iOViDSq1z8syEADA9_Jw.jpg"/>
-    </item>
-    <item>
-      <title>Forhandlingene mellom Russland og Ukraina fortsetter</title>
-      <description><![CDATA[Og i dag avgjøres skjebnen til Manchester Uniteds manager.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/503806f1-5445-499e-bb82-352818ad8c8d_ce47305d-02e4-4296-a2d3-ee832dde739a_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/503806f1-5445-499e-bb82-352818ad8c8d_ce47305d-02e4-4296-a2d3-ee832dde739a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>06:36</itunes:duration>
-      <pubDate>Wed, 11 Nov 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/hsneNdAX6t-SNj_ii-gHaQkFgS3jdd2yW0q3tmc3aBTA.jpg"/>
     </item>
   </channel>
 </rss>
