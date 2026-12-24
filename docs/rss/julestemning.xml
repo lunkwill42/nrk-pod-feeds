@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:13:00 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:34:04 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/kGTLl6FChvIBnSNtcXuiEAgK1R8WfsyVee1xJB96wR-w.jpg"/>
+    <item>
+      <title>Deilig er jorden-potpurri</title>
+      <description><![CDATA[Julekakevinneren avsløres, Live synger Askepott-sangen på norsk, og lytterne deler sin “deilig er jorden”-lyd. God jul!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/50ead0af-ae37-48a2-9fe8-d9c1bb95c32d_0d29bc9f-cb22-4028-935e-4eb877b45fdc_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/julestemning/50ead0af-ae37-48a2-9fe8-d9c1bb95c32d_0d29bc9f-cb22-4028-935e-4eb877b45fdc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>33:42</itunes:duration>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/wgHZ1cmM2-3k7uBXlGV6iwcHI8qEAO_BkzoW1QJlsy8g.jpg"/>
+    </item>
     <item>
       <title>Grøt og kåte gummibjørner</title>
       <description><![CDATA[Det blir grøten før grøten, Ronny utsettes for årets nest siste badebombekalender-luke, og Lives britiske gamle dame dukker opp. ]]></description>
@@ -274,15 +283,6 @@
       <itunes:duration>27:32</itunes:duration>
       <pubDate>Sun, 21 Dec 2025 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/mcyqSE0SwLCv8DjRLxymXA95LvG-AMlRHqsLKfRCgG7Q.jpg"/>
-    </item>
-    <item>
-      <title>Lubben pølse lørdag</title>
-      <description><![CDATA[I dag er det post-i-pipa spesial. En hel episode, utelukkende bestående av mails fra verdens mest innholdsrike og fantastiske innboks.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/julestemning/4329908e-a11c-402f-a990-8ea11c302f5a_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/julestemning/4329908e-a11c-402f-a990-8ea11c302f5a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:21</itunes:duration>
-      <pubDate>Sat, 20 Dec 2025 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/S4EHFqg-SJUXUoJdJ2r6wAOG8dRMmGw36L-7ZAYnVL2A.jpg"/>
     </item>
   </channel>
 </rss>

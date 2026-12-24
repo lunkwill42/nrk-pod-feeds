@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:58:55 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:34:12 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
+    <item>
+      <title>Trefluenser</title>
+      <description><![CDATA[Anne forsøker å skape en folkebevegelse for pistrete juletrær. God jul!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lindmo_og_co/dadc0e2e-c2ff-4a92-b829-29bef6c2ef96_1100a470-bd16-4280-a397-52a82f7b3364_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/dadc0e2e-c2ff-4a92-b829-29bef6c2ef96_1100a470-bd16-4280-a397-52a82f7b3364_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>21:25</itunes:duration>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
+    </item>
     <item>
       <title>Antikk dong på avveie</title>
       <description><![CDATA[Anne er tilbake fra slitetur med et mysterium, Rune møter en deprimert nisse og Halvor serverer podkastens egen "Wrapped".]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/b3bc40ea-faf2-41e3-bc40-eafaf281e3d1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>23:43</itunes:duration>
       <pubDate>Thu, 26 Feb 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
-    </item>
-    <item>
-      <title>Vevnad er levnad</title>
-      <description><![CDATA[Anne har følt seg som sjølveste Jesus, Rune har vært gressenkemann og Halvor har blitt hekta på kunstløp.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lindmo_og_co/a89069d4-9b24-4f25-9069-d49b24af25d0_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lindmo_og_co/a89069d4-9b24-4f25-9069-d49b24af25d0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>24:42</itunes:duration>
-      <pubDate>Thu, 19 Feb 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/EG6MMawo1IMjMxG0If5DkgyeYlc4e_t-ikiJS8qKstFA.jpg"/>
     </item>
   </channel>

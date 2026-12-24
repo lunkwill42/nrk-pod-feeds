@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:13:30 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:34:18 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
+    <item>
+      <title>Hva faen er myrra?</title>
+      <description><![CDATA[Julefreden senker seg på helt feil måte når Kong Haakons juletale fra 1942 sporer helt av. 
+Petter Stordalen ringer inn for å ønske seg akebrett med ratt ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/med_all_respekt/5c08b0c8-4b34-44af-bc18-dc3ea4c859b5_7556c87b-cdd8-4ce8-b515-84a9fc59391a_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/5c08b0c8-4b34-44af-bc18-dc3ea4c859b5_7556c87b-cdd8-4ce8-b515-84a9fc59391a_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>16:48</itunes:duration>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
+    </item>
     <item>
       <title>Feirer jul med fotlenke og sopelime</title>
       <description><![CDATA[Abu drikker gløgg, og det blir julequiz. Sandeep beklager rotet med Sinterklaas og Zwarte Piet.
@@ -283,15 +293,6 @@ Abu forklarer også hvorfor du bør ha sykkellås på tøflene i moskeen.
       <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/034eefac-9918-4b9a-bbaa-c9235373dfa5_dea8d5a6-3f16-4512-a53c-e7ab30d0b817_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>32:39</itunes:duration>
       <pubDate>Wed, 04 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
-    </item>
-    <item>
-      <title>– Jeg tror jeg vil i fengsel</title>
-      <description><![CDATA[Tara har funnet ut at et liv bak murene kanskje ikke er så dumt. Og hvordan håndterer man med gjester som ødelegger eiendelene dine?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/med_all_respekt/bbec53d0-aad0-445c-ab8c-2a1deccc76f8_600bd199-a51e-4b8d-a19f-9c1bcb078dbc_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/med_all_respekt/bbec53d0-aad0-445c-ab8c-2a1deccc76f8_600bd199-a51e-4b8d-a19f-9c1bcb078dbc_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>34:16</itunes:duration>
-      <pubDate>Tue, 03 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/qMx1_yDlELuvhrcDWRMmEgmO5vJy9IaOQUmd5I26Q0qA.jpg"/>
     </item>
   </channel>
