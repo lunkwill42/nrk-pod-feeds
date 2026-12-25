@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:15:04 +0000</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:11:16 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    <item>
+      <title> Frans av Assisi - verdens mest berømte helgen</title>
+      <description><![CDATA[Frans var født rik, men valgte fattigdommen.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/f05eedd8-9d5d-49fb-a00c-4a5220f0ead1_fa0ff774-d666-4356-84d0-d677760e998b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/f05eedd8-9d5d-49fb-a00c-4a5220f0ead1_fa0ff774-d666-4356-84d0-d677760e998b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>29:48</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/4P4w3p7ohOMDLayIn77pVgJyQOcYjVbpx8E7rdDsVfWw.jpg"/>
+    </item>
     <item>
       <title> Vi blir kvalt av regler</title>
       <description><![CDATA[Stadig flere regler, systemer og byråkrati gjør oss utslitte og ulykkelige, hevder tysk stjernesosiolog.]]></description>
@@ -278,15 +287,6 @@ Et bidrag  til P2s beredskapsdag]]></description>
       <enclosure url="https://podkast.nrk.no/fil/verdiboersen/6b9cb33a-8fd1-4dd1-9cb3-3a8fd1add12e_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>47:50</itunes:duration>
       <pubDate>Wed, 24 Jun 2026 13:20:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/-6-wOyuq2UlpYr5-gLwDoAXkWJLGyBZAza4sSDq-xPuQ.jpg"/>
-    </item>
-    <item>
-      <title>Kollaps 11:12</title>
-      <description><![CDATA[Bombekrig og første og annen D-dag]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/verdiboersen/7f44b6a1-1aaa-4951-84b6-a11aaad9512a_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/verdiboersen/7f44b6a1-1aaa-4951-84b6-a11aaad9512a_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>54:30</itunes:duration>
-      <pubDate>Wed, 24 Jun 2026 13:12:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/-6-wOyuq2UlpYr5-gLwDoAXkWJLGyBZAza4sSDq-xPuQ.jpg"/>
     </item>
   </channel>
