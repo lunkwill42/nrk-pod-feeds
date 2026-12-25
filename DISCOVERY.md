@@ -1,4 +1,6 @@
 # Podcast Discovery Changelog  
+### 2026-12-25  
+- Updated podcast 'Kringkastingsorkestret ' (`kringkastingsorkestret_`)  
 ### 2026-12-22  
 - Added podcast 'Årets øyeblikk: Hva husker du best?' (`rets_oeyeblikk_hva_husker_du_best`)  
 ### 2026-12-18  
