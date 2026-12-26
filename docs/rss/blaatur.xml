@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:59:45 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:59:39 +0000</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
+    <item>
+      <title>En gave fra oss</title>
+      <description><![CDATA[Julespesial! Under bonustreet ligger Nattønsket, Gjett prisen og mye, mye mer. Gledelig jul.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/blaatur/0f3a0f39-0e95-4da2-9e3d-8ca72794ed71_85977254-8798-48ab-8ada-94dce5d44d1c_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/blaatur/0f3a0f39-0e95-4da2-9e3d-8ca72794ed71_85977254-8798-48ab-8ada-94dce5d44d1c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>48:01</itunes:duration>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
+    </item>
     <item>
       <title>Æsj</title>
       <description><![CDATA[Olav har fått Sofie Høgestøl til å vemme seg. Christian vurderer brodder. Emil har problemer med morgenkåpe.]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/blaatur/7ebef123-19a1-49a1-bef1-2319a129a198_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>35:19</itunes:duration>
       <pubDate>Tue, 09 Jun 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
-    </item>
-    <item>
-      <title>Stor i kjeften, pent brukt</title>
-      <description><![CDATA[En bajsgubbe ringer fra Göteborg. Christian får en overraskelse ved en urinal. Olav kritiserer Emil.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/blaatur/ffe1c770-7aa8-49a6-a1c7-707aa8b9a681_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/blaatur/ffe1c770-7aa8-49a6-a1c7-707aa8b9a681_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>43:15</itunes:duration>
-      <pubDate>Tue, 02 Jun 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
     </item>
   </channel>
