@@ -1,4 +1,7 @@
 # Podcast Discovery Changelog  
+### 2026-12-27  
+- Updated podcast 'Debatten' (`debatten`)  
+- Updated podcast 'Hallo Bablo' (`hallo_bablo`)  
 ### 2026-12-25  
 - Updated podcast 'Kringkastingsorkestret ' (`kringkastingsorkestret_`)  
 ### 2026-12-22  
