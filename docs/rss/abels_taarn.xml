@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:12:44 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:27:48 +0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 19:52:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/3jJO7vXNegeaT_tX5k8EdgS2RnwBfqYUM5bzyOaudbVw.jpg"/>
+    <item>
+      <title>Elleve år seinere (12:12)</title>
+      <description><![CDATA[Det har gått elleve år siden den opprinnelige reisen. Hva har skjedd i Einsteins univers i åra som har gått?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/32ab9ae5-7892-4f5b-b684-ca19f1d8ad32_97e4166f-69b3-48fa-a78f-5214dd8dc96c_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/32ab9ae5-7892-4f5b-b684-ca19f1d8ad32_97e4166f-69b3-48fa-a78f-5214dd8dc96c_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>39:34</itunes:duration>
+      <pubDate>Sun, 27 Dec 2026 19:52:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
     <item>
       <title>Vår julegave til deg</title>
       <description><![CDATA[Årets julegave fra Abels tårn til våre lyttere pakkes opp. Hint: klokker som tikker ulikt, og tog som kjører nær lyshastigheten.]]></description>
@@ -29,6 +38,24 @@
       <itunes:duration>27:28</itunes:duration>
       <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
+    </item>
+    <item>
+      <title>En teori for alt (11:12)</title>
+      <description><![CDATA[Einstein flykter fra Nazistene og bosetter seg i USA. Der blir han politisk aktiv, og jobber for å finne en teori for alt.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/18c455ea-0794-4f19-ac09-f12209d1bc3b_a6349184-309b-4822-a52f-e989da8dc5f7_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/18c455ea-0794-4f19-ac09-f12209d1bc3b_a6349184-309b-4822-a52f-e989da8dc5f7_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:01:33</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:19:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
+    </item>
+    <item>
+      <title>Appendix 10 - Tvillingparadokset og romtidas elv</title>
+      <description><![CDATA[Hardcore ekstraepisode der løse tråder nøstes opp. Newtons kanon , Penrose' Andromedaparadoks og romtidas ontologi.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/134d7602-8d5d-434d-a607-3adbd8eefdd5_bad659da-8c0f-40f5-8fad-fc0344494688_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/134d7602-8d5d-434d-a607-3adbd8eefdd5_bad659da-8c0f-40f5-8fad-fc0344494688_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>47:08</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:18:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/MS3CNBtBQoyHau8_EPlIhg_NLes65aJ7dHWBQ5vHZSdA.jpg"/>
     </item>
     <item>
       <title>Solformørkelse, kosmologi og norgesbesøk (10:12)</title>
@@ -258,34 +285,6 @@ Stusser du på alle mulige slags merkelige ting og tang? Få svar fra Abels Tår
       <itunes:duration>57:29</itunes:duration>
       <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/jnHgVEY4gOvugQBrrVWxBwbXJYf4FadvB_cji0bDmrgA.jpg"/>
-    </item>
-    <item>
-      <title>Tryna på isen?</title>
-      <description><![CDATA[Fysikere vet nå på atomnivå hvorfor. Dessuten, en romsonde har nådd Merkur, men månen vår er full av søppel]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/adfaee91-56b4-4d41-97d5-df75fdbf9080_547eca94-966d-40e3-ae8a-3dbc3e94d34e_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/adfaee91-56b4-4d41-97d5-df75fdbf9080_547eca94-966d-40e3-ae8a-3dbc3e94d34e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>30:07</itunes:duration>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/oAAgIxHLnd6aDqN1MVC3Xg5uuhN4_riDeS0EQcUsyJgA.jpg"/>
-    </item>
-    <item>
-      <title>Hjernen kan lure deg syk</title>
-      <description><![CDATA[Du er ikke alltid smitta. Dessuten, Riemann enkelt forklart. Og deepfake betyr deep shit]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/dbcbe988-e3ae-4c42-a6b8-77732071fd36_93e938a0-9d67-463b-ba7f-8942befc7028_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>28:11</itunes:duration>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/GnT5ffC93gdUfxrE4znrmw0FWeVoJnBIGqKU3ZZed22A.jpg"/>
-    </item>
-    <item>
-      <title>Kan vin lukte kun drue?</title>
-      <description><![CDATA[Artig at drue er et anagram for edru, da...
-Lurer du på de merkeligste ting og tang? Få svar fra Abels Tårns allvitende eksperter!]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/abels_taarn/1e29cc05-9628-4d75-9fbd-1726fd455975_54c8ea58-c43c-496c-b70a-8045165490a4_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/abels_taarn/1e29cc05-9628-4d75-9fbd-1726fd455975_54c8ea58-c43c-496c-b70a-8045165490a4_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:36</itunes:duration>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/luDQ4VMJ1FAD4h2V3Pt_0QmKh9ocqbP9vWyzqPMCOopw.jpg"/>
     </item>
   </channel>
 </rss>
