@@ -8,12 +8,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:13:54 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:54:33 +0000</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg.jpg"/>
     <item>
-      <title>Borgerfredens sammenbrudd</title>
+      <title>Lite parti, stor makt</title>
+      <description><![CDATA[MDGs budsjettgjennomslag førte til debatt om små partiers makt.
+Er for eksempel en sperregrense på fire prosent for lav? Eller sørger den for at flere blir hørt?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/0eeaa094-a4c0-4ce8-ae48-38fa6116fb08_36bcf1ca-2291-4460-8349-be4c5c1cbfb9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/0eeaa094-a4c0-4ce8-ae48-38fa6116fb08_36bcf1ca-2291-4460-8349-be4c5c1cbfb9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>15:03</itunes:duration>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/tuIA_hd1sSH0ENms6ancEAH9qEzPeZL3MorD_ZfRqCKg.jpg"/>
+    </item>
+    <item>
+      <title>Borgfredens sammenbrudd</title>
       <description><![CDATA[2026 har vært et år preget av maktkamp, mistillit og alenegang på borgerlig side. Frp har fosset fram, Høyre sliter, og det borgerlige samarbeidet knaker i sammenføyningene.]]></description>
       <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/efb4719b-5427-4ad6-8e86-81c93baac576_7e5a4b57-1f62-4bfe-b8ea-03008ed803c1_ID192MP3.mp3</guid>
       <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/efb4719b-5427-4ad6-8e86-81c93baac576_7e5a4b57-1f62-4bfe-b8ea-03008ed803c1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
@@ -281,15 +291,6 @@ Bør Norge følge etter?]]></description>
       <itunes:duration>15:01</itunes:duration>
       <pubDate>Fri, 13 Nov 2026 08:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/O320BShU0LRa9HwvOLrZDA1tlWxSB75osXvyC5qfA7aw.jpg"/>
-    </item>
-    <item>
-      <title>Strid om fremtidens nasjonale prøver</title>
-      <description><![CDATA[Resultatene fra de nasjonale prøvene legges frem i dag. Regjeringen vil erstatte dagens prøver- men med hva? ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/4c023b88-5758-4977-bfa0-aefecfc50cf3_6f42cafc-4623-46cf-8567-cc756e903022_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/4c023b88-5758-4977-bfa0-aefecfc50cf3_6f42cafc-4623-46cf-8567-cc756e903022_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>15:03</itunes:duration>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/9LRkIW_LnaZt833nm4RcUwtgSCjkNKAJmgNpIgIhTBQA.jpg"/>
     </item>
   </channel>
 </rss>

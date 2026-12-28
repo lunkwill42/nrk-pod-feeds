@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:13:15 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:54:13 +0000</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/En_xP2amWxAhDtLbn8lnsgvmzEN1nzWO8xdy1x65rreA.jpg"/>
+    <item>
+      <title>Eventyrfuglen - med Terje Torkildsen</title>
+      <description><![CDATA[Julen trenger ikke snø for å bli magisk, forteller forfatteren Terje Torkildsen. Hans mest magiske barndoms jul var snøfri.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/d2b15708-77b9-4155-be6f-e55dc6c77937_646a8b71-41ed-4b25-bd9d-8a5f6c47c946_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/d2b15708-77b9-4155-be6f-e55dc6c77937_646a8b71-41ed-4b25-bd9d-8a5f6c47c946_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>02:55</itunes:duration>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/X939GbGhjkYdCBR1K3Du1Q-RxV2CoQeE3h6P-VUMk7DA.jpg"/>
+    </item>
     <item>
       <title>Tøflene- med Lena Lindahl</title>
       <description><![CDATA[- Et nissebesøk på julaften er et deilig mysterium for barn, forteller Lena Lindahl.]]></description>
@@ -273,15 +282,6 @@
       <itunes:duration>02:40</itunes:duration>
       <pubDate>Tue, 22 Sep 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/MIaaiCXe_AzVkp3CFJ-YoA41qjANNIq2JqgQomYQq87Q.jpg"/>
-    </item>
-    <item>
-      <title>Handlejakke - med Ingelin Røssland</title>
-      <description><![CDATA[- Besto mi var trendy på ein praktisk måte, fortel forfattaren Ingelin Røssland.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kveldstanker/fe181def-f11d-46ca-981d-eff11df6caf8_2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kveldstanker/fe181def-f11d-46ca-981d-eff11df6caf8_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>02:15</itunes:duration>
-      <pubDate>Wed, 16 Sep 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ZKOUbqyomccDRNvQqWQj5gTlUTR5Jefxd3eKJ6pwHmDg.jpg"/>
     </item>
   </channel>
 </rss>
