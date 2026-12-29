@@ -8,10 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:59:38 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:38:44 +0000</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    <item>
+      <title>Nyttårsplaner, gråting og alternative banneord (Spøtta-spesial #12)</title>
+      <description><![CDATA[Årets siste episode er en Spøtta-spesial! 
+
+Send oss spørsmål i appen NRK Radio! :)]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/12e96a0f-b335-4e27-bd0e-f0c4fb03d98b_4ec84ba0-bf70-4a17-b604-766f54a132b0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/baksnakk/12e96a0f-b335-4e27-bd0e-f0c4fb03d98b_4ec84ba0-bf70-4a17-b604-766f54a132b0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>57:30</itunes:duration>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
+    </item>
     <item>
       <title>Langtidsstekt grillpølse og romjul-starterpack</title>
       <description><![CDATA[Milie har blitt Grinchen, Sade drømmer om en perfekt julaften og Sofie loser deg gjennom både badebomber og lange bilturer.
@@ -330,17 +341,6 @@ Send oss spørsmål i appen NRK Radio! :)]]></description>
       <enclosure url="https://podkast.nrk.no/fil/baksnakk/e38b08ba-5422-4490-8b08-ba5422f490db_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>48:26</itunes:duration>
       <pubDate>Tue, 15 Sep 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
-    </item>
-    <item>
-      <title>Gyda Waagbø, eldre menn og «pick me» venner</title>
-      <description><![CDATA[Skal man gi opp sin «sugar daddy dream», eller fortsette å drømme? Gyda Ulrikke Waagbø er gjest!
-
-Send oss spørsmål i appen NRK Radio! :)]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/baksnakk/7fe1a4d9-b5fd-47c9-a1a4-d9b5fd27c970_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/baksnakk/7fe1a4d9-b5fd-47c9-a1a4-d9b5fd27c970_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>39:55</itunes:duration>
-      <pubDate>Fri, 11 Sep 2026 12:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/qnD0tyHJ3QSEgVud2Vx_HwqgbgCwQskfopvSylVsaFxg.jpg"/>
     </item>
   </channel>

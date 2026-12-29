@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:59:39 +0000</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:38:50 +0000</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
+    <item>
+      <title>Alene hjemme</title>
+      <description><![CDATA[Olav må rømme, så Emil og Christian er alene hjemme. Et nattønske man vil angre på. En idé til en romantisk Asker-komedie. ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/blaatur/121dbb2e-8b23-4c91-92c0-88fffe1e9253_7623fc5f-f89c-4f03-93ac-d17a7f9aee1d_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/blaatur/121dbb2e-8b23-4c91-92c0-88fffe1e9253_7623fc5f-f89c-4f03-93ac-d17a7f9aee1d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>36:01</itunes:duration>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
+    </item>
     <item>
       <title>En gave fra oss</title>
       <description><![CDATA[Julespesial! Under bonustreet ligger Nattønsket, Gjett prisen og mye, mye mer. Gledelig jul.]]></description>
@@ -271,15 +280,6 @@
       <enclosure url="https://podkast.nrk.no/fil/blaatur/97728765-8a79-4314-b287-658a799314b4_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>37:30</itunes:duration>
       <pubDate>Tue, 16 Jun 2026 06:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
-    </item>
-    <item>
-      <title>VM i sløyd</title>
-      <description><![CDATA[Emil har møtt en notorisk sniker. Olav nekter å la seg rive med. Christian vil befri salamien fra briens ekle klør.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/blaatur/7ebef123-19a1-49a1-bef1-2319a129a198_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/blaatur/7ebef123-19a1-49a1-bef1-2319a129a198_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>35:19</itunes:duration>
-      <pubDate>Tue, 09 Jun 2026 06:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/alxIITN_-f_ScUM_ZlZZ8ggf0HODKlaJOTidxTht-BBA.jpg"/>
     </item>
   </channel>
