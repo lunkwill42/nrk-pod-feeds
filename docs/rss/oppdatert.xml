@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:39:21 +0000</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:24:46 +0000</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg"/>
+    <item>
+      <title>DNA-gåten: Politiet trodde barna var bortført  </title>
+      <description><![CDATA[I to år måtte Lydia kjempe for å overbevise politiet om at hun er mor til sine egne barn.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/9ef02071-5f27-4d92-8d38-fa85ee52c230_670028f3-f001-4b42-932b-853fc528c132_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/9ef02071-5f27-4d92-8d38-fa85ee52c230_670028f3-f001-4b42-932b-853fc528c132_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>11:26</itunes:duration>
+      <pubDate>Wed, 30 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/wtgu9C6ugMAAdJdC3IbqmABNxaTEy-89TsiSjAocRLJw.jpg"/>
+    </item>
     <item>
       <title>Harila slo verdensrekord – så kom anklagene</title>
       <description><![CDATA[Fjellklatrer Kristin Harila forteller om rekorder, dødsfall og rykter.]]></description>
@@ -274,15 +283,6 @@
       <itunes:duration>15:06</itunes:duration>
       <pubDate>Wed, 18 Nov 2026 05:59:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/YRr2CgaEBVgnXD3MSL5SZQMMK4LKA6S3vjllzD34BU_Q.jpg"/>
-    </item>
-    <item>
-      <title>Kampen for Neda (12): Derfor angrer støttegruppen</title>
-      <description><![CDATA[De kjempet for at Neda skulle få bli i Norge. Men gjorde de egentlig ting bare verre?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/80f75423-2eb7-4336-8ef3-134838af9a33_9e0e2d9e-9225-4506-be12-89aa5ab705fa_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/oppdatert/80f75423-2eb7-4336-8ef3-134838af9a33_9e0e2d9e-9225-4506-be12-89aa5ab705fa_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>14:03</itunes:duration>
-      <pubDate>Tue, 17 Nov 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/ndtM4nqax8umi6uk9CbIiQMytHqcKOcD3P-9r6tCxMgQ.jpg"/>
     </item>
   </channel>
 </rss>

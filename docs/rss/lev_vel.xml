@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:13:22 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 05:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:24:36 +0000</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 05:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/jfu8sSe8SMo3PXHHjDZp4wtRLak8CEf7q1G1LKz94A_Q.jpg"/>
+    <item>
+      <title>På hjertet: Nyttårsforsett</title>
+      <description><![CDATA[Klarte Linnéa alle målene hun satt for 2026, og hva er det vi tar med oss inn i 2027? Årets siste «På hjertet»-episode!]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/576c62fe-8b77-4f6a-85cc-879a2a80c775_434de482-f72c-48e2-b118-aff6450d2150_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/lev_vel/576c62fe-8b77-4f6a-85cc-879a2a80c775_434de482-f72c-48e2-b118-aff6450d2150_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>27:21</itunes:duration>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/RPyy1A2Jk0-GzpcdlrScEgd0MiLbJJHJXlmglZ5KjM1g.jpg"/>
+    </item>
     <item>
       <title>Kunsten å skilles</title>
       <description><![CDATA[Når er det riktig å gå, og hvordan få til et «godt» brudd? Psykolog Pia Aursand har lang erfaring med par i krise og gir oss gode råd.]]></description>
@@ -273,15 +282,6 @@ Demensforsker Geir Selbæk gjør oss litt klokere på hva demens faktisk er. ]]>
       <enclosure url="https://podkast.nrk.no/fil/lev_vel/b94e5cc7-1489-4565-8e5c-c71489456569_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>42:46</itunes:duration>
       <pubDate>Wed, 17 Jun 2026 05:00:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Aqho-5PquM6_JSiO4uBC7Q5OtDzSN5qryVvGi9HsSaSQ.jpg"/>
-    </item>
-    <item>
-      <title>Kan du tenke deg ut av smerte?</title>
-      <description><![CDATA[Psykologiprofessor Silje Reme mener vi har mer kontroll over smerte enn vi tror.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/lev_vel/d05db103-04fa-4646-9db1-0304fa0646d2_2_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/lev_vel/d05db103-04fa-4646-9db1-0304fa0646d2_2_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>49:56</itunes:duration>
-      <pubDate>Wed, 10 Jun 2026 05:00:00 +0200</pubDate>
       <itunes:image href="https://gfx.nrk.no/Aqho-5PquM6_JSiO4uBC7Q5OtDzSN5qryVvGi9HsSaSQ.jpg"/>
     </item>
   </channel>

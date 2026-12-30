@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:38:58 +0000</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:24:08 +0000</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/aghJd74QdkLhF9Eknn_x3QnK0jSNyi4lx_3UtaBXQz1Q.jpg"/>
+    <item>
+      <title>I Putins Russland</title>
+      <description><![CDATA[I Russland feirar dei nyttår med Fader Frost, ikkje jul. Jan Espen Kruse tek oss tett på kvardagen i eit land i djup endring.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/c2c24ef1-6975-4143-bcfd-8d887e84e882_bab9a451-6565-4423-88b1-9f9feec68090_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/c2c24ef1-6975-4143-bcfd-8d887e84e882_bab9a451-6565-4423-88b1-9f9feec68090_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>31:49</itunes:duration>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/NlieqjaAd82SUEu0Ujcg4AhWn-VEWbLzhuG3ZBTffRSg.jpg"/>
+    </item>
     <item>
       <title>Krig og håp i Midtausten</title>
       <description><![CDATA[Krig i Iran, håp i Syria og eit eksklusivt intervju. NRKs yngste korrespondent, Aida Khorami, oppsummerer eit intenst år.]]></description>
@@ -275,15 +284,6 @@
       <itunes:duration>22:52</itunes:duration>
       <pubDate>Mon, 09 Nov 2026 14:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/VKi6bEFExweD2HD6iIU-JQUhfb5Uv3DBqXSyTJ_3to3g.jpg"/>
-    </item>
-    <item>
-      <title>Trumps USA: Presidentens skjebne</title>
-      <description><![CDATA[Presidenten overrasker med å innrømme nederlag og gratulere demokratene. Er det en ny Trump vi ser konturene av?]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/61136d48-7562-451e-b935-8890a8eb1950_a6e91e30-b5ef-4572-99b0-81e64e77638f_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/ekko_-_et_aktuelt_samfunnsprogram/61136d48-7562-451e-b935-8890a8eb1950_a6e91e30-b5ef-4572-99b0-81e64e77638f_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>57:59</itunes:duration>
-      <pubDate>Thu, 05 Nov 2026 13:30:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/z0UrAPJIhOTgsOfzFe8xTQSGv4DphbMYRgW0CiKHTEmg.jpg"/>
     </item>
   </channel>
 </rss>
