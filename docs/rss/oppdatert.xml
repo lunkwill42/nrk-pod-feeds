@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:24:46 +0000</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:41:59 +0000</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 13:30:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/W5meJJadmPtMiXo-Sut7LgsIc1DMoGX6ZSmHsdu37sfw.jpg"/>
+    <item>
+      <title>Trumps angrep mot Cuba: Dette er bakteppet</title>
+      <description><![CDATA[I lang tid fryktet Cubas president at USA ville angripe landet. Hvorfor skjer det nå?]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/58ba6d70-9a98-4bad-a0cb-71d807549238_de21720a-0135-42de-b0cd-a7574f3c185b_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/oppdatert/58ba6d70-9a98-4bad-a0cb-71d807549238_de21720a-0135-42de-b0cd-a7574f3c185b_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>14:46</itunes:duration>
+      <pubDate>Wed, 30 Dec 2026 13:30:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/oiGOENXw7wtejF7Z2tKbwgu6rQygzQdCCbHi6MAx8TlQ.jpg"/>
+    </item>
     <item>
       <title>DNA-gåten: Politiet trodde barna var bortført  </title>
       <description><![CDATA[I to år måtte Lydia kjempe for å overbevise politiet om at hun er mor til sine egne barn.]]></description>
@@ -274,15 +283,6 @@
       <itunes:duration>17:06</itunes:duration>
       <pubDate>Wed, 18 Nov 2026 17:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/Iaq66q_7xqWG2RELlvECrQgE3gCni9ea5G_AB_Al9sxg.jpg"/>
-    </item>
-    <item>
-      <title>Utroskapsskandalen som felte Nvidia-sjefen</title>
-      <description><![CDATA[Jensen Huang var en av verdens mektigste. Men så havnet han i et betent drama.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/oppdatert/bbddbb98-d84e-474c-a55c-d0d10edee634_55e15234-805f-4a3b-995e-bea20203cd7d_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/oppdatert/bbddbb98-d84e-474c-a55c-d0d10edee634_55e15234-805f-4a3b-995e-bea20203cd7d_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>15:06</itunes:duration>
-      <pubDate>Wed, 18 Nov 2026 05:59:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/YRr2CgaEBVgnXD3MSL5SZQMMK4LKA6S3vjllzD34BU_Q.jpg"/>
     </item>
   </channel>
 </rss>
