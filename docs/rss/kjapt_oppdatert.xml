@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:24:19 +0000</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 05:59:00 +0100</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:32:27 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 05:59:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/nMMOGkguWa_jCgf7iLUPzwxpmMTKRc4hnG1l3t8x44HA.jpg"/>
+    <item>
+      <title>En kjapp tur gjennom 2026</title>
+      <description><![CDATA[Vi gir deg (noen av) de største sakene fra året som gikk.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/0702d957-00f2-42f3-be20-8c48328b14f5_259b282a-5d20-4a60-99b8-e9689d648d66_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/0702d957-00f2-42f3-be20-8c48328b14f5_259b282a-5d20-4a60-99b8-e9689d648d66_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>12:39</itunes:duration>
+      <pubDate>Thu, 31 Dec 2026 05:59:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/Hc_UyX6VkVGdS_8ca5EIEgAkjyUyHB4LkJH_0vls4xtg.jpg"/>
+    </item>
     <item>
       <title>Bør honnørbilletten fjernes?</title>
       <description><![CDATA[Eller bør vi kanskje alle få den?]]></description>
@@ -273,15 +282,6 @@
       <itunes:duration>06:27</itunes:duration>
       <pubDate>Wed, 18 Nov 2026 05:59:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/TGR376vB12AC-q_D1b3pIw4AQyx1qzUE22KxNWBuiELA.jpg"/>
-    </item>
-    <item>
-      <title>Får Nvidia-sjefen jobben tilbake?</title>
-      <description><![CDATA[Og derfor er PS5 så dyrt nå.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kjapt_oppdatert/507d4c0d-56ff-4da5-93df-86abc93d2305_4a15c1e7-3b41-4bb6-b4bd-c1666eaedd77_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kjapt_oppdatert/507d4c0d-56ff-4da5-93df-86abc93d2305_4a15c1e7-3b41-4bb6-b4bd-c1666eaedd77_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>07:16</itunes:duration>
-      <pubDate>Tue, 17 Nov 2026 06:04:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/syvaPHCeS3P91lCgSK5gIQP3I4qaN1zni1Mds3h7RQ5A.jpg"/>
     </item>
   </channel>
 </rss>

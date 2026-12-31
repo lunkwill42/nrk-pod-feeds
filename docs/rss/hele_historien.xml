@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:18:17 +0000</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 06:02:00 +0100</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:32:19 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/9M66t7FWMl-2wjdM2dxeLwGpdNwEzz6GNbeWeecSLORw.jpg"/>
+    <item>
+      <title>Kommer 2.  januar: Infernoet i Lærdal</title>
+      <description><![CDATA[Ein stormfull vinterkveld i 2014 begynner det å brenne i Lærdal. Flammane spreier seg lynraskt, og bygda slår katastrofealarm.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/ea80908c-1548-4ae4-8a57-3abe7b7dcce4_1710d976-8f23-4497-8474-d8e842c0a3c9_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/hele_historien/ea80908c-1548-4ae4-8a57-3abe7b7dcce4_1710d976-8f23-4497-8474-d8e842c0a3c9_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>00:29</itunes:duration>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/vWqoesQb901plb7LFIorJgA14dLRaQWLtJlKgsSlyCYg.jpg"/>
+    </item>
     <item>
       <title>Undercover (2:2)</title>
       <description><![CDATA[Elisabeth Aaslie får en ny venninne – Anna. Datteren Julia stusser litt, men har ingen anelse om Annas store hemmelighet.]]></description>
@@ -272,15 +281,6 @@
       <itunes:duration>38:24</itunes:duration>
       <pubDate>Sat, 28 Feb 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/Ytnbh11cYMdjCW0_bpnTWQEaci_UzVWUA4LDeymk4zuA.jpg"/>
-    </item>
-    <item>
-      <title>Én stemmes overvekt (2:2)</title>
-      <description><![CDATA[Over 600.000 nordmenn skriver under på et fortsatt nei til selvbestemt abort. Ingen vet hva politikerne lander på.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/b6f78a77-d552-4680-b78a-77d552368013_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/hele_historien/b6f78a77-d552-4680-b78a-77d552368013_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>33:44</itunes:duration>
-      <pubDate>Sat, 14 Feb 2026 06:01:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/n1buEwHyGibuquDBsA2a7gSEPTxK2GFiwNm5aZvw9OaA.jpg"/>
     </item>
   </channel>
 </rss>
