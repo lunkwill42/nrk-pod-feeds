@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:24:54 +0000</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:20:32 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/k2Qj3WP1bIp9rJ7Ruw7J_AjM4xS3AUNipR-3he47nZKg.jpg"/>
+    <item>
+      <title>Et robust amerikansk demokrati? </title>
+      <description><![CDATA[Viste årets mellomvalg at USAs politiske institusjoner fungerer som de skal? ]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/0d16e2ec-47f5-4b95-b561-86e04a2acc80_98a94b5a-ccb4-4fb6-b7f0-3100b5ac8cf0_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/0d16e2ec-47f5-4b95-b561-86e04a2acc80_98a94b5a-ccb4-4fb6-b7f0-3100b5ac8cf0_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>15:04</itunes:duration>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/5ZwsSHk8IOn4kkCJDve1OwKzJ39VknLwYTn2STNu6jZA.jpg"/>
+    </item>
     <item>
       <title>Folk flest - hva mener vi?</title>
       <description><![CDATA[Hele Norge går mot høyre. Oslo skiller seg mer fra resten av landet, unge mer fra voksne. Det politiske Norge er i forandring, her er trendene fra 2026. ]]></description>
@@ -282,15 +291,6 @@ Bør Norge følge etter?]]></description>
       <itunes:duration>15:02</itunes:duration>
       <pubDate>Wed, 18 Nov 2026 08:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/SeO5c8dd6Fl97iyhqmXNRgFOgKxbIRZ-XVa5JKZY9ccw.jpg"/>
-    </item>
-    <item>
-      <title>Nato-medlemskap til Ukraina?</title>
-      <description><![CDATA[USA skal ha luftet NATO-medlemskap til Ukraina i bytte mot Donbas. Hvor realistisk er en slik fredsavtale? ]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/politisk_kvarter/4d644485-5ee3-4bb7-af3c-6cc32964e303_0b387ef8-cb43-429d-b273-c9257ee26821_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/politisk_kvarter/4d644485-5ee3-4bb7-af3c-6cc32964e303_0b387ef8-cb43-429d-b273-c9257ee26821_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>15:06</itunes:duration>
-      <pubDate>Tue, 17 Nov 2026 08:00:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/srxE3P5P0eitebl3WEz0OA4-KORebbfEB4uKqnQ4uMow.jpg"/>
     </item>
   </channel>
 </rss>
