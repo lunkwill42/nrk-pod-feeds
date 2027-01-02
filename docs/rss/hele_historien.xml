@@ -8,10 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:32:19 +0000</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 06:00:00 +0100</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:47:18 +0000</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 06:00:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/9M66t7FWMl-2wjdM2dxeLwGpdNwEzz6GNbeWeecSLORw.jpg"/>
+    <item>
+      <title>Infernoet i Lærdal</title>
+      <description><![CDATA[Brannvesenet har ikkje kontroll på brannen i stormen. 13 år gamle Marit må flykte heimanfrå. 
+]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/b99d0206-dafd-48b9-9676-2ad77d839eb9_437a2456-207f-40f3-96f2-fe5773f2890f_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/hele_historien/b99d0206-dafd-48b9-9676-2ad77d839eb9_437a2456-207f-40f3-96f2-fe5773f2890f_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>47:22</itunes:duration>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/vWqoesQb901plb7LFIorJgA14dLRaQWLtJlKgsSlyCYg.jpg"/>
+    </item>
     <item>
       <title>Kommer 2.  januar: Infernoet i Lærdal</title>
       <description><![CDATA[Ein stormfull vinterkveld i 2014 begynner det å brenne i Lærdal. Flammane spreier seg lynraskt, og bygda slår katastrofealarm.]]></description>
@@ -271,15 +281,6 @@
       <enclosure url="https://podkast.nrk.no/fil/hele_historien/39e9e4c5-0178-480e-a9e4-c50178880efd_ID192MP3.mp3" length="0" type="audio/mpeg"/>
       <itunes:duration>38:16</itunes:duration>
       <pubDate>Sat, 28 Feb 2026 06:02:00 +0100</pubDate>
-      <itunes:image href="https://gfx.nrk.no/Ytnbh11cYMdjCW0_bpnTWQEaci_UzVWUA4LDeymk4zuA.jpg"/>
-    </item>
-    <item>
-      <title>Alt blir hvitt (1:2)</title>
-      <description><![CDATA[Vennegjengen skal bare en svipptur på snøskuter. Så går det galt.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/hele_historien/83276693-8d3e-4372-a766-938d3ee3720e_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/hele_historien/83276693-8d3e-4372-a766-938d3ee3720e_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>38:24</itunes:duration>
-      <pubDate>Sat, 28 Feb 2026 06:00:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/Ytnbh11cYMdjCW0_bpnTWQEaci_UzVWUA4LDeymk4zuA.jpg"/>
     </item>
   </channel>

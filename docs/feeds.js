@@ -221,7 +221,7 @@ const feeds = [
     "id": "din_venn_nora",
     "title": "De 30 siste fra Din venn, Nora",
     "season": null,
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "ding_dong_du_er_doed",
